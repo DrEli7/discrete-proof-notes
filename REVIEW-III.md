@@ -1,8 +1,18 @@
-# Working notes IX–XXXIV · Evidence and scope
+# Working notes IX–XXXV · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXV · Binary subsequence triples
+
+[Manuscript](papers/binary-triples.md) · [Nilforoushan and Parvaresh, Lemma 7.1](https://arxiv.org/pdf/2609.23106#page=14) · [Theorem 7.12](https://arxiv.org/pdf/2609.23106#page=19)
+
+The order $n^9$ and the four data determining the 3-deck are earlier results. The Cartan-group attainable set is described by [Ardentov, Le Donne and Sachkov](https://arxiv.org/pdf/1810.03869#page=9). The lower envelope for the half-mean of the minimum follows also from [Cornilly, Rüschendorf and Vanduffel](https://doi.org/10.1016/j.insmatheco.2018.07.002). We give direct moment calculations with the translation by $r/2$ in both word coordinates. The counting results in this manuscript have an independent proof from the general group estimates in Note XXX.
+
+Separate internal readings checked the two integer switches, the central reserve, the continuous choice of fixed-area paths and the area-preserving deformation. The exact filling argument applies after the two exceptional cases in Section 5. In an exchange loop both differences from the root ideal are used. This permits the downward steps to stay in the same band. Only elementary triangle and four-cycle images are needed to control the winding number.
+
+For sharpness we checked the conditional moment inequality and both possible limiting extremizers at the symmetry point. Columns close to either coarse probability grid are discarded. The negative local error is relative to the actual integer contents and pair count, with the normalized parameters in the stated compact ranges. The proof determines the order of the loss without a second asymptotic coefficient. [Baker's theorem](https://doi.org/10.1112/S0025579300003843) gives transcendence of the two optimal pair ratios. The arithmetic nature of the maximum section value itself remains undetermined.
 
 ## XXXIV · Scattered pairs and the growth series of A140348
 

@@ -36,6 +36,21 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXXII · 全部两两胜率](papers/pairwise-probabilities.md) | [Vuksanovic 与 Hildebrand，式 (6.1)](https://arxiv.org/pdf/2012.05198#page=20) 和 [Alon，第 4 节](https://web.math.princeton.edu/~nalon/PDFS/voting.pdf#page=7) | 求出独立与相关两种模型的可实现体积对数渐近式，证明最坏和典型锦标赛的最佳最小优势均为 $1/n$ 量级 |
 | [XXXIII · 带权锦标赛的骰子面数](papers/weighted-dice.md) | [Schaefer，问题 4.4–4.5](https://arxiv.org/pdf/1706.08986#page=8) | 指定胜率排序、同档相等和最小档距后，求出公平骰子所需面数与任意权重下所需总支持点数的统一量级 |
 | [XXXIV · 字母对计数与 A140348](papers/word-comparisons.md) | [OEIS A140348 的有理性猜测](https://oeis.org/A140348) 和 [Lejeune、Rigo、Rosenfeld，定理 11](https://arxiv.org/pdf/2001.11732#page=8) | 求出八次首项，证明下一项为负七次量级，生成函数以单位圆为自然边界。推广到任意指定字符对组成的图 |
+| [XXXV · 二元三阶子序列计数](papers/binary-triples.md) | [Nilforoushan 与 Parvaresh，定理 7.12](https://arxiv.org/pdf/2609.23106#page=19) | 在已知九次增长阶的基础上求出超越首项系数，证明误差为负八次量级。求出固定二阶计数时的局部渐近式与两处非对称最优比例 |
+
+### XXXV　只知道二元串里各种三字符子序列出现多少次
+
+[完整证明](papers/binary-triples.md)　·　[已有九次增长阶证明](https://arxiv.org/pdf/2609.23106#page=19)　·　[有关的连续可达区域](https://arxiv.org/pdf/1810.03869#page=9)
+
+从一个长度为 $n$ 的二元串中选三个位置，按原顺序读出它们，位置之间可以有空隙。分别记下每种三字符模式出现多少次，得到一份有八个数字的记录。所有长度为 $n$ 的二元串一共能产生多少份不同的记录？本稿得到
+
+$$
+D(n)=\frac{97-108\log2}{8709120}\,n^9-\Theta(n^8).
+$$
+
+第 4–7 节把连续路径变成离散字符串。先用保持二阶计数的方格交换找到接近目标的字符串，再用一小段回文结构把两个三阶计数同时调到指定整数。第 8 节证明靠近边界有一层整数目标一定做不到，因而误差的量级无法再缩小。
+
+另一个结果涉及只知道二阶计数时还剩多少种可能。设有 $b$ 个 1、$c$ 个 0，形如 01 的下标对占所有异字符对的比例为 $\mu$。三阶记录选择最多时，0 和 1 的数量渐趋平衡，$\mu$ 却趋近于约 $0.3624$ 或 $0.6376$。两个极限都是超越数。第 9 节还证明总数的普通生成函数以单位圆为自然边界。
 
 ### XXXIV　三种字母的先后次序，能留下多少种记录？
 
