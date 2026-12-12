@@ -41,6 +41,24 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXXVII · 半正定矩阵的秩与广义矩阵函数](papers/rank-immanants.md) | [Pate，推论 1](https://doi.org/10.1112/jlms/s2-46.1.65) 与 [Grone、Pierce](https://doi.org/10.1137/0609016) | 给出任意分拆的秩修正，判定哪些维数可取等，量化其余情形的差距。另证相关矩阵积和式的无维数下界 |
 | [XXXVIII · Pierce 猜想的五阶情形](papers/pierce-five.md) | [Frenzen 与 Fischer，1993](https://doi.org/10.1137/0614006) | 证明奇异五阶复相关矩阵的积和式最小值是 $185/128$，刻画全部取等矩阵并给出定量稳定性估计 |
 | [XXXIX · Pierce 猜想的充分大阶数](papers/pierce-large.md) | [Frenzen 与 Fischer 所述极小值问题](https://doi.org/10.1137/0614006) | 证明所有充分大的阶数都满足猜想及唯一性条件。对任意阶求出仅依赖最小特征值的最优统一下界，并证明维数无关的局部稳定性 |
+| [XL · Pierce 猜想的全阶证明稿](papers/pierce.md) | [Frenzen 与 Fischer，1993](https://doi.org/10.1137/0614006) | 对所有 $n\ge2$ 给出奇异复相关矩阵积和式的精确最小值和全部取等矩阵。另证相邻两阶极值的定量间隔 |
+
+### XL　所有阶数下的 Pierce 猜想
+
+[完整证明稿](papers/pierce.md)　·　[原猜想与已有严格单调性结果](https://doi.org/10.1137/0614006)　·　[复核记录](REVIEW-III.md)
+
+设 $n$ 个复单位向量线性相关，$A$ 为它们的 Gram 矩阵。它们怎样排列，才能使 $A$ 的积和式最小？本稿给出的答案是正单形。具体地，设 $J$ 是全 1 矩阵，则
+
+$$
+\operatorname{per}A\ \ge\ C_n
+=\operatorname{per}\left(\frac{nI-J}{n-1}\right).
+$$
+
+取等当且仅当可以分别调整每个向量的相位，使任意两个不同向量的内积都等于 $-1/(n-1)$。这个结论涵盖任意秩的奇异复相关矩阵。
+
+证明从假设存在首个失败阶数出发。极小点所有向量之间只有一个线性关系。把其中两个向量拿出来，用其余向量张成的空间研究这两个位置的变化。第 3 节用正交投影消去两个驻点方程的公共项。第 5、6 节证明，若线性关系中最小的系数模长和下一个模长不同，它们之间必须有一个定量间隔。这个间隔与最大系数所在行的方程矛盾。
+
+附录独立证明 $n\ge5$ 时 $C_{n-1}/C_n-1>1/[4(n-1)^2]$。全文不依赖前两篇的五阶和充分大阶数结论。以下 XXXIX、XXXVIII 保留这两条路线及其稳定性结果。全阶证明已做内部交叉复核，仍需外部同行审阅。
 
 ### XXXIX　Pierce 猜想至多还剩有限个阶数
 

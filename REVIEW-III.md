@@ -1,8 +1,18 @@
-# Working notes IX–XXXIX · Evidence and scope
+# Working notes IX–XL · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XL · Pierce in every order
+
+[Manuscript](papers/pierce.md) · [Frenzen and Fischer, SIAM J. Matrix Anal. Appl. 14 (1993), 74–81](https://doi.org/10.1137/0614006)
+
+The theorem addresses the complex singular correlation problem and the full equality orbit stated in the linked paper. That paper proves strict decrease of the simplex values. The appendix supplies both strict decrease and the stronger consecutive gap used in (16). No earlier note in this repository is a premise. Searches by the conjecture's name, singular correlation matrices and permanent minimization did not identify an all-order proof in the material checked. This search cannot rule out another proof.
+
+The proof was developed and cross-checked in separate internal readings. The checks included the order of deleted indices in $B$, the multiplier of the normalized permanent, the imaginary part in $s^*TW$, the conjugate-linear cancellation (8)–(10), the zero cases $g=0$ and $V=0$, and the sign of the retained term in (6). In (15) all summands are nonnegative before any division by a bound on the smallest coordinate. In (18) the scaling uses $d=2\rho/n$ and the gap $d^2/4$. The argument with $F(p)$ in §6b covers every $n\ge5$. Orders three and four use (13) and (14) directly.
+
+The expansion at $q=3/2$ in §6c was checked independently by polynomial expansion and by exact evaluation at seven distinct integer points for the two degree-six polynomials. The appendix's eight cross-multiplications were checked with integers using the displayed recurrence. The integral calculation and the ratio of successive error bounds were reviewed separately. These are supporting checks for the written argument. The draft has no external peer review or proof-assistant certification.
 
 ## XXXIX · Pierce in sufficiently large orders
 
