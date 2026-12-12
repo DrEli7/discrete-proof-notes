@@ -1,8 +1,18 @@
-# Working notes IX–XXXIII · Evidence and scope
+# Working notes IX–XXXIV · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXIV · Scattered pairs and the growth series of A140348
+
+[Manuscript](papers/word-comparisons.md) · [OEIS A140348](https://oeis.org/A140348) · [Lejeune, Rigo and Rosenfeld, Theorem 11](https://arxiv.org/pdf/2001.11732#page=8) · [Vuksanovic and Hildebrand, Theorem 1](https://arxiv.org/pdf/2012.05198#page=3)
+
+The OEIS comments raise rationality as a possibility. The identification with ternary 2-binomial equivalence is published work. The volume of the triangle body is also a published input. The argument uses that value to find the leading coefficient, proves a negative correction of sharp order and applies the [Pólya–Carlson theorem](https://arxiv.org/pdf/2312.00428#page=1). No value for a limiting coefficient of the correction is asserted.
+
+The graph count has a separate proof from Note XXX. Internal checks covered deletion of vertices with no free edges, the cancellation of first-order changes in the inserted masses, the number of groups to round, and the independent correction of each ordered pair. The contraction factor in Lemma 3 depends only on the graph size and the contents. This ensures a common set of fixed counts when rounding a whole section.
+
+For the sharp lower bound on missing grid points, Section 5 uses a small box near a limiting cycle, two independent thresholds and an affine tangent bound. We checked the shortest cycle choice, the case of a triangle, and that the last estimate never divides by the last extrapolated value. Extending to additional vertices uses one large atom at each old neighbor. The final grid discrepancy uses bounded one-dimensional complexity. The cancellation in the content sum requires positive degrees, which explains the qualification on isolated vertices. Different transcendental volume factors are not assumed algebraically independent.
 
 ## XXXIII · Ranked tournaments with a prescribed gap
 

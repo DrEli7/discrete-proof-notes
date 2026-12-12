@@ -35,6 +35,22 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXXI · 循环胜率](papers/cyclic-probabilities.md) | [Vuksanovic 与 Hildebrand，第 6 节](https://arxiv.org/pdf/2012.05198#page=20) | 确定不可实现概率的指数衰减率为 $\log 2$，求出首项与正误差的准确量级，给出线性时间判据和四维精确体积 |
 | [XXXII · 全部两两胜率](papers/pairwise-probabilities.md) | [Vuksanovic 与 Hildebrand，式 (6.1)](https://arxiv.org/pdf/2012.05198#page=20) 和 [Alon，第 4 节](https://web.math.princeton.edu/~nalon/PDFS/voting.pdf#page=7) | 求出独立与相关两种模型的可实现体积对数渐近式，证明最坏和典型锦标赛的最佳最小优势均为 $1/n$ 量级 |
 | [XXXIII · 带权锦标赛的骰子面数](papers/weighted-dice.md) | [Schaefer，问题 4.4–4.5](https://arxiv.org/pdf/1706.08986#page=8) | 指定胜率排序、同档相等和最小档距后，求出公平骰子所需面数与任意权重下所需总支持点数的统一量级 |
+| [XXXIV · 字母对计数与 A140348](papers/word-comparisons.md) | [OEIS A140348 的有理性猜测](https://oeis.org/A140348) 和 [Lejeune、Rigo、Rosenfeld，定理 11](https://arxiv.org/pdf/2001.11732#page=8) | 求出八次首项，证明下一项为负七次量级，生成函数以单位圆为自然边界。推广到任意指定字符对组成的图 |
+
+### XXXIV　三种字母的先后次序，能留下多少种记录？
+
+[完整证明](papers/word-comparisons.md)　·　[数列 A140348](https://oeis.org/A140348)　·　[与幺半群的对应](https://arxiv.org/pdf/2001.11732#page=4)　·　[用到的三维体积](https://arxiv.org/pdf/2012.05198#page=3)
+
+对一个由 A、B、C 组成的字符串，记下每种字母出现多少次，以及 A 在 B 之前、B 在 C 之前、C 在 A 之前的下标对各有多少个。两个下标无须相邻。不同字符串可能留下相同记录，A140348 统计长度为 $n$ 时有多少种不同记录。
+
+$$
+a(n)=\frac{p_3}{5040}n^8-\Theta(n^7),\qquad
+p_3=\frac{11\sqrt5-17}{4}-6\log(\sqrt5-1).
+$$
+
+数列条目提到生成函数可能是有理函数。第 7 节证明它甚至无法解析延拓穿过单位圆上的任何一点。这里的 $p_3$ 来自一个概率问题。当三种字母都出现时，从每种字母出现的位置中各自独立、均匀地抽一个位置，归一化后的三项计数恰好就是三个位置的循环比较概率。
+
+把想记录的字母对画成图，若图中没有环，记录数有精确的多项式公式。若图中有环且没有孤立点，第 5 节证明实际记录数比体积首项少整整低一次幂的量级。证明还给出一种排字方法，能同时实现比较区域中距离边界足够远的所有整数目标。
 
 ### XXXIII　胜率要分出多少档，每颗骰子才够用？
 
