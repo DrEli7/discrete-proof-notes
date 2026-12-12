@@ -14,6 +14,27 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [X · 斐波那契铺砖](papers/fibonacci.md) | [Bergeron 等，问题 4.3、5.4](https://sigma-journal.com/2020/076/sigma20-076.pdf) 与 [Connelly 等，问题 5.7、5.8](https://arxiv.org/html/2605.12822v1#S5.SS3) | 在原路径骨牌铺砖上构造有理、普通及 Fuss 型 $q$-斐波那契 Catalan 数的组合解释，推广到任意最大公因数的归一化情形 |
 | [XI · 无限无三角形图](papers/andrasfai.md) | [Łuczak、Polcyn、Reiher，猜想 5.6、5.7](https://arxiv.org/pdf/2406.10745v1#page=39) | 证明不含 Mycielski–Grötzsch 子图的分支，求出给定顶点数下的最优上界 |
 | [XII · 元素平均阶](papers/hereditary.md) | [Tărnăuceanu，第 3 节条件 (2)](https://arxiv.org/pdf/2608.10036v1#page=4) | 给出有限群的局部检验、最小障碍群分类及取等构造。已查到 Chen 同题工作题录，重合范围待核实 |
+| [XIII · 无限图的局部结构](papers/vega.md) | [Łuczak、Polcyn、Reiher，猜想 5.6、5.7](https://arxiv.org/pdf/2406.10745v1#page=39) | 补全含 Vega 图的情形，给出两个猜想的证明，求出每个指定点数对应的最优上界 |
+
+### XIII　指定 12 个顶点，为什么有时必须补到 29 个？
+
+[完整证明](papers/vega.md)　·　[原文猜想 5.6、5.7](https://arxiv.org/pdf/2406.10745v1#page=39)　·　[复核范围](REVIEW-III.md)
+
+设图是极大无三角形图，可以有任意多个顶点。条件 $\mathcal D_4$ 要求，对 $m=1,2,3,4$，任取允许重复的 $3m$ 个顶点，总有某个顶点与其中至少 $m+1$ 项相邻，按出现次数计数。
+
+本稿给出两个猜想的肯定证明。只要满足 $\mathcal D_4$，同样的邻接条件就对所有正整数 $m$ 成立。把 4 降到 3 则不成立。给定 $s$ 个顶点，还可以在原图中找到包含它们的有限诱导子图，恰为 Andrásfai 图或 Vega 图的吹胀。最坏情形所需的总顶点数为
+
+$$
+f(s)=
+\begin{cases}
+2 & s=0,1,\\
+3 & s=2,\\
+2s+5 & s\ge3,\quad 3\mid s,\\
+2s+4 & s\ge3,\quad 3\nmid s.
+\end{cases}
+$$
+
+例如 $s=3,4,5,6,12$ 时，答案依次为 $11,12,14,17,29$。每一个数值都有有限图和无限图达到。关键在于固定一个六圈，把每对相对顶点的公共邻点按颜色和邻域分组，再将这些组排成全序。这样即使图里有任意大的 Vega 子图，也能按给定点选取有限多个组，补齐所缺的颜色。
 
 ### IX　从二阶到三阶，行列下标可以任意选择
 
@@ -39,7 +60,7 @@ $$
 s+\left\lfloor\frac{3K-1}{2}\right\rfloor .
 $$
 
-比如给定 3、4、5 个顶点时分别需要至多 5、8、9 个顶点。每个 $s$ 都有达到上界的无限图。原问题中含 Mycielski–Grötzsch 图的情形仍需另证。
+比如给定 3、4、5 个顶点时分别需要至多 5、8、9 个顶点。每个 $s$ 都有达到上界的无限图。含 Mycielski–Grötzsch 图的情形见[第 XIII 篇](papers/vega.md)。
 
 ### XII　要判断每个非平凡子群的非单位元素平均阶是否为整数，需要检查多少类子群？
 

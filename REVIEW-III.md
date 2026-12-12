@@ -1,8 +1,18 @@
-# Working notes IX–XII · Evidence and scope
+# Working notes IX–XIII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XIII · The local Brandt–Thomassé theorem
+
+[Manuscript](papers/vega.md) · [Primary source, Conjectures 5.6 and 5.7](https://arxiv.org/pdf/2406.10745v1#page=39) · [Journal version](https://doi.org/10.1002/jgt.70117) · [Regular blow-ups, Fact 4.2](https://arxiv.org/pdf/2002.01498v2#page=14)
+
+This completes the remaining branch of XI in the form of a proposed proof. We located the conjectures in the source and found no prior resolution in the targeted search. The theorem is for nonempty maximal triangle-free graphs of arbitrary cardinality. The size function is a worst-case minimum over envelopes of a specified set, with matching examples for every size. It does not assert that an infinite graph is a blow-up of one finite template.
+
+The proof uses LPR's local configuration lemmas. In their section 4 the ambient graph is finite by convention. Their proof of Theorem 5.9 identifies the choice of a largest template as the use of finiteness. We checked separately that the proof of the reliability assertion for index at least three is independent of that choice. Section 4 of the manuscript gives the witnesses, including the last green position when the index is three. In the unbounded case only the presence of the second cap is maximized.
+
+Separate internal reviews checked the two-color cube, the orientation of all three colors, the placement of witnesses inside gaps and beyond the ends, and transfer of outer types in both directions under replacement. The size proof received a second review after strengthening it to equality at every size. This included both short-word cases, the eight-vertex Andrásfai graph in the exceptional four-point case, all three residues modulo three, and the forced bottom vertices in the lower bounds. In particular the bounds at sizes 3, 4, 5, 6 and 12 are 11, 12, 14, 17 and 29. The proof is mathematical. There is no proof-assistant verification of XIII.
 
 ## IX · Four q-Narayana arrays
 
@@ -34,7 +44,7 @@ We checked the semigroup estimate when the gcd index is deleted, the inductive a
 
 [Manuscript](papers/andrasfai.md) · [Łuczak, Polcyn and Reiher, Conjectures 5.6 and 5.7](https://arxiv.org/pdf/2406.10745v1#page=39)
 
-This treats the branch with no Mycielski–Grötzsch graph under the indicated neighborhood conditions. The proof starts from the local constructions of [§3](https://arxiv.org/pdf/2406.10745v1#page=7). The finite maximal-copy argument is replaced with growth measured by the number of prescribed vertices retained. A second argument compresses an envelope by deleting consecutive empty positions in the short-edge Hamilton order. A forced common neighbor at each omitted position supplies matching lower bounds for every size. The review included the exceptional indices 1 and 2, the change of representatives, the projection of an induced six-cycle and sharpness in infinite examples. The branch involving Vega graphs remains open in this note.
+This treats the branch with no Mycielski–Grötzsch graph under the indicated neighborhood conditions. The proof starts from the local constructions of [§3](https://arxiv.org/pdf/2406.10745v1#page=7). The finite maximal-copy argument is replaced with growth measured by the number of prescribed vertices retained. A second argument compresses an envelope by deleting consecutive empty positions in the short-edge Hamilton order. A forced common neighbor at each omitted position supplies matching lower bounds for every size. The review included the exceptional indices 1 and 2, the change of representatives, the projection of an induced six-cycle and sharpness in infinite examples. The branch involving Vega graphs is treated separately in [XIII](papers/vega.md).
 
 ## XII · Integral mean element orders
 

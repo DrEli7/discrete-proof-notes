@@ -34,7 +34,7 @@ $\mathcal D_j$.
 an induced six-cycle forces a Mycielski–Grötzsch graph, as recalled below.
 Thus the theorem gives Conjecture 5.6 for graphs omitting that graph, and
 the implication in Conjecture 5.7 with $\ell=3$ under the same exclusion.
-The case containing a Mycielski–Grötzsch graph remains outside the argument.
+The case containing a Mycielski–Grötzsch graph is treated separately in [Note XIII](vega.md).
 
 We use the local constructions of [Section 3, pp. 7–10](https://arxiv.org/pdf/2406.10745v1#page=7)
 of the cited paper, spelling them out because the maximal choice in
