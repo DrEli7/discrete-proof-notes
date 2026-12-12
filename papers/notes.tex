@@ -1,0 +1,44 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[top=25mm,bottom=25mm,left=26mm,right=26mm,headheight=25pt]{geometry}
+\usepackage{xcolor,fancyhdr,tikz,booktabs}
+\definecolor{ink}{HTML}{152839}
+\definecolor{sea}{HTML}{00675F}
+\definecolor{muted}{HTML}{465F6D}
+\definecolor{paper}{HTML}{EFF6F4}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,pdfauthor={DrEli7 / AI-assisted working notes},pdftitle={Four notes on discrete mathematics}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\runname}{}
+\fancyhead[L]{\small\sffamily\color{sea}\bfseries DISCRETE MATHEMATICS\quad / \quad WORKING NOTES}
+\fancyhead[R]{\small\sffamily\color{muted}\runname}
+\fancyfoot[L]{\small\sffamily\color{muted}DrEli7 \quad / \quad 12 December 2026 \quad / \quad AI-assisted draft}
+\fancyfoot[R]{\sffamily\color{sea}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{sea}\leaders\hrule height .7pt\hfill}}
+\newcommand{\note}[3]{\clearpage\renewcommand{\runname}{#1\quad #2}%
+\pdfbookmark[0]{#1. #2}{note#1}%
+{\color{sea}\bfseries\sffamily NOTE #1\par}\vspace{3pt}
+{\LARGE\bfseries\raggedright #3\par}\vspace{5pt}}
+\newcommand{\topic}[1]{\par\medskip\noindent{\large\sffamily\bfseries\color{sea}#1}\par\nobreak\smallskip}
+\newcommand{\tagline}[1]{\par\noindent\textbf{\color{sea}#1.}\enspace}
+\newcommand{\refs}[1]{\par\medskip{\small\color{muted}\textbf{Sources.}\enspace #1\par}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\Irr}{\operatorname{Irr}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\ol}{\overline}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1.2em}
+\linespread{1.07}\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\begin{document}\color{ink}
+\input{groups}
+\input{paths}
+\input{inverse}
+\input{graphs}
+\end{document}

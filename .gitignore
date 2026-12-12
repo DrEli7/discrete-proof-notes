@@ -1,0 +1,7 @@
+tmp/
+*.log
+*.aux
+*.out
+*.toc
+*.olean*
+.lake/

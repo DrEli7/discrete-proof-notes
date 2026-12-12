@@ -1,0 +1,93 @@
+\note{II}{Planar networks}{A planar network for the Narayana interpolation kernel}
+Zeng's Question 13(3) asks for a network with explicit $q$-hypergeometric weights for all minors of a Narayana matrix. The available Edrei factorization uses zeros of a Jackson $q$-Bessel function. Here a diagonal step spanning two columns replaces the dependence on zeros.
+
+\topic{The kernel and a more general theorem}
+Use $(x;q)_d=\prod_{i=0}^{d-1}(1-xq^i)$. For $0<q<1$, $\theta>-1$ put $c=q^{\theta+1}$ and $B_d=(q;q)_d(c;q)_d$. The target lower triangular matrix is
+\[
+ K_{n,k}=\frac{q^{k(k-1)}B_n}{B_kB_{n-k}}\quad(0\le k\le n),\qquad
+ K_{n,k}=0\quad(k>n).
+\]
+Consider instead the Toeplitz matrix $T_{n,k}=v_{n-k}$ where
+\[
+ v_d=\frac{(-a;q)_d(-b;q)_d}{(q;q)_d(c;q)_d}\quad(d\ge0),\qquad v_d=0\quad(d<0).
+\]
+At $a=b=0$ we recover $K$ by multiplying row $n$ by $B_n$ and column $k$ by $q^{k(k-1)}/B_k$.
+
+\tagline{Theorem II}All minors of $T$, with rows and columns in increasing order, belong to $\NN[[q,a,b,c]]$. At real $a,b\ge0$, $0<q<1$, $0\le c<1$, the minor with row indices $n_1<\cdots<n_r$ and column indices $k_1<\cdots<k_r$ is positive exactly when $n_i\ge k_i$ for every $i$. A single sequence of explicit planar networks realizes all these minors in the limit. Every finite leading block also admits an exact finite network.
+
+\topic{A local recursion}
+Start at $(a_0,b_0,c_0)=(a,b,c)$ and iterate
+\[
+ (a_{i+1},b_{i+1},c_{i+1})=(b_i,qa_i,qc_i),\qquad
+ w_i=\frac{(a_i+c_i)(1+b_i)}{(1-c_i)(1-qc_i)} .
+\]
+Let $v_d^{(i)}$ use this triple, and $F_i(z)=\sum_{d\ge0}v_d^{(i)}z^d$. Heine's contiguous relation here reads
+\[
+ \boxed{\quad F_i=F_{i+1}+z w_i F_{i+2}.\quad}
+\]
+Indeed $v_d^{(i+1)}/v_d^{(i)}=(1+a_iq^d)(1-c_i)/((1+a_i)(1-c_iq^d))$. Subtract this from one and cancel the first factors of the products to get $v_d^{(i)}-v_d^{(i+1)}=w_i v_{d-1}^{(i+2)}$ for $d>0$. The constants agree. For Zeng's matrix this simplifies to
+\[
+ w_i=\frac{cq^i}{(1-cq^i)(1-cq^{i+1})}.
+\]
+
+\newpage
+\topic{Two kinds of steps}
+Fix height $H$ at least as large as every index of interest. At each height $0\le h\le H$ draw unit horizontal edges from column $i$ to $i+1$, for $0\le i\le M$. From $(i,h)$ add an edge to $(i+2,h+1)$ of weight $w_i$ whenever $i<M$ and $h<H$. No two edge interiors intersect. A diagonal skips the next possible starting column, so the gain series, up to the height cutoff, is
+\[
+ D_M(z)=\sum_{\substack{J\subseteq\{0,\ldots,M-1\}\\\text{no two consecutive}}}
+ z^{|J|}\prod_{i\in J}w_i.
+\]
+
+\begin{center}
+\begin{tikzpicture}[x=.90cm,y=.85cm,>=stealth, font=\small\sffamily]
+\foreach \y in {0,1,2}{
+ \draw[muted!70] (0,\y)--(10,\y);
+ \foreach \x in {0,...,10}{\fill[muted] (\x,\y) circle (1.35pt);}
+}
+\foreach \y in {0,1}{
+ \foreach \x in {0,...,4}{\draw[->,sea] (\x,\y)--(\x+2,\y+1);}
+ \foreach \x in {7,8,9}{\draw[->,muted] (\x,\y)--(\x,\y+1);}
+}
+\draw[->,very thick,sea] (0,0)--(2,1)--(3,1)--(5,2)--(10,2);
+\node[above,sea] at (3,2.2) {Skip one column};
+\node[above,muted] at (8.4,2.2) {Geometric steps};
+\foreach \x in {0,...,6}{\node[below,muted] at (\x,0) {\x};}
+\foreach \x/\lab in {7/1,8/q,9/q^2}{\node[below,muted] at (\x,0) {$\lab$};}
+\end{tikzpicture}
+
+{\small\color{muted}All horizontal edges point right. The highlighted path has weight $w_0 w_3$.}
+\end{center}
+
+Append $L$ columns, each separated by a unit horizontal step. In column $m=0,\ldots,L-1$ allow successive upward unit steps of weight $q^m$ before exiting horizontally. The path sum from height $k$ on the left to height $n$ on the right is
+\[
+ [z^{n-k}]\,D_M(z)\prod_{m=0}^{L-1}(1-q^mz)^{-1}.
+\]
+Height truncation loses no path between these endpoints since heights never decrease.
+
+\tagline{Limit}Two updates multiply $a_i,b_i$ by $q$, and $c_i=cq^i$. Thus $F_i$ tends coefficientwise in $z$ to $F_\infty=\sum_{d\ge0} z^d/(q;q)_d=\prod_{m\ge0}(1-q^mz)^{-1}$. The last identity follows by comparing coefficients in $(1-z)F_\infty(z)=F_\infty(qz)$.
+
+Expand the recursion until the first index at least $M$. The terminal factor is $F_M$ or $F_{M+1}$ according as the last step lands at $M$ or skips it. Replacing both by $F_\infty$ yields $D_M F_\infty$ exactly. Formally this replacement changes nothing through $q$-degree $D$ once $M\ge2D+2$. The geometric tail also stabilizes for $L>D$. Numerically, $\sum_i w_i<\infty$, so $[z^j]D_M\le(\sum_i w_i)^j/j!$. The error in each fixed coefficient tends to zero by the same replacement argument. Hence the path sums converge to $T_{n,k}$ in both senses.
+
+\newpage
+\topic{All minors and finite networks}
+In the finite network, planarity and the orders of the left and right endpoints rule out a disjoint routing with any inversion. The Lindstr\"om--Gessel--Viennot lemma therefore expresses the determinant as a sum of weights of vertex-disjoint path families. Every weight expands in $\NN[[q,a,b,c]]$. Determinants involve only finitely many entries, so the stabilization just proved gives the formal assertion for every minor.
+
+If some $n_i<k_i$, no order-preserving family exists. Conversely, keep all paths horizontal until the geometric columns. Let path $r$ take all its required upward steps in the first such column, path $r-1$ in the next, and continue downwards. Each path stops below the already raised paths and stays above the unraised ones. This gives a positive contribution independent of $M$ and of $L\ge r$, which proves strictness even if some $w_i$ vanish.
+
+For $K$, put the two positive diagonal factors on single edges entering and leaving each height. These operations work for every minor. The formal nonnegativity statement was proved for $T$. The factors $B_n$ contain negative coefficients, so this proof does not transfer coefficientwise nonnegativity to $K$. In particular, the argument leaves Zeng's polynomial Conjecture 12.8 open.
+
+\topic{An exact finite version}
+Here is a second option if an infinite limit is undesirable. Restrict $T$ to $A=(v_{i-k})_{0\le i,k\le H}$. Use the positive minors
+\[
+ \Delta_{ij}=\det A[i-j,\ldots,i\mid 0,\ldots,j],\quad
+ P_{ij}=\frac{\Delta_{ij}}{\Delta_{i-1,j-1}},\quad
+ \Delta_{i,-1}=1\ (i\ge-1) \quad (0\le j\le i\le H).
+\]
+In column $j=0,\ldots,H-1$, process rows $i=H,H-1,\ldots,j+1$ in that order. Subtract $m_{ij}=P_{ij}/P_{i-1,j}$ times row $i-1$ from row $i$.
+
+Before column $j$, each row $i\ge j$ equals the original row $i$ plus a combination of the previous $j$ original rows annihilating columns $0,\ldots,j-1$. Its entry in column $j$ is $P_{ij}$ by expanding $\Delta_{ij}$ after that row replacement. Bottom-up order keeps the preceding row unchanged during each subtraction until it has been used. This proves the description by induction and reduces the unit lower triangular matrix to $I$.
+
+Inverting the eliminations expresses $A$ as the product of $I+m_{ij}E_{i,i-1}$ in chronological order from left to right. Traverse these factors in reverse order from source to sink, since sources index columns. Each needs only horizontal wires and one rising edge of weight $m_{ij}$. All such weights are positive rational functions evaluated by finite determinants. This compression costs $H(H+1)/2$ chips. The earlier network gives the simpler local weights directly.
+
+\refs{J. Zeng, \href{https://arxiv.org/abs/2610.28691v2}{arXiv:2610.28691v2}, (12.1), Remark 12.15 and \S13(3).
+For the scalar contiguous relation and continued fraction see J. S. Kim and D. Stanton, \href{https://www.mat.univie.ac.at/~slc/wpapers/lattpath/KimStanton/KimStanton.pdf}{Three families of $q$-Lommel polynomials}, Theorem 5.3 and the discussion of (5.4).}

@@ -1,0 +1,119 @@
+\note{IV}{Annihilation and matching}{The connected annihilation gap and the enumeration of bipartite extremizers}
+Let $G$ be a finite simple graph of order $n$ and size $m$. Its annihilation number $a$ is the largest number of smallest degrees whose sum is at most $m$. Write $\alpha,\tau,\mu$ for its independence, vertex cover and matching numbers. Set $x=a-\alpha$. An independent set has degree sum at most $m$, so $x\ge0$.
+
+\topic{The connected maximum}
+Kadrawi and Levit determine the maximum over arbitrary graphs at fixed $\mu$. Requiring connectivity changes the answer for infinitely many $\mu$. We also count the isomorphism types in the connected bipartite real-equality problem posed on p.~40 of their paper.
+
+\tagline{Theorem IV.1}For every integer $\mu\ge1$,
+\[
+ \boxed{\ \max_{\substack{G\ {\rm connected}\\\mu(G)=\mu}}(a(G)-\alpha(G))
+       =2\mu-\ceil{\sqrt{6\mu-4}}.\ }
+\]
+Take a set $A$ of $a$ vertices of smallest degrees, $B=V(G)\setminus A$ and $c=|B|\ge1$. Write $e(A),\mu(A),\tau(A)$ for the size, matching number and cover number of the induced graph, and similarly for $B$. Cancelling the cross edges gives $e(A)\le e(B)$. Also $x=\tau-c\le\tau(A)$.
+
+For any graph $H$, $2\tau(H)\le |E(H)|+\mu(H)$. This follows by induction on the order. Delete a vertex of degree at least two, then add it to a cover of the remaining graph. If no such vertex exists the edges are a matching. Pairing the vertices of $B$ arbitrarily, leaving at most one out, gives at least $\floor{c/2}-\mu(B)$ missing pairs. Hence
+\[
+ 2x\le e(A)+\mu(A)\le e(B)+\mu-\mu(B)
+ \le \mu+\binom c2-\floor{c/2}. \tag{1}
+\]
+
+\tagline{The connectivity step}The endpoints of a maximum matching cover $G$, so $\tau\le2\mu$. If equality holds, its uncovered vertices $U$ form a maximum independent set. Every matched endpoint has a neighbour in $U$. The two ends of a matched edge have the same singleton neighbourhood in $U$, since two distinct neighbours would give an augmenting path of length three. Assign each matched edge to this unique neighbour. An edge between different assignments gives an augmenting path of length five, using the two matched edges and their two assigned vertices. Connectivity now gives $|U|=1$. Thus $G$ is the clique on $2\mu+1$ vertices. Its gap is $\mu-1$, within the bound since $(\mu+1)^2\ge6\mu-4$.
+
+\newpage
+\topic{An integer threshold and a matching construction}
+Otherwise $\tau\le2\mu-1$. Let $b=\floor{\sqrt{6\mu-4}}$. Since $6\mu-4$ is $2$ modulo $3$, it is not a square. Hence
+\[
+ b^2\le6\mu-5,\qquad (b+1)^2\ge6\mu-3 .
+\]
+If $c\ge b$ then $x=\tau-c\le2\mu-1-b$. For $1\le c<b$, (1) gives
+\[
+ 4x\le 2\mu+(c-1)^2\le2\mu+(b-2)^2\le 8\mu-4b-1 .
+\]
+Integrality again yields $x\le2\mu-1-b$.
+
+For the reverse bound put $p=\floor{b/2}$ and $s=\mu-1-p\ge0$ since $b\le\mu$. Take a clique of size $2p+2$ with a distinguished vertex $z$. Attach $s$ disjoint triangles by one edge from $z$ to one vertex in each triangle.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm, font=\small\sffamily]
+\foreach \i in {0,...,5} {\coordinate (P\i) at (60*\i:1.03);}
+\foreach \i in {0,...,5} {\foreach \j in {0,...,5} {\ifnum\i<\j \draw[muted!60] (P\i)--(P\j);\fi}}
+\foreach \i in {0,...,5}{\fill[sea] (P\i) circle(2.5pt);}
+\foreach \y in {-.77,.77}{
+ \draw[thick,sea] (P0)--(2.65,\y);
+ \draw[muted] (2.65,\y)--(3.52,\y+.49)--(3.52,\y-.49)--cycle;
+ \foreach \x/\dy in {2.65/0,3.52/.49,3.52/-.49} {\fill[ink] (\x,\y+\dy) circle (2.4pt);}
+}
+\node[above right] at (.99,.01) {$z$};
+\node[align=left,anchor=west,text=muted] at (4.25,0) {$\mu=5,\ b=5,\ p=2,\ s=2$\\[3pt]$a=7,\quad\alpha=3,\quad x=4$};
+\end{tikzpicture}
+\end{center}
+
+A perfect matching of the clique and one edge per triangle give $\mu$ edges. Deleting $z$ leaves matching number $p+s$, proving optimality. One can take one independent vertex from each block simultaneously, so $\alpha=1+s$ and $\tau=2\mu-1$.
+
+Choose $B$ as any $b$ clique vertices including $z$. Then $A=V\setminus B$ induces $s$ triangles and a clique of order $2-(b\bmod 2)$. Thus
+\[
+ e(A)=3s+1-(b\bmod2)\le\binom b2=e(B).
+\]
+Indeed, for even $b$ the required inequality is $6\mu\le b^2+2b+4$. For odd $b$ it is $6\mu\le b^2+2b+3$. Both follow from the second square bound, using evenness of $6\mu$ in the odd case. The degree sum of $A$ is therefore at most $m$. This yields $a\ge n-b$ and equality in the theorem. \hfill$\square$
+
+For example, at $\mu=6j^2$, $j\ge1$, the connected answer is $2\mu-6j$. The unrestricted answer in Theorem 6.4 of the cited paper is one larger. The file \texttt{formal/Threshold.lean} verifies the integer optimization, the clique comparison and the edge test above under their displayed numerical hypotheses. The graph arguments are given here.
+
+\newpage
+\topic{The bipartite problem}
+In a bipartite graph, K\H{o}nig's theorem gives $\tau=\mu$, so $x=\mu-c$. Then $x\le\tau(A)=\mu(A)\le e(A)\le e(B)\le c^2/4$, giving
+\[
+ x\le 2+\mu-2\sqrt{\mu+1}. \tag{2}
+\]
+For orientation, the floor of (2) is attained for every $\mu\ge1$ at every order $n\ge2\mu$. Set $b=\ceil{2\sqrt{\mu+1}}-2$, $y=\mu-b$. Thus $0\le y\le\floor{b^2/4}$. Take the balanced complete bipartite graph on $b$ vertices (a single vertex if $b=1$). Give each vertex one private leaf. At one vertex attach $y$ paths of length two, meeting only there, and $n-2\mu$ further leaves. A matching uses at most $b$ edges meeting the core and at most $y$ away from it, and these numbers are achieved together. Outside the core there are $y$ internal edges, so $a\ge n-b$ and $x\ge y$.
+
+\tagline{Real equality}We now count connected bipartite graphs with equality before rounding, assuming $\mu>0$. All inequalities in the chain above must be equalities, so $c=2r$, $\mu=r^2+2r$ and $x=r^2$ for an integer $r\ge1$. In particular, a core $B$ induces $K_{r,r}$ with parts $X,Y$. Outside it there are $r^2$ disjoint edges and some vertices isolated in $G[A]$, called singles below. A maximum matching must take every outside edge and match each core vertex to a distinct single. Conversely, this description suffices if each outside component touches the core. It forces $\mu=r^2+2r$, connectivity and $a\ge n-2r$ by $e(A)=e(B)$. Bound (2) then forces equality.
+
+This is a matching formulation of the template in Theorem 4.3 of Kadrawi and Levit. To count \emph{graphs}, forgetting which core was chosen is essential.
+
+\topic{Counting with a unique core}
+Call the following the ordinary records for two labelled sets $X,Y$. A record consists of three multisets.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item $U$ contains nonempty subsets of $X$, one neighbourhood per single on the $Y$ side. Define $V$ symmetrically on $Y$.
+\item $W$ contains pairs $(S,T)$ with $S\subseteq X,T\subseteq Y$, not both empty. For each pair add an outside edge. Its endpoint on the $Y$ side joins $S$, the one on the $X$ side joins $T$.
+\end{itemize}
+Require Hall's test on $U,V$. For every $J\subseteq X$, at least $|J|$ occurrences in $U$ must meet $J$, and likewise on $Y$. This is precisely the matching condition. Impose $|W|=r^2$ and $n=2r+2r^2+|U|+|V|$.
+
+\newpage
+\topic{Recognizing and removing ambiguity}
+Each core degree is at least $r+1$, and each outside degree is at most $r+1$. Every valid core has degree sum $m$ and maximizes it among $2r$ vertices. Indeed a larger sum would give an annihilating complement with strict inequality $e(A)<e(B)$, which is impossible by the equality chain. Conversely every maximizing set is a valid core by that chain. Thus all choices differ only at degree $r+1$.
+
+Retain an ordinary record in the unique-core list if either every core vertex occurs at least twice among its incident subsets, counting $U,V,W$, or no pair in $W$ has $S=X$ or $T=Y$. These alternatives say exactly that the minimum inside degree exceeds the maximum outside degree. Take orbits under the group $(S_r\times S_r)\rtimes C_2$ permuting the labels and exchanging sides, which interchanges $U,V$ and reverses the pairs in $W$. The bipartition is unique up to exchange, and all the remaining data can be read off the graph with its unique core.
+
+\tagline{Multiple cores}Let $D$ be all vertices of degree $r+1$. When inside and outside ties both exist, exchange any inside tie with any outside tie. The new core is valid and must still have $r$ vertices on each side. Thus all ties lie on one side, say the $X$ side. The vertices of higher degree are a set $X_0$ of size $h<r$ and the entire opposite core side $Y$ of size $r$. Set $t=r-h$ and $d=|D|$. Exactly $t$ ties are in the chosen core and $1\le d-t\le r^2$.
+
+Each tie joins all of $Y$ and has exactly one further neighbour, its partner. For an inside tie this partner must be a single by the matching condition. For an outside tie it is the other endpoint of its outside edge. The partners are distinct by the same matching condition and disjointness of the edges. Each partner's other neighbours form a subset of $X_0$. Record these $d$ subsets, including possible empty sets, in a multiset $L$.
+
+After setting aside the ties and their partners, make ordinary records $U,V,W$ on $X_0,Y$. Replace the earlier size constraints by the following tests.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item $|W|=r^2-d+t$, $n=h+r+2d+|U|+|V|+2|W|$, and $T\ne Y$ in every pair. Otherwise another outside endpoint would be a tie.
+\item Hall's tests hold on $U,V$. The partners used by inside ties are already committed and cannot help saturate $X_0$.
+\item Every member of $X_0$ appears at least twice in $U$, the first coordinates of $W$, and $L$ taken together.
+\end{itemize}
+Conversely use any $t$ ties in the core along with $X_0,Y$, joining $X_0$ completely to $Y$. Their partners become singles. The other $d-t$ pairs are outside edges. This constructs a valid graph. Every $Y$ vertex has at least $h+d+1>r+1$ neighbours, and partners have degree at most $h+1\le r$. The tests ensure that all other outside degrees are at most $r$. Thus the data are intrinsic to the graph up to $S_h\times S_r$.
+
+\newpage
+\topic{An exact count and a leading term}
+\tagline{Theorem IV.2}Let $E_r(n)$ denote the number of connected, unlabelled bipartite graphs of order $n$ attaining real equality in (2) with $\mu=r^2+2r$. Put $\mathcal G=(S_r\times S_r)\rtimes C_2$. With the cycle counts defined below, one has
+\[
+ E_r(n)=\frac{\sum_{g\in\mathcal G}F(g)}{2(r!)^2}
+  +\sum_{h=0}^{r-1}\ \sum_{d=r-h+1}^{r-h+r^2}
+    \frac{\sum_{g\in S_h\times S_r}F_{h,d}(g)}{h!\,r!}.
+\]
+For each $g$ take its cycles on the disjoint union of allowed types for $U,V,W$ in the first list and $U,V,W,L$ in the second. Assign each cycle an integer in $\{0,\ldots,n\}$, the common multiplicity of every type in the cycle. Count one for each assignment passing the corresponding tests above. The resulting sums are $F(g)$ and $F_{h,d}(g)$ respectively. This finite expression uses no graph isomorphism oracle.
+
+Indeed two records yield isomorphic graphs exactly when they lie in the same orbit. Necessity follows by recovery of the unique core or the tied side and the degree classes, then by reading the neighbourhoods of the outside components and partners. For sufficiency match identical multiset occurrences after the label permutation. The formula follows by Burnside's lemma. Choosing the least multiplicity vector of each orbit in any fixed type order gives representatives.
+
+\tagline{Growth at fixed $r$}Put $D=2(2^r-1)$, $T=4^r-1$. Then
+\[
+ E_r(n)=\frac{\binom{T+r^2-1}{r^2}}{2(r!)^2(D-1)!}\,n^{D-1}+O_r(n^{D-2}).
+\]
+For the identity in the first list there are $\binom{T+r^2-1}{r^2}$ choices for $W$. The $D$ remaining multiplicities sum to $n-2r-2r^2$, giving the leading term by stars and bars. Whenever every singleton subset occurs at least twice, Hall and uniqueness hold. Forcing even one of these counts below two costs at most $O_r(n^{D-2})$ choices. A nonidentity permutation moves some singleton type and hence leaves at most $D-1$ independent counts subject to the total size equation. In the tied list $L,W$ have bounded size, and the number of unbounded types is only $2^h+2^r-2\le D-1$. This proves the estimate.
+
+For $r=1$ and $n\ge6$, put $M=n-4$. If the one outside edge attaches at both ends, the two positive single counts sum to $M$ up to exchange, giving $\floor{M/2}$ types. For one-sided attachment orient $W$ as $(X,\varnothing)$. Uniqueness requires $|U|\ge1$, $|V|\ge2$, giving $M-2$ types. With ties, $h=0,d=2$ and the remaining $n-5$ singles have just one possible neighbourhood. Thus $E_1(n)=\floor{M/2}+M-1$. In particular $E_1(6)=2$ and $E_1(7)=3$.
+
+\refs{O. Kadrawi and V. E. Levit, \href{https://arxiv.org/abs/2607.01438v1}{arXiv:2607.01438v1}, Theorems 4.1, 4.3 and 6.4 and the sequel question on p.~40. The enumeration addresses the bipartite part of that question.}

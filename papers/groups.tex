@@ -1,0 +1,76 @@
+\note{I}{Conjugacy classes}{A sharp bound for the number of conjugacy classes}
+How much does one gain from knowing both the centre and the abelianization of a finite group? A bound from the minimum nonlinear character degree sees just the latter. Tracking the orbits under twisting recovers a term involving the centre and gives the equality cases.
+
+\topic{The bound}
+Let $G$ be a finite group. Put $n=|G|$, $z=|Z(G)|$, $a=|G/G'|$ and let $k$ count its conjugacy classes.
+
+\tagline{Theorem I}Take $p=2$ for \emph{any} finite group, or let $p$ be any prime for which $G$ is a $p$-group. Then
+\[
+\boxed{\quad p^2 k\ \le\ n+(p^2-p)a+p(p-1)z .\quad}
+\]
+Equality holds precisely when $G$ is nonabelian and either $|G'|=p$ or $G$ has an abelian subgroup of index $p$.
+
+For example, when $G$ is extraspecial of order $p^{1+2u}$, its derived group has order $p$, so the formula recovers $k=p^{2u}+p-1$. At $p=2$ the theorem reads $4k\le n+2a+2z$. This proves Conjecture 23 in Appendix C of Davila's Graffiti$^3$ preprint, even without its prime-power hypothesis.
+
+\topic{The cost of a character orbit}
+We use ordinary complex characters. The standard bound from the minimum nonlinear degree is $p^2k\le n+(p^2-1)a$. Our bound improves it precisely when $a>pz$. For example, the group of upper unitriangular $3\times3$ matrices over $\mathbb F_p$ has $a=p^2$ and $z=p$. Its direct square has $a=p^4$ and $z=p^2$, so the improvement in the bound for $p^2k$ is $(p-1)(p^4-p^3)$.
+
+ Let $X$ be the group of $a$ linear characters. Call an irreducible character \emph{high} if its degree $b$ exceeds $p$. Every nonlinear degree is at least $p$ in our setting. For a $p$-group the degrees are powers of $p$. By the degree-square sum, the desired inequality is equivalent to
+\[
+D:=\sum_{\chi\ {\rm high}}(\chi(1)^2-p^2)
+ =n+(p^2-1)a-p^2 k \ \ge\ (p-1)(a-pz).
+\]
+
+Let $S$ stabilize $\chi$ under multiplication by $X$, and set $s=|S|$. We claim $s\mid b^2$. In fact character orthogonality on $G/G'$ gives
+\[
+s=\sum_{\lambda\in X}\langle\lambda\chi,\chi\rangle_G
+=\frac{1}{|G'|}\sum_{g\in G'}|\chi(g)|^2.
+\]
+The isotypic summands of the restriction to $G'$ form one $G$-orbit, since the sum over each orbit is invariant. With $t$ types of common degree $f$ and multiplicity $e$, we get $s=te^2$ and $b=tef$. This proves the divisibility. The orbit contributes $a(b^2-p^2)/s$ to $D$.
+
+\newpage
+\topic{When the orbit estimate is tight}
+If $s<b^2$, then $b^2/s\ge p$ for a $p$-group, and it is at least $2$ in general. For a $p$-group $b\ge p^2$, so one such orbit contributes at least $(p-1/p)a$. For an arbitrary group at $p=2$ we have $b\ge3$, giving at least $10a/9$. Either is strictly greater than $(p-1)a$. The same bounds follow if there are at least $p$ high orbits, since $s\le b^2$ on each.
+
+Thus, when high characters exist, the only case left has fewer than $p$ high orbits, each with $s=b^2$. Fix one high $\chi$. The linear constituents of $\chi\bar\chi$ are exactly $S$, each once, by the inner product defining $S$. Their degrees exhaust $b^2$. Consequently
+\[
+ \chi\bar\chi=\sum_{\lambda\in S}\lambda=b^2\mathbf 1_H,\qquad
+ H=\bigcap_{\lambda\in S}\ker\lambda,\qquad [G:H]=b^2 .
+\]
+Here $\mathbf 1_H$ is the indicator on $G$. The index follows by averaging. In a unitary realization the trace has modulus $b$ exactly on scalar matrices. Thus $H$ is the scalar subgroup of $\chi$ and contains $G'$.
+
+\tagline{Orbit count}For $p=2$ there is just one orbit. For a $p$-group, $\chi|_{G'}=b\nu$ with $\nu$ a nontrivial linear character, since factoring through $G/G'$ would make $\chi$ linear. Twisting does not change $\nu$. Cyclotomic Galois conjugation preserves irreducibility and degree and sends $\nu$ to its unit powers. Indeed, conjugation permutes the primitive central idempotents of the split group algebra over $\mathbb Q(\zeta_n)$, whose coefficients are given by the irreducible character formula. If $\nu$ has order $p^j$, all $\varphi(p^j)\ge p-1$ powers occur by reduction of units modulo $p^j$. We therefore have exactly $p-1$ high orbits. They all have the same degree and scalar subgroup, since conjugation preserves $\chi\bar\chi=b^2\mathbf 1_H$ and twisting preserves it as well.
+
+\tagline{Recovering the centre}For any irreducible $\eta$ of degree $p$, consider $\chi\eta$. If it contains a high constituent $\rho$, then $\chi$ and $\rho$ are scalar on $H$. Their scalar characters there are invariant under $G$. Restricting the inclusion of $\rho$ into the tensor product to $H$ shows that the quotient of these characters (that of $\rho$ divided by that of $\chi$) occurs in $\eta|_H$. Its nonzero eigenspace is $G$-invariant, so all of $\eta$ is scalar on $H$.
+
+Otherwise all constituents have degree at most $p$, so their multiplicities sum to at least $b$. The sum of their squares gives
+\[
+ b\le\langle\chi\eta,\chi\eta\rangle_G
+ =\langle\eta|_H,\eta|_H\rangle_H\le p^2 .
+\]
+For a $p$-group $b\ge p^2$ forces equality on the right. For $p=2$, $b\ge3$ suffices since a representation of dimension two has squared character norm $1,2$ or $4$. The maximum forces scalar action, by the trace bound. Thus every irreducible is scalar on $H$. The regular representation is faithful, so $H=Z(G)$.
+
+\newpage
+\topic{Finishing the proof and identifying equality}
+In the preceding case $b^2=n/z$, and so
+\[
+ D=(p-1)\left(a-\frac{p^2z}{|G'|}\right)\ \ge\ (p-1)(a-pz).
+\]
+Here $|G'|\ge p$, with equality exactly when the displayed inequality is tight.
+
+Now suppose that there are no high characters. For abelian $G$ the original inequality has slack $(p-1)^2n>0$. Otherwise $D=0$, and the question becomes $a\le pz$. We use Isaacs and Passman's Theorem C 4.8 for character degrees in $\{1,p\}$. Either there is a normal abelian subgroup $A$ of index $p$, or $[G:Z(G)]=p^3$.
+
+\tagline{Abelian subgroup}In the first case choose $u\notin A$. The map $v\mapsto [v,u]$ on $A$ is a homomorphism with image $G'$ and kernel $Z(G)$. Indeed its image is invariant under $A$ and $u$, and the quotient by the image is abelian. A central element outside $A$ would generate $G$ together with $A$, contradicting noncommutativity. Thus $a=pz$. Conversely, any index-$p$ subgroup in our two settings is normal. If abelian, inducing a linear constituent from it shows via reciprocity that every irreducible has degree at most $p$.
+
+\tagline{Centre of index $p^3$}For a Sylow $p$-subgroup $P$ we have $G=PZ(G)$, since $P$ maps onto the $p$-group $G/Z(G)$. Hence $G'=P'$ has prime-power order. If $|G'|=p$, it is central (the conjugation action of $P$ on $C_p$ is trivial). Every noncentral class then has size $p$, since its commutators form a nontrivial subgroup of $G'$. The two formulas
+\[
+ k=z+(n-z)/p,\qquad p^2 k=n+(p^2-1)n/p
+\]
+would imply $n=p^2z$, impossible here. Thus $|G'|\ge p^2$ and $a\le pz$. If $a=pz$, then $k=z+(n-z)/p^2+(1-p^{-2})(a-z)$ exceeds $z+(n-z)/p^2$. Some noncentral $x$ has class size $p$ since all class sizes are powers of $p$. Its centralizer $C$ has $[C:Z(G)]=p^2$, and $Z(C)$ contains both $x$ and $Z(G)$. Thus $C/Z(C)$ is cyclic and $C$ is abelian.
+
+Finally, if $|G'|=p$ in either setting, $G'$ is central (also automatic for order two). The class-size formula above gives equality directly on substituting $a=n/p$. This proves both directions. \hfill$\square$
+
+\tagline{Conjecture 24}Its upper bound adds $(\mathrm{dl}(G)-2)/8$ to that of Conjecture 23. This is nonnegative for nonabelian $p$-groups. For abelian $G$ the earlier slack in the bound for $k$ is $n/4$, enough even for the trivial group with derived length zero.
+
+\refs{R. Davila, \href{https://doi.org/10.21203/rs.3.rs-8493329/v1}{Graffiti$^3$, v1}, Appendix C, p.~33, Conjectures 23--24.
+I. M. Isaacs and D. S. Passman, \href{https://msp.org/pjm/1965/15-3/pjm-v15-n3-p14-s.pdf\#page=17}{Pacific J. Math. 15 (1965), 877--903}, Theorem C 4.8, p.~892.}
