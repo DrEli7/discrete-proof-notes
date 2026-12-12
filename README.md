@@ -33,6 +33,22 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXIX · 有界系数与高重零点](papers/multiplicity.md) | [Foster 与 Krasikov，定理 1.1–1.5](https://intlpress.com/site/pub/files/_fulltext/journals/maa/2000/0007/0004/MAA-2000-0007-0004-a001.pdf#page=2) 及 [Erdélyi 的消失阶问题](https://arxiv.org/pdf/1406.2560#page=2) | 求出实、复系数最大重数的精确首项常数 $\pi/2$，证明近极值系数按平方数变号，改进子序列恢复上界 |
 | [XXX · 可消半群的增长与覆盖](papers/directed-growth.md) | [Grigorchuk，2026 年问题 4](https://arxiv.org/pdf/2611.16279#page=7)、[早期问题 2](https://arxiv.org/pdf/1111.0512#page=20) 和 [Biswas，第 9 节](https://arxiv.org/pdf/2605.10691#page=15) | 证明多项式增长的有限生成可消半群有正的归一化极限和幂次误差界。刻画有限集的有界平移覆盖，并求出子序列计数及其最大纤维的渐近式 |
 | [XXXI · 循环胜率](papers/cyclic-probabilities.md) | [Vuksanovic 与 Hildebrand，第 6 节](https://arxiv.org/pdf/2012.05198#page=20) | 确定不可实现概率的指数衰减率为 $\log 2$，求出首项与正误差的准确量级，给出线性时间判据和四维精确体积 |
+| [XXXII · 全部两两胜率](papers/pairwise-probabilities.md) | [Vuksanovic 与 Hildebrand，式 (6.1)](https://arxiv.org/pdf/2012.05198#page=20) 和 [Alon，第 4 节](https://web.math.princeton.edu/~nalon/PDFS/voting.pdf#page=7) | 求出独立与相关两种模型的可实现体积对数渐近式，证明最坏和典型锦标赛的最佳最小优势均为 $1/n$ 量级 |
+
+### XXXII　给每一对骰子指定胜率
+
+[完整证明](papers/pairwise-probabilities.md)　·　[比较概率问题](https://arxiv.org/pdf/2012.05198#page=20)　·　[锦标赛优势问题](https://web.math.princeton.edu/~nalon/PDFS/voting.pdf#page=7)
+
+只指定一圈相邻胜率时，随机目标几乎总能实现。若为全部 $m=\binom n2$ 对骰子各自均匀独立地指定胜率，情形就变了。令 $W_n$ 表示能用独立骰子同时达到所有目标的概率，$V_n$ 表示允许相关时的概率。两种模型都禁止平局。第 1 个定理给出
+
+$$
+\log W_n=-m\log n+O(m),\qquad
+\log V_n=-\tfrac12m\log n+O(m).
+$$
+
+若只指定每对谁占优势，任何锦标赛都能用每颗至多 $4n$ 面的公平骰子实现。所有获胜边都有相同的胜率，且至少为 $1/2+1/(16n)$。对几乎所有锦标赛，允许每颗骰子任意增加面数、调整权重，也无法把最小优势提高到超过 $1/n$ 的量级。要达到这个量级，平均每颗骰子至少需要线性数量的不同面值。
+
+证明把每个分布换成等权分位点，混合排序后分成小段。只知道每段中各种骰子分别出现多少次，就能控制整张表的总误差。第 6 节进一步求出在不同精度下覆盖所有可实现胜率表所需的近似表数量的对数量级。
 
 ### XXXI　随机指定一圈胜率，能做出这样的骰子吗？
 

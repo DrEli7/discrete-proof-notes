@@ -1,8 +1,18 @@
-# Working notes IX–XXXI · Evidence and scope
+# Working notes IX–XXXII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXII · Pairwise comparison volumes and tournament advantages
+
+[Manuscript](papers/pairwise-probabilities.md) · [Vuksanovic and Hildebrand, equation (6.1)](https://arxiv.org/pdf/2012.05198#page=20) · [Alon, Section 4](https://web.math.princeton.edu/~nalon/PDFS/voting.pdf#page=7)
+
+The sample space has one uniform coordinate per unordered pair. The two log-volume asymptotics allow errors of order $\binom n2$. Theorem 2 uses an additive advantage above one half. Its typical upper bound allows arbitrary independent real laws. Its construction uses fair dice at the endpoints in Section 3 and general weights for intermediate targets.
+
+The qualitative realization of small skew-symmetric deviations has a precedent in [Akin, Theorem 4.14 and Corollary 4.15](https://arxiv.org/pdf/1901.09477#page=28). [Angel and Davis](https://arxiv.org/pdf/1610.08595#page=7) give equal advantages of order $1/n^2$ with linearly many faces. The questions of strict wins, a uniform lower bound on all winning probabilities, and equal winning probabilities have different requirements. The dependent volume bound uses known weighted ordering and discrepancy estimates, with proofs included. Targeted searches did not establish priority for the quantitative statements.
+
+Two independent internal readings checked the finite-support reduction, triangular determinant, mirror construction and column sums in the quantile cover. Further checks covered the support count with block boundaries, the rounding of the box parameter, the packing after duplication of the receiving variables and the symmetrization of the convex ordering polytope. For the restriction at the end of Section 5 the orientation is sampled only after fixing the set of edges. The count of centers is unchanged when passing to those coordinates.
 
 ## XXXI · Cyclic comparisons
 
