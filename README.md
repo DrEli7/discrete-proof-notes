@@ -22,6 +22,17 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XVIII · 围长至少八的图](papers/girth-eight.md) | [Büyükçolak 与 Kuenzel，猜想 5.5](https://arxiv.org/pdf/2612.08962v1#page=19) | 证明最小度至少为二且围长至少为八的连通 well-ve-covered 图只能是九边形 |
 | [XIX · 排列中的大下降](papers/big-descents.md) | [Elizalde、Rivera Jr. 与 Zhuang，猜想 4.6](https://arxiv.org/pdf/2408.15111v2#page=28) | 证明剩余三个模式集的大下降数分布在支撑内部严格对数凹，结合已有结果覆盖整个猜想。另给加权推广的最佳常数 |
 | [XX · 线性 RSK 的整数谱](papers/rsk-prefixes.md) | [Stelzer 与 Yong，猜想 5.8、5.5](https://arxiv.org/pdf/2410.23009#page=25) | 给出所有二行权空间的整数谱判据，证明猜想 5.8 的二行情形。对两侧均至少三项的权，证明前两项和相等时必有非实特征值 |
+| [XXI · 最小度至少三时的围长上界](papers/girth-seven.md) | [Büyükçolak 与 Kuenzel，猜想 5.6](https://arxiv.org/pdf/2612.08962v1#page=20) | 证明最小度至少为三的非空 well-ve-covered 图必有长度至多六的圈，并给出围长至少七时关于有效支配集的结构定理 |
+
+### XXI　为什么最小度至少为三时一定有六条边以内的圈？
+
+[完整证明](papers/girth-seven.md)　·　[原猜想](https://arxiv.org/pdf/2612.08962v1#page=20)　·　[相关的猜想 5.5](papers/girth-eight.md)
+
+在图中选出一些两两不相邻的顶点，使每条边至少有一个端点被选中或邻接某个选中点。若所有无法继续删点的这种选法都选了同样多的点，图就称为 well-ve-covered 图。Büyükçolak 和 Kuenzel 证明了最小度至少为三时，最短圈的长度至多为七。第 XXI 稿把上界降到六，给出了猜想 5.6 的肯定证明。六能否达到，这篇稿件没有结论。
+
+证明分两步。先假设没有长度小于七的圈，在所有极小选法中取覆盖顶点最多的一种。若仍有顶点未覆盖，可以在一个七圈上轮换选中的两个顶点。逐一排除圈与外部的连接后，得到这个七圈必须独自构成一个连通分量。最小度至少为三时排除了这种例外，此时所有选中点的闭邻域恰好把图分块。再把两次局部替换合并，构造出比允许的最小值还少选一个点的方案，从而导出矛盾。
+
+第 10 节还给出了计数结论。对没有孤立点、围长至少七的这类图，所有极小选法的共同大小等于通常的支配数减去七圈分量的个数。
 
 ### XX　只看第一行和第一列，就能判断特征值是否全是整数吗？
 

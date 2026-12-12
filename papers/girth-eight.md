@@ -8,7 +8,7 @@ A vertex **ve-dominates** an edge if it is an endpoint or is adjacent to an endp
 
 **Theorem.** A connected well-ve-covered graph of minimum degree at least two and girth at least eight is the nine-cycle.
 
-This gives an affirmative answer to [Büyükçolak and Kuenzel, Conjecture 5.5](https://arxiv.org/pdf/2612.08962v1#page=19). Their [Theorem 4.4](https://arxiv.org/pdf/2612.08962v1#page=17) already treats girth nine and their Theorem 3.2 excludes larger girth. The new case is girth eight. Their separate [Conjecture 5.6](https://arxiv.org/pdf/2612.08962v1#page=20) concerns girth seven under minimum degree at least three and is outside this result.
+This gives an affirmative answer to [Büyükçolak and Kuenzel, Conjecture 5.5](https://arxiv.org/pdf/2612.08962v1#page=19). Their [Theorem 4.4](https://arxiv.org/pdf/2612.08962v1#page=17) already treats girth nine and their Theorem 3.2 excludes larger girth. The new case is girth eight. Their separate [Conjecture 5.6](https://arxiv.org/pdf/2612.08962v1#page=20) concerns girth seven under minimum degree at least three. See [Note XXI](girth-seven.md) for that case.
 
 We build on the three-center exchange in their Lemma 3.8 and the simultaneous exchange in their [Lemma 4.3](https://arxiv.org/pdf/2612.08962v1#page=15). At girth eight an additional pair can block a center, and two blocked centers need not give a forbidden short cycle. The proof below counts all blocked centers by deleting them together. It handles the additional pair by applying the exchange first to configurations with two degree-two centers.
 

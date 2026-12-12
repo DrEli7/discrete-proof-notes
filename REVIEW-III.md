@@ -1,8 +1,18 @@
-# Working notes IX–XX · Evidence and scope
+# Working notes IX–XXI · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXI · Minimum degree three and girth seven
+
+[Manuscript](papers/girth-seven.md) · [Büyükçolak and Kuenzel, Conjecture 5.6](https://arxiv.org/pdf/2612.08962v1#page=20) · [Earlier note on Conjecture 5.5](papers/girth-eight.md)
+
+Theorem 1 gives an upper bound of six, with no claim of sharpness. Theorem 2 permits leaves and identifies the precise exception to efficient domination for a minimal independent ve-dominating set maximizing vertex coverage. Only components that are seven-cycles can have uncovered vertices. Section 10 extends BK Corollary 3.6 and Lemma 3.8 to this setting with the stated hypotheses.
+
+The paper uses the maximization and private-neighbor method of BK Proposition 3.4. The argument at girth seven retains the cycles excluded in the original proof and analyzes their rotations. It does not assume the girth-eight domination result. The second part uses BK's block structure and develops a joint replacement of four centers.
+
+Internal readers checked the exchanges in both directions. In particular, the three shared neighbors in Section 4 come from the same original set. The minimization in Section 5 allows the outside set to change. The two blocked centers in Section 8 must be different, and deleting both leaves a smaller independent ve-dominating set, without any assumption that the joint replacement was minimal.
 
 ## XX · Spectra of linear RSK
 
@@ -28,7 +38,7 @@ Independent readings checked both derivations of the row, zero binomial entries 
 
 The source supplies [the distance-layer obstruction](https://arxiv.org/pdf/2612.08962v1#page=5), [efficient domination](https://arxiv.org/pdf/2612.08962v1#page=9), the three-center exchange and the [girth-nine argument](https://arxiv.org/pdf/2612.08962v1#page=15). The note isolates the two points at which an eight-cycle could interrupt that argument. Simultaneous deletion counts the blocked centers without excluding eight-cycles. The extra blocking pair creates another triangle of blocks and is handled first when two centers have degree two.
 
-Two independent readings checked the graph hypotheses, the four private edges, why simultaneous deletion preserves coverage and minimality, the two possible pairs, the degree equality in the simultaneous replacement, and both relabelings of the cycle. The argument permits extra neighbors away from the displayed cycle. The separate girth-seven question with minimum degree three is outside this proof.
+Two independent readings checked the graph hypotheses, the four private edges, why simultaneous deletion preserves coverage and minimality, the two possible pairs, the degree equality in the simultaneous replacement, and both relabelings of the cycle. The argument permits extra neighbors away from the displayed cycle. The girth-seven question with minimum degree three is treated separately in [Note XXI](papers/girth-seven.md).
 
 ## XVII · Exactly $p^3-1$ elements of order $p$
 
