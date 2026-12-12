@@ -1,12 +1,55 @@
 # 离散数学研究札记 · Discrete mathematics
 
-**[第二卷 · 读完整证明（PDF）](output/pdf/discrete-proof-notes-ii.pdf)**　·　[第一卷（PDF）](output/pdf/discrete-proof-notes.pdf)　·　[第二卷复核记录](REVIEW-II.md)　·　[第一卷复核记录](REVIEW.md)
+**[最新研究稿与复核记录](REVIEW-III.md)**　·　[第二卷 PDF](output/pdf/discrete-proof-notes-ii.pdf)　·　[第一卷 PDF](output/pdf/discrete-proof-notes.pdf)
 
-两卷共八篇英文研究稿。下文用中文列出问题、结论和证明思路。页码按各卷正文计算，封面目录可点击。文稿由 AI 辅助完成，尚未经过外部同行评审，未确立首创优先权。
+英文研究稿，附中文导读。原问题、已有进展、适用范围和可复现的检查分别列在各篇和复核记录中。这些是 AI 辅助研究稿，尚未经过外部同行评审，未确立首创优先权。
 
-The two volumes contain eight AI-assisted working notes. Each review record links the motivating papers and explains what was checked. The manuscripts are open to review. No priority claim is made.
+These are AI-assisted mathematical working notes. Proofs, limitations, primary sources and verification records are open to inspection. No claim of publication priority is made.
+
+## 新稿 · 2026 年 12 月 13 日
+
+| 正文 | 文献中的问题 | 本稿结论 |
+| --- | --- | --- |
+| [IX · 四个 Narayana 矩阵](papers/paired-minors.md) | [Zeng，猜想 12.8、问题 13(2)](https://arxiv.org/pdf/2610.28691v2#page=34) | 对四个矩阵的任意三阶子式证明逐系数非负。更高阶仍待解决 |
+| [X · 斐波那契铺砖](papers/fibonacci.md) | [Bergeron 等，问题 4.3、5.4](https://sigma-journal.com/2020/076/sigma20-076.pdf) 与 [Connelly 等，问题 5.7、5.8](https://arxiv.org/html/2605.12822v1#S5.SS3) | 在原路径骨牌铺砖上构造有理、普通及 Fuss 型 $q$-斐波那契 Catalan 数的组合解释，推广到任意最大公因数的归一化情形 |
+| [XI · 无限无三角形图](papers/andrasfai.md) | [Łuczak、Polcyn、Reiher，猜想 5.6、5.7](https://arxiv.org/pdf/2406.10745v1#page=39) | 证明不含 Mycielski–Grötzsch 子图的分支，求出给定顶点数下的最优上界 |
+| [XII · 元素平均阶](papers/hereditary.md) | [Tărnăuceanu，第 3 节条件 (2)](https://arxiv.org/pdf/2608.10036v1#page=4) | 给出有限群的局部检验、最小障碍群分类及取等构造。已查到 Chen 同题工作题录，重合范围待核实 |
+
+### IX　从二阶到三阶，行列下标可以任意选择
+
+设 $G(n,k)$ 为高斯二项式，令 $A(n,k)=G(n+1,k)G(n,k)/[k+1]_q$，$B(n,k)=G(n,k)^2$。四个矩阵分别取 $A(n,k), B(n,k), A(n+k,k), B(n+k,k)$ 为元素。原文已证明一、二阶情形。这里用一个三阶行列式恒等式处理 B 型，用平面网络和六个位置的排列处理 A 型。证明的有限部分只涉及路径条数，与行列下标的大小无关。
+
+[整数运算证明程序](formal/paired_minors.py)　·　[独立的多项式样例检验](checks/endpoints.test.mjs)
+
+### X　哪些铺砖计入有理 Catalan 多项式？
+
+令 $F_j$ 为斐波那契数，$H=F_{m+n}$，$G=F_{\gcd(m,n)}$。可以将原矩形中的全部路径骨牌铺砖分块，每块恰有 $H/G$ 个对象，对应的权指数依次为
+
+$$
+d,\ d+G,\ d+2G,\ \ldots,\ d+H-G.
+$$
+
+每块取指数最小的一个。当两边长的最大公因数是 1 或 2 时，所得生成函数正是原问题中的有理 Catalan 多项式。一般情形多出因子 $[G]_q$。选择规则使用有限匹配，匹配的存在性由代数论证保证。文中给出了完整逆操作与实例。
+
+### XI　无限图里能用多小的有限子图包住指定顶点？
+
+在至少有两个顶点、没有诱导六圈的极大无三角形图中，任给 $s\ge1$ 个顶点，考虑包含它们的有限诱导子图，要求它由某个 Andrásfai 图的每个顶点替换成非空独立集得到，原图的每条边替换为对应两集之间的全部边。令 $K=\lfloor(2s+1)/3\rfloor$，最坏情形下所需的顶点数恰为
+
+$$
+s+\left\lfloor\frac{3K-1}{2}\right\rfloor .
+$$
+
+比如给定 3、4、5 个顶点时分别需要至多 5、8、9 个顶点。每个 $s$ 都有达到上界的无限图。原问题中含 Mycielski–Grötzsch 图的情形仍需另证。
+
+### XII　要判断每个非平凡子群的非单位元素平均阶是否为整数，需要检查多少类子群？
+
+只需检查至多由两个元素生成、导长至多为 3 的可解子群。这两个限制分别都不能再降低。证明列出全部极小障碍，并构造一个阶为 $3^7\cdot 7$ 的群说明导长 2 不够。原作者的[文献目录](https://www.math.uaic.ro/~martar/articles.html)列出了 X. Chen 研究同一条件的工作，暂未取得正文，因此这里将分类作为独立推导呈现。
+
+---
 
 ## 第二卷　分离次数、组合证明、精确分母与禁团图
+
+**[阅读完整证明集（PDF）](output/pdf/discrete-proof-notes-ii.pdf)**　·　[英文 LaTeX 源码](papers/second.tex)　·　[文献与复核记录](REVIEW-II.md)
 
 | 正文 | 原问题 | 这篇稿件证明了什么 |
 | --- | --- | --- |

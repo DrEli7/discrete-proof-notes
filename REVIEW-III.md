@@ -1,0 +1,45 @@
+# Working notes IX–XII · Evidence and scope
+
+**13 December 2026** · English research drafts with a [Chinese overview](README.md)
+
+The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## IX · Four q-Narayana arrays
+
+[Manuscript](papers/paired-minors.md) · [Original question](https://arxiv.org/pdf/2610.28691v2#page=38) · [Definitions and examples](https://arxiv.org/pdf/2610.28691v2#page=34)
+
+Zeng's Theorem 12.12 proves coefficientwise nonnegativity of orders one and two. The new target is the entire third order, for all row and column triples. Our earlier [Note II](papers/paths.tex) establishes a different positivity assertion for a diagonally normalized matrix. Its normalization does not settle Conjecture 12.8.
+
+The proof for B uses a polynomial identity with three ordered two-by-two minors. The proof for A uses a paired-minor construction over a planar network and a finite cone calculation. The review checked the expansion, the copying of common endpoints, the factorial multiplicity of lane assignments and the two alphabet shifts. The group algebra method is related to [Rhoades–Skandera, §2](https://mathweb.ucsd.edu/~bprhoades/klimm.ps.pdf#page=4). We do not infer coefficientwise positivity from positivity at real inputs.
+
+Run these commands from the repository root.
+
+```sh
+python formal/paired_minors.py
+node --test checks/endpoints.test.mjs
+```
+
+- [Integer certificate](formal/paired_minors.py), Python 3.13.9. The script uses the standard library with assertions enabled. It verifies the full spanning cone and functional sign in sizes 2, 4 and 6. There were 2, 72 and 3,600 right actions respectively. In size 6 only six basis vectors give a nonzero functional value, each equal to one. This finite lemma is part of the general proof for A. It is a computer-assisted certificate without a proof-assistant formalization.
+- [Sample computation](checks/endpoints.mjs), Node 24.19.0. The six tests passed on the first attempt. They include all 12,544 order-three minors in the four leading eight-by-eight blocks, the triangular zero pattern, hand examples and checks at q = 1. OpenCode Go generated this separate helper and its tests using DeepSeek V4.1 Flash via the DeepSeek Harness connection. Codex inspected the diff, BigInt polynomial arithmetic, division with remainder, grid and TAP output before acceptance. The sample computation is independent of the cone proof.
+
+## X · Path–domino tilings
+
+[Manuscript](papers/fibonacci.md) · [Bergeron, Ceballos and Küstner, Problems 4.3 and 5.4](https://arxiv.org/pdf/1911.12785#page=12) · [Connelly et al., Problems 5.7 and 5.8](https://arxiv.org/html/2605.12822v1#S5.SS3)
+
+The [Evidence Press release](https://www.evidencepress.org/releases/rational-fibonacci-catalan-positivity/) gives positivity and a complete intersection. It explicitly distinguishes this from a model using the original tilings. Our construction uses the support of the weighted Koszul differentials, two matchings and an auxiliary-digit bijection. The [symmetry work of Schubr](https://research.luminaryoddities.org/all-research?edition=1&paper=two-bijections-for-the-symmetries-of-q-fibonomial-path-domino-tilings) is relevant prior work on strips and digits.
+
+We checked the semigroup estimate when the gcd index is deleted, the inductive argument for exactness, the selection of independent columns and the termination of both alternating walks. The examples at (4,3), (3,2) and (3,3) were traced separately. This is a finite global matching rule for individual tilings. Algebra proves existence of the matchings. We do not claim an efficient implementation or a local move on tiles. For gcd greater than two a normalization factor is essential.
+
+## XI · Finite envelopes in infinite graphs
+
+[Manuscript](papers/andrasfai.md) · [Łuczak, Polcyn and Reiher, Conjectures 5.6 and 5.7](https://arxiv.org/pdf/2406.10745v1#page=39)
+
+This treats the branch with no Mycielski–Grötzsch graph under the indicated neighborhood conditions. The proof starts from the local constructions of [§3](https://arxiv.org/pdf/2406.10745v1#page=7). The finite maximal-copy argument is replaced with growth measured by the number of prescribed vertices retained. A second argument compresses an envelope by deleting consecutive empty positions in the short-edge Hamilton order. A forced common neighbor at each omitted position supplies matching lower bounds for every size. The review included the exceptional indices 1 and 2, the change of representatives, the projection of an induced six-cycle and sharpness in infinite examples. The branch involving Vega graphs remains open in this note.
+
+## XII · Integral mean element orders
+
+[Manuscript](papers/hereditary.md) · [Tărnăuceanu, §3, condition (2)](https://arxiv.org/pdf/2608.10036v1#page=4)
+
+The [author's bibliography](https://www.math.uaic.ro/~martar/articles.html) lists a 2026 work by X. Chen on hereditary divisibility involving the sum of element orders. We verified the title but did not locate its full text. We cannot assess overlap. Read this as an independent derivation with a local test and sharpness examples. We make no claim that the classification is new. The condition on a single ambient group in (3) is a different problem.
+
+The arithmetic check included both orders of a repeated prime, the descent in the pair parameter and the strict bounds on the hypothetical integer for three primes. The structural argument uses the [Schmidt group theorem](https://arxiv.org/pdf/1207.1638#page=1). The review corrected the reduction of qz(zM−1) modulo qzM−1 to z−qz in §5. The last family is realized with an alternating trace form. The conditional three-prime item in the obstruction list does not presume existence of a triple.
