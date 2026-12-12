@@ -40,6 +40,23 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXXVI · 基尔霍夫对称函数](papers/kirchhoff.md) | [Siegl，问题 6.5](https://arxiv.org/pdf/2610.25036v1#page=27) | 对任意无环边多重图给出 Schur 系数的无权计数算法。对圈互不相交且每圈接点数有界的图给出可多项式时间验证的对象。刻画有向圈因子的支持与顶点细化的初等正性 |
 | [XXXVII · 半正定矩阵的秩与广义矩阵函数](papers/rank-immanants.md) | [Pate，推论 1](https://doi.org/10.1112/jlms/s2-46.1.65) 与 [Grone、Pierce](https://doi.org/10.1137/0609016) | 给出任意分拆的秩修正，判定哪些维数可取等，量化其余情形的差距。另证相关矩阵积和式的无维数下界 |
 | [XXXVIII · Pierce 猜想的五阶情形](papers/pierce-five.md) | [Frenzen 与 Fischer，1993](https://doi.org/10.1137/0614006) | 证明奇异五阶复相关矩阵的积和式最小值是 $185/128$，刻画全部取等矩阵并给出定量稳定性估计 |
+| [XXXIX · Pierce 猜想的充分大阶数](papers/pierce-large.md) | [Frenzen 与 Fischer 所述极小值问题](https://doi.org/10.1137/0614006) | 证明所有充分大的阶数都满足猜想及唯一性条件。对任意阶求出仅依赖最小特征值的最优统一下界，并证明维数无关的局部稳定性 |
+
+### XXXIX　Pierce 猜想至多还剩有限个阶数
+
+[完整证明](papers/pierce-large.md)　·　[五阶的独立证明](papers/pierce-five.md)　·　[原猜想与正单形值的严格单调性](https://doi.org/10.1137/0614006)
+
+设 $Y_n$ 的对角元素都是 1，其余元素都是 $-1/(n-1)$。本稿证明，对所有充分大的 $n$，奇异复相关矩阵的积和式至少为 $\operatorname{per}Y_n$，取等当且仅当矩阵是 $Y_n$ 的对角酉共轭。论证没有给出具体的起始阶数，因此与五阶的结果合起来，仍可能留有一段有限的空白。
+
+证明首先处理每个阶数都适用的问题。对于任意复相关矩阵 $A$，令 $t=1-\lambda_{\min}(A)$，则
+
+$$
+\operatorname{per}A\ge\frac{e^t}{1+t}.
+$$
+
+只要 $t>0$ 就严格大于右端。固定 $t$ 并允许阶数变化时，右端恰为下确界。特别地，所有有限阶奇异相关矩阵的积和式都严格大于 $e/2$。
+
+接着研究真正的极小点。若每个真主子矩阵都非奇异，两个下标上的变分会迫使非零特征值接近相等。第 7 节证明，在一个与维数无关的邻域内，积和式相对正单形的增量与非零谱的平方偏差同阶，并求出渐近比值的两个最优端点 $e/8$ 和 $e/4$。若存在更小的奇异主子矩阵，前面的严格下界能排除降阶过程一直落在固定小阶数上的可能。
 
 ### XXXVIII　五阶奇异相关矩阵的积和式最小值
 

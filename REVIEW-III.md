@@ -1,8 +1,18 @@
-# Working notes IX–XXXVIII · Evidence and scope
+# Working notes IX–XXXIX · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXIX · Pierce in sufficiently large orders
+
+[Manuscript](papers/pierce-large.md) · [Frenzen and Fischer, 1993](https://doi.org/10.1137/0614006) · [Tabata, 2016](https://www.sciencedirect.com/science/article/pii/S0024379516303640)
+
+The external input on the simplex sequence is its strict decrease. The integral for its limit and the two further asymptotic terms are derived in §5. A search for the conjecture, singular correlation matrices, large orders and the value $e/2$ did not identify a prior proof of the large-order statement in the results checked. The result in [Note XXXVIII](papers/pierce-five.md) for order five is logically independent of the proof here.
+
+Independent internal readings checked the complex inner product convention in (1), the factor $2m-1$ in (3), the Rayleigh constraint even at a multiple bottom eigenvalue, and differentiation of the minimum using a touching ray. For the upper bound on the largest squared kernel coordinate, positivity of $1-2\rho M$ precedes multiplication. The descent to smaller principal submatrices uses a strict bound in each fixed dimension, with compactness.
+
+The stability proof was reviewed separately. Checks included the second variation in real and imaginary directions, the path and cycle factorials, the integrated remainder bound at $s=1/8$, and the three-index subtraction in the linear term. The cross term in §7b uses $Eu=0$ on both sides and gives the error in (7.3). Both extremal slopes have explicit sequences. The proof does not provide a numerical cutoff or a verification of every order between five and the asymptotic regime.
 
 ## XXXVIII · Pierce in order five
 
