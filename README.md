@@ -18,6 +18,15 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XIV · 有限禁图刻画](papers/hexagon.md) | [Łuczak、Polcyn、Reiher，猜想 5.2](https://arxiv.org/pdf/2406.10745v1#page=37) 的修正版 | 证明使有限禁图刻画成立的最小邻接条件是 $\mathcal D_2$。此时至多检查 13 个顶点，在 $\mathcal D_3$ 下至多 12 个 |
 | [XV · Stanley 与 Sokal 的正性问题](papers/elementary.md) | [Stanley 的问题](https://mathoverflow.net/questions/475478/an-m-positivity-conjecture-related-to-bivariate-jacobi-trudi-matrices) 与 [Angarone 等，猜想 1.1、1.2、5.2、5.3](https://arxiv.org/pdf/2511.08969v1#page=2) | 证明 Stanley 猜想中最大部件不超过 3 的全部情形，推出 Sokal 猜想的所有三阶子式。给出三阶 immanant 的正性结论，并指出允许不同形状时的失效范围 |
 | [XVI · 素数阶子群的计数与分类](papers/prime-subgroups.md) | [Asboei，第 4 节问题 (1)、(3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) | 对奇素数 $p$ 和 $2\le k\le p$，分类恰有 $1+kp$ 个 $p$ 阶子群的有限群。给出中心扩张、环境群的构造和同构判据 |
+| [XVII · 恰有 $p^3-1$ 个 $p$ 阶元素](papers/prime-cube.md) | [Asboei，第 4 节问题 (1)、(3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) 中的 $k=p+1$ | 分类恰有 $p^3-1$ 个 $p$ 阶元素的有限群。证明混合情形必分裂出一个中央直因子，给出指定商群和作用时的存在判据 |
+
+### XVII　恰有 $p^3-1$ 个 $p$ 阶元素，会出现哪些群？
+
+[分类与证明](papers/prime-cube.md)　·　[原问题](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5)　·　[上一阶段的分类](papers/prime-subgroups.md)
+
+这个数对应 $p^2+p+1$ 个 $p$ 阶子群，其中 $p$ 为奇素数。在这个边界上，Sylow $p$ 子群可以不再循环，全部 $p$ 阶元素生成的特征子群 $L$ 的指数也可以被任意高次的 $p$ 幂整除。第 XVII 稿把 $L$ 的可能结构分为仿射群、三维初等交换群、Heisenberg 群和一类直积。直积的证明从数平面入手，找出每个平面都包含的同一条中心线，再用两次转移证明它是一个直因子。第 9 节还补全了 $k=1$ 的情形，与第 XVI 稿合起来覆盖全部 $1\le k\le p+1$。
+
+文中还给出从商群构造原群的条件。一个特殊现象发生在 $L$ 是三维初等交换群时。若 $p\ge5$，商群中任一 Sylow $p$ 子群至多有 $p^2+p+1$ 个 $p$ 阶子群，这个界可以达到。若 $p=3$，相应数量没有上界，但初等交换 $3$ 子群的秩仍然至多为三。
 
 ### XVI　恰有 $2p+1$ 个 $p$ 阶子群的有限群有哪些？
 

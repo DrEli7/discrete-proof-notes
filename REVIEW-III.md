@@ -1,8 +1,18 @@
-# Working notes IX–XVI · Evidence and scope
+# Working notes IX–XVII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XVII · Exactly $p^3-1$ elements of order $p$
+
+[Manuscript](papers/prime-cube.md) · [Asboei, §4](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) · [Hall–Kulakoff congruence](https://arxiv.org/pdf/2611.12790v1#page=2) · [Knapp and Schmid, Theorem A](https://doi.org/10.1515/jgth-2025-0052)
+
+The boundary $k=p+1$ admits noncyclic Sylow subgroups. The proof uses the reduced Sylow-number classification only for groups already known to have $p$-part $p$. The direct product case instead comes from the incidence of elementary abelian planes and two transfer maps. For comparison, [Blackburn's local structure results](https://hrcak.srce.hr/file/68582#page=2) and the [rank-two classification](https://arxiv.org/pdf/math/0407324#page=25) already cover related families of $p$-groups.
+
+Two separate readings checked the plane argument, the transfers on generators and kernel elements, the complements to inner automorphisms, both directions of the prescribed-action test, and the exceptional sign at three. The elementary abelian calculations were checked independently, including the collection formula, the rank-four exclusion at three, the two matrix examples and the family with $3^{2m-2}+4$ lines in the quotient.
+
+The rank bound applies to all odd primes. The stronger injection on all elements killed by $p$ in one Sylow subgroup of the quotient requires $p\ge5$. Section 9 adds the smaller boundary $p^2-1$ elements. Together with XVI the resulting structural statements cover $1\le k\le p+1$, with no classification claimed for larger $k$.
 
 ## XVI · Counting subgroups of prime order
 
