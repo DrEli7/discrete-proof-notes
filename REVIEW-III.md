@@ -1,8 +1,18 @@
-# Working notes IX–XXXVI · Evidence and scope
+# Working notes IX–XXXVII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXVII · Rank and immanants
+
+[Manuscript](papers/rank-immanants.md) · [Pate, Corollary 1](https://doi.org/10.1112/jlms/s2-46.1.65) · [Capelli scalar in the opposite order](https://sites.math.rutgers.edu/~sahi/Reprints/13Capelli-ERT.pdf#page=2)
+
+The rank-free immanant comparison follows by inducing the sign characters of the column groups. The new comparison studied here factors in the ambient dimension, before summing over block partitions. In the intermediate range the quantitative estimates give a further positive increment. Sharpness is claimed for the identified regimes over all loopless multigraphs, and separately for the universal overlap constant in (7).
+
+Independent readings covered the Capelli eigenvalue shift, Pieri dominance, Haar normalization and the exchange arguments in both graph regimes. In the sparse test the first nonmatching complement on a basis-exchange path is still colorable. In the dense test the spanning color may depend on the partition and the component. The overlap bounds were checked with complex adjoints, changing frames at each step, and the complementary diagram reversed. The improved stretch in §8 uses the geometric mean of the successive scalar ratios.
+
+[Grone and Pierce](https://doi.org/10.1137/0609016) give the Frobenius comparison used for context in §8. For (16) we checked the derangement count by ordered slots, the contributions with two, three and four distinct indices in the second moment, and the endpoint arithmetic after rounding the group count down. The use of [Lieb's inequality](https://doi.org/10.1512/iumj.1967.16.16008) permits singular correlation matrices. None of these estimates identifies the minimum for general singular correlation matrices.
 
 ## XXXVI · Kirchhoff symmetric functions
 

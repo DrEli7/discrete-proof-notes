@@ -38,6 +38,23 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXXIV · 字母对计数与 A140348](papers/word-comparisons.md) | [OEIS A140348 的有理性猜测](https://oeis.org/A140348) 和 [Lejeune、Rigo、Rosenfeld，定理 11](https://arxiv.org/pdf/2001.11732#page=8) | 求出八次首项，证明下一项为负七次量级，生成函数以单位圆为自然边界。推广到任意指定字符对组成的图 |
 | [XXXV · 二元三阶子序列计数](papers/binary-triples.md) | [Nilforoushan 与 Parvaresh，定理 7.12](https://arxiv.org/pdf/2609.23106#page=19) | 在已知九次增长阶的基础上求出超越首项系数，证明误差为负八次量级。求出固定二阶计数时的局部渐近式与两处非对称最优比例 |
 | [XXXVI · 基尔霍夫对称函数](papers/kirchhoff.md) | [Siegl，问题 6.5](https://arxiv.org/pdf/2610.25036v1#page=27) | 对任意无环边多重图给出 Schur 系数的无权计数算法。对圈互不相交且每圈接点数有界的图给出可多项式时间验证的对象。刻画有向圈因子的支持与顶点细化的初等正性 |
+| [XXXVII · 半正定矩阵的秩与广义矩阵函数](papers/rank-immanants.md) | [Pate，推论 1](https://doi.org/10.1112/jlms/s2-46.1.65) 与 [Grone、Pierce](https://doi.org/10.1137/0609016) | 给出任意分拆的秩修正，判定哪些维数可取等，量化其余情形的差距。另证相关矩阵积和式的无维数下界 |
+
+### XXXVII　矩阵的秩会把下界提高多少
+
+[完整证明](papers/rank-immanants.md)　·　[此前的广义矩阵函数比较](https://doi.org/10.1112/jlms/s2-46.1.65)　·　[图上的计数问题](papers/kirchhoff.md)
+
+把一组向量分成若干组，分别求每组的 Gram 行列式，再把这些行列式相乘。固定每组大小，对全部有序分法求和，结果记为 $b$。这个数能给出对应广义矩阵函数的下界。假设只有两组，大小为 $r\ge s$，向量总秩为 $\rho$。本稿将已有下界中的系数 $(r-s+1)/(r+1)$ 提高到 $(r-s+1)/(\rho-s+1)$。只要 $b>0$，新系数对每组可行的维数都是最优的，甚至只用多重图的关联矩阵就能取等。
+
+第 1–5 节处理任意多组。去掉所有满秩组后，剩下各组的大小之和或各组的余维数之和，至少有一个不超过 $\rho$，才存在能取等的例子。第 6–8 节在两个和都超过 $\rho$ 时给出了额外的正增量。
+
+第 9 节用另一种办法处理任意阶复相关矩阵 $A$。令 $S$ 为所有非对角元素的模平方之和，上下三角分别计算。把下标随机分组，再按置换移动的下标个数估计每组的积和式，得到
+
+$$
+\log\operatorname{per}(A)\ge \frac1{179}\min\{S,\sqrt S\}.
+$$
+
+这个下界与矩阵阶数无关。常数尚未优化。
 
 ### XXXVI　怎样用带根森林数出 Schur 系数
 
