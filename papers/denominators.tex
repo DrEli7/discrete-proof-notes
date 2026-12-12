@@ -1,0 +1,95 @@
+\note{VII}{Exact denominators}{Which factors survive in a quotient of basic hypergeometric series?}
+Write $(x;q)_d=\prod_{i=0}^{d-1}(1-xq^i)$, including $(x;q)_0=1$. Let $q$, the $s+1$ upper parameters $a_i$, and the $s$ lower parameters $c_l$ be algebraically independent over $\mathbb Q$, with $s\ge1$. Work over the fraction field of $\mathcal R=\mathbb Z[q,\mathbf a,\mathbf c]$. Choose nonnegative integer shifts $A_i,h_l$, with at least one positive. Define
+\[
+ F_d=\frac{\prod_i(a_i;q)_d}{(q;q)_d\prod_l(c_l;q)_d},
+ \qquad H_d=\frac{\prod_i(a_i q^{A_i};q)_d}{(q;q)_d\prod_l(c_l;q)_{d+h_l}} .
+\]
+Let $F=\sum_{d\ge0}F_d z^d$, $H=\sum_{d\ge0}H_d z^d$, $M=H/F$ and $M_n=[z^n]M$. Thus $F$ is a $ {}_{s+1}\phi_s$ series. The shifted series $H$ includes the factor $\prod_l(c_l;q)_{h_l}^{-1}$.
+
+\tagline{Theorem VII.1}For every $n\ge0$ the reduced denominator of $M_n$ in $\mathcal R$, normalized to have constant term one, is exactly
+\[
+ \boxed{\displaystyle
+  \prod_{l=1}^{s}\ \prod_{r=1}^{n+h_l}
+  (1-c_l q^{r-1})^{\left\lfloor (n+\min(h_l,r))/r\right\rfloor}.}
+\]
+Each displayed multiplicity is necessary. For example, with $s=1$, $h_1=1$ and $n=4$ this gives
+\[
+ (1-c)^5(1-cq)^2(1-cq^2)(1-cq^3)(1-cq^4).
+\]
+For this unit lower shift the choices $(A_1,A_2)=(1,1),(1,0)$ give the normalized quotients of Kim--Stanton, Conjectures 8.3 and 8.4. The published questions ask for an integral numerator over a prescribed denominator. The online proofs cited below already address that request. Here we determine minimality and allow arbitrary simultaneous forward shifts in any rank.
+
+\topic{How often can one factor occur?}
+Fix a lower parameter $c=c_l$, put $h=h_l$, and take $x=1-cq^{r-1}$ with $r\ge1$. Use the finite coefficient expansion
+\[
+ M_n=\sum_{L\ge0}(-1)^L
+ \sum_{\substack{j+d_1+\cdots+d_L=n\\ j\ge0,\ d_i\ge1}}
+ H_j F_{d_1}\cdots F_{d_L}. \tag{1}
+\]
+A single $F_d$ contributes one pole at $x=0$ if $d\ge r$, and $H_j$ does so if $j\ge J=\max(0,r-h)$. For $r>n+h$ there is no pole. Otherwise the maximum possible number in a term is
+\[
+ t=1+\floor{(n-J)/r}=\floor{(n+\min(h,r))/r}.
+\]
+Indeed a term using an $H$-pole costs at least $J$ indices for that pole, while one without it has at most $\floor{n/r}\le t$ poles.
+
+\newpage
+\topic{Eliminating all factors that depend on $q$ alone}
+Formula (1) still permits denominators from $(q;q)_d$. We derive a second description with a different list of possible factors. Put $\tau f(z)=f(qz)$,
+\[
+ R=\frac{\tau F}{F},\qquad W_j=\frac{\tau^j F}{F}=\prod_{i=0}^{j-1}\tau^i R.
+\]
+For $n>0$, the coefficient of $z^n$ in $W_j$ is $(1+q^n+\cdots+q^{(j-1)n})R_n$ plus a polynomial in $q$ and earlier $R_i=[z^i]R$. The multiplier for $j=0$ is zero. Comparing successive coefficients of $F$ gives
+\[
+ (1-\tau)\prod_l(1-c_l\tau/q)F=z\prod_i(1-a_i\tau)F .
+\]
+Divide by $F$. On the left every $(1-\tau)\tau^j F$ becomes $W_j-W_{j+1}$, with multiplier $-q^{jn}$ on $R_n$. On the right only earlier coefficients occur. Thus the total multiplier is
+\[
+ -\prod_l(1-c_l q^{n-1}).
+\]
+By induction from $R_0=1$, the coefficients of all $W_j$ belong to $\mathcal R$ with just $q$ and the factors $1-c_l q^b$ for $b\ge0$ inverted.
+
+The finite shift identity, read coefficient by coefficient, is
+\[
+ \prod_l(c_l\tau;q)_{h_l}\ H
+   =\frac{\prod_i(a_i\tau;q)_{A_i}}{\prod_i(a_i;q)_{A_i}}\,F .
+\]
+Indeed the operators act at degree $d$ by replacing $\tau$ by $q^d$. Divide again by $F$ and use $\tau^j H/F=W_j\,\tau^j M$. Since $W_j(0)=1$, the multiplier on $M_n$ is $\prod_l(c_l q^n;q)_{h_l}$. This gives a recursion starting at $n=0$. It allows only the previous factors and the factors of $\prod_i(a_i;q)_{A_i}$ in denominators.
+
+The ring $\mathcal R$ is a unique factorization domain. None of $q$ or the upper-parameter factors divides any denominator allowed by (1). No factor of any $(q;q)_d$ occurs in the second list. Each $1-c_l q^b$ is primitive and linear in $c_l$, and the factors for different $(l,b)$ are nonassociate. Intersecting the two lists proves the claimed denominator is sufficient over the integers.
+
+\topic{How to detect a surviving pole}
+For the reverse direction fix $r\le n+h$ and use the operation
+\[
+ \rho(M_n)=\left.x^t M_n\right|_{c=q^{1-r}} .
+\]
+Only terms of (1) with $t$ poles contribute. In such a term evaluate each pole factor $B$ by its value $\widehat B=(xB)|_{c=q^{1-r}}$ and every other factor by ordinary substitution. It is enough to exhibit one specialization of the remaining parameters with $\rho(M_n)\ne0$.
+
+\newpage
+\topic{Preventing cancellation}
+Use real $0<q<1$. Set all other lower parameters to zero unless indicated. Set one upper parameter to $1-\varepsilon$ and all others to zero. Each $F_d$ with $d>0$ contains $\varepsilon$. At a pole the $r-1$ factors preceding $x$ in the lower product are negative and the rest are positive.
+
+\tagline{Some upper shift is positive}Choose $1-\varepsilon$ in such a position. In $[\varepsilon^{t-1}]\rho(M_n)$ there must be exactly $L=t-1$ factors $F_{d_i}$, all with poles, and $H_j$ must have a pole. All $[\varepsilon]\widehat F_{d_i}$ and $[\varepsilon^0]\widehat H_j$ have sign $(-1)^{r-1}$. Thus all contributions have the same nonzero sign, including the one with each $d_i=r$ and $j=n-(t-1)r$.
+
+\tagline{All upper shifts vanish}Now $H_j$ also contains $\varepsilon$ for $j>0$. The case $n=0$ follows from $M_0=H_0$, so assume $n>0$. We distinguish three cases.
+
+\textbf{1. $r\le h$.} If $t\ge2$, the same coefficient $[\varepsilon^{t-1}]$ forces $j=0$ and $L=t-1$ with all $d_i\ge r$. Such compositions exist since $n\ge(t-1)r$, and again all signs agree. If $t=1$ then $0<n<r$. Only $H_n-H_0F_n$ contributes at first order, giving
+\[
+ [\varepsilon]\rho(M_n)
+ =\frac{\widehat H_0}{1-q^n}
+ \left(\frac1{(cq^h;q)_n}-\frac1{(c;q)_n}\right)_{c=q^{1-r}} .
+\]
+The bracket tends to one as $q\downarrow0$, since $h+1-r>0$ and each of the $n$ factors in $(c;q)_n$ diverges in magnitude.
+
+\textbf{2. $r>h>0$.} Use $[\varepsilon^t]$. There are only two patterns. Either $L=t-1$, $j\ge r-h$ and all factors have poles, or $L=t$, $j=0$ and all $F$ factors have poles. The former occurs by taking every $d_i=r$. As $q\downarrow0$, the linear coefficient of each pole factor in either pattern is asymptotic to
+\[
+ (-1)^{r-1}q^{r(r-1)/2},
+\]
+by multiplying the $r-1$ preceding factors. Hence the first pattern has a nonzero leading sum of like signs. The second has the extra factor $H_0=1/(q^{1-r};q)_h\to0$, so cannot cancel it.
+
+\textbf{3. $h=0$.} Keep a different lower parameter $b\in(0,1)$ with shift $h'>0$. At order $\varepsilon^t$ the same two patterns now pair by ordered compositions of $n$ into $t$ parts at least $r$. Replace the first factor $H_j$ by $H_0 F_j$. The signs from $(-1)^L$ are opposite but
+\[
+ \frac{[\varepsilon]\widehat H_j}{H_0[\varepsilon]\widehat F_j}
+  =\frac{(b;q)_j}{(b q^{h'};q)_j}\in(0,1).
+\]
+The paired differences all have the same strict sign. This proves the theorem. \hfill$\square$
+
+\refs{\href{https://www.mat.univie.ac.at/~slc/wpapers/lattpath/KimStanton/KimStanton.pdf\#page=24}{Kim--Stanton, p.~24}. Prior integral numerator results at trureturing for \href{https://www.trureturing.org/research/ks2105-2phi1denom/}{8.3} and \href{https://www.trureturing.org/research/ks2105-single-2phi1denom/}{8.4}.}

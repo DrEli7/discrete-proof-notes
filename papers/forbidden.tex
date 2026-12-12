@@ -1,0 +1,158 @@
+\note{VIII}{Forbidden cliques}{How much can the annihilation number overestimate independence in a clique-free graph?}
+
+Kadrawi and Levit ask for a tight bound on the annihilation gap of triangle-free graphs in Problem 5.4 of their 2023 preprint. Following the surrounding results, we fix the matching number $\mu$ and allow the order to vary. We determine the order of the first correction to $2\mu$, give explicit bounds on its coefficient and reduce each finite instance to a bounded search. The precise triangle-free coefficient and a closed formula remain open here.
+
+\topic{Two scales for the deficit}
+For a finite simple graph $G$ of order $n$ with $m$ edges, let $a$ be the largest $k$ for which the $k$ smallest degrees sum to at most $m$. Write $\alpha,\tau,\mu$ for the independence, vertex cover and matching numbers. For $r\ge3$ let
+\[
+ f_r(\mu)=\max\{a(G)-\alpha(G): K_r\not\subseteq G,\ \mu(G)=\mu\},
+ \qquad D_r(\mu)=2\mu-f_r(\mu).
+\]
+The maximum exists for every integer $\mu\ge1$. A path on $2\mu$ vertices qualifies, and the gap is an integer between zero and $\tau=n-\alpha\le2\mu$. Indeed independent sets have degree sum at most $m$, and the endpoints of a maximum matching cover all edges.
+
+\tagline{Theorem VIII.1}Put $L=\mu^{2/3}(\log\mu)^{1/3}$, with natural logarithms. As $\mu\to\infty$,
+\[
+ \boxed{\quad \sqrt[3]{18}\ \le\ \liminf\frac{D_3(\mu)}L
+ \ \le\ \limsup\frac{D_3(\mu)}L\ \le\ \sqrt[3]{36}.\quad}
+\]
+The same bounds hold for the maximum restricted to connected graphs. For each fixed $r\ge4$, Theorem VIII.2 gives a limit on the smaller scale $\sqrt\mu$. One reason for the change is that a disjoint triangle contributes two to the cover number at a cost of just one matching edge.
+
+\topic{A common starting point}
+Choose a set $A$ of $a$ vertices with degree sum at most $m$, write $B=V(G)\setminus A$, $c=|B|$, and let $e(U)$ count edges within $U$. The cross edges cancel, so the degree sum condition is exactly $e(A)\le e(B)$. Put
+\[
+ x=a-\alpha=\tau-c,\qquad \delta=2\mu-\tau,\qquad D=2\mu-x=c+\delta .
+\]
+Here $D$ is the deficit of a single graph. An upper bound on the minimum deficit requires a construction.
+
+To see the trade-off, making $B$ small reduces the cost $c$, but it also limits the edges available inside $A$. In a triangle-free graph, a large sparse part of $A$ forces a large independent set. We first locate this part even when $n$ is much larger than $2\mu$.
+
+\newpage
+\topic{The triangle-free lower bound}
+The Tutte--Berge formula gives a vertex set $S$ such that $n-2\mu$ is the number of odd components of $G-S$ minus $|S|$. For each component $Q$ put $\eta_Q=1$ if its order is odd and $0$ otherwise. Combining independent sets in different components gives
+\begin{align}
+ 2\mu &=2|S|+\sum_Q (|Q|-\eta_Q), \tag{1}\\
+ \delta &=\alpha-(n-2\mu)\ \ge\ |S|+\sum_Q(\alpha(Q)-\eta_Q). \tag{2}
+\end{align}
+Every term on the right of (2) is nonnegative. In a triangle-free graph each component of order at least two contributes at least one, since an odd clique of order at least three is forbidden.
+
+It suffices to consider sequences with $D=O(L)$. Pass to a subsequence with $c/L\to u\ge0$. Keep only components of order greater than $\log\mu$, and inside those keep only vertices in $A$. Call the resulting induced graph $H$ and put $N=|H|$.
+
+The discarded components contribute $O(L\log\mu)=o(\mu)$ to (1), since singletons contribute zero. The number of retained components is $o(L)$. Indeed, their independence numbers tend uniformly to infinity. A triangle-free graph of order $v$ and maximum degree $\Delta$ has independence number at least $\max\{\Delta,v/(\Delta+1)\}$ by taking a neighbourhood or using a greedy algorithm. Now apply (2). Indeed for $b$ retained components the sum of their independence numbers is at most $\delta+b$ by (2). The minimum of these numbers tends to infinity whenever $b>0$, so $b=o(L)$. Removing $B$ costs at most $c$ vertices. Consequently
+\[
+ N=(2+o(1))\mu,\qquad \alpha(H)\le\delta+o(L),\qquad
+ |E(H)|\le e(B)\le c^2/4 ,
+\]
+where the last inequality is Mantel's theorem.
+
+The average degree of $H$ tends to infinity, since $\alpha(H)=o(N)$ and the greedy random ordering bound gives $\alpha(H)\ge N/(1+\text{average degree})$. For any fixed $\varepsilon>0$ this degree is eventually at most
+\[
+ d_*=\frac{(u+\varepsilon)^2L^2}{2N}.
+\]
+Shearer's triangle-free independence bound and monotonicity of $(\log d)/d$ for $d>e$ yield
+\[
+ \delta+o(L)\ge (1-o(1))\frac{N\log d_*}{d_*}
+  =\left(\frac{8}{3(u+\varepsilon)^2}+o(1)\right)L .
+\]
+Here $\log d_*\sim(\log\mu)/3$. In detail, $N\log d_*/d_*=2N^2\log d_*/((u+\varepsilon)^2L^2)$ and $L^3=\mu^2\log\mu$. Letting $\varepsilon$ decrease to zero excludes $u=0$ and gives the lower bound $\min_{u>0}(u+8/(3u^2))=\sqrt[3]{18}$.
+
+\newpage
+\topic{A triangle-free graph with a perfect matching}
+We build a graph on precisely $2\mu$ vertices. The sparse part must have small independence number and controlled maximum degree. We give the probabilistic details since the degree grows with the order.
+
+\tagline{Auxiliary claim}Fix $0<\varepsilon<1/10$. If $N\sim\mu$ and $d$ is of order $\mu^{1/3}(\log\mu)^{2/3}$, then for all sufficiently large $\mu$ there is a triangle-free $F$ on $N$ vertices with
+\[
+ \Delta(F)\le(1+\varepsilon)d,\qquad
+ \alpha(F)< k=\ceil{(2+\varepsilon)N\log d/d}.
+\]
+In the independent-edge model with $p=d/N$, forbid each triangle, each independent $k$-set and each vertex degree exceeding $(1+\varepsilon)d$. Use the asymmetric Lov\'asz local lemma, joining events that share an edge variable. Their respective weights are
+\[
+ 2p^3,\qquad \exp\bigl(-(1-\eta)p\tbinom{k}{2}\bigr),\qquad \exp(-\gamma d/2),
+\]
+where $(1-\eta)(2+\varepsilon)>2$ with $\eta>0$, and the Chernoff bound gives probability at most $\exp(-\gamma d)$ for each degree event with some fixed $\gamma>0$.
+
+All nontriangle weights together sum to $o(1)$. Indeed $\log\binom Nk\le k\log(eN/k)\sim k\log d$ as an upper estimate, while $(1-\eta)p\binom k2/(k\log d)$ tends to a number greater than one. An event using $t$ variables meets at most $tN$ triangle events. The product of one minus each neighbouring weight is at least
+\[
+ \exp(-4tNp^3-o(1)).
+\]
+For a triangle this tends to one. For the other events the loss in the exponent is $o(tp)$ since $Np^2=o(1)$ and $tp\to\infty$. Their probabilities are at most $\exp(-tp)$ for $t=\binom k2$ and $\exp(-\gamma d)$ for $t=N-1$, respectively. Each probability is thus at most its weight times the product, as required. In particular the local lemma gives positive probability of avoiding all three families at once.
+
+\tagline{Choice of sizes}Fix $u>0$. Take even $c\sim uL$, $N=\mu-c/2$, $d=(1-2\varepsilon)c^2/(4N)$. On $A$ take two copies of $F$ joined by the matching of corresponding vertices. A triangle using both copies would require two matching edges incident with one vertex. This is triangle-free with a perfect matching, $\alpha(G[A])<2k$, maximum degree $\Delta=O(d)$ and
+\[
+ e(A)\le N((1+\varepsilon)d+1)\le(1-\varepsilon/2)c^2/4.
+\]
+
+\newpage
+\topic{Joining the two parts without triangles}
+The sparse graph on $A$ already has a perfect matching. We want to prevent large independent sets from using many vertices on both sides of the partition. Adding independent random edges directly would create triangles, so we use two deletion steps.
+
+On $B$ start with $K_{c/2,c/2}$ and fix a perfect matching. For each matched pair and each vertex of $A$, independently mark that vertex for the first endpoint with probability $q=\mu^{-7/12}$, for the second with probability $q$, or for neither otherwise. For each $b\in B$ join $b$ only to those of its marks isolated in the graph induced by its marks.
+
+Delete each edge of $B$ whose endpoints now have a common neighbour in $A$. The fixed matching survives because its endpoints have disjoint marks. Both kinds of mixed triangles are excluded. The surviving neighbours of any $b$ in $A$ are independent, and no surviving edge of $B$ completes a triangle with a vertex of $A$. The expected number of deletions is at most $(c^2/4)2Nq^2=o(c^2)$, by independence across matched pairs. Thus with probability tending to one, $e(B)=c^2/4-o(c^2)$.
+
+\tagline{Large independent sets}Fix an independent $P\subseteq A$ and a set $T$ on one side of $B$, each of size $\ell=\ceil{\varepsilon L}$. For $b\in T$ reveal its marks outside $P$. The number of vertices in $P$ these marks can block is at most
+\[
+ Z=\sum_{v\in A\setminus P}{\bf1}_{\{v\text{ marked for }b\}}\,|N_A(v)\cap P|.
+\]
+The weights are at most $\Delta$ and $\mathbb E Z\le q\ell\Delta=o(\ell)$. By independence and convexity of $\exp$ on $[0,1]$,
+\[
+ \mathbb E e^{Z/\Delta}\le \exp((e-1)\mathbb E Z/\Delta),
+ \qquad \Pr(Z\ge\ell/2)\le e^{-\ell/(3\Delta)} .
+\]
+Otherwise at least half of $P$ remains available. Any mark there survives since $P$ is independent. The conditional probability of missing all available vertices is at most $e^{-q\ell/2}$. As $q\Delta=o(1)$ and $q\ell\to\infty$, the total probability of missing $P$ is at most $e^{-q\ell/3}$.
+
+Vertices of $T$ use separate matched pairs. Hence the probability that all $\ell$ of them miss $P$ is at most $\exp(-q\ell^2/3)$. There are at most $\binom{2N}{\ell}\,2\binom{c/2}{\ell}$ choices, and $q\ell/\log\mu\to\infty$. A union bound over $P,T$ gives failure probability at most $\exp(O(\ell\log\mu)-q\ell^2/3)=o(1)$. Fix an outcome with both desired properties. Any independent set with at least $\ell$ vertices in $A$ uses fewer than $\ell$ on each side of $B$. Otherwise it uses at most $c/2$ in $B$ by the preserved matching. Thus $\alpha\le\max\{2k+2\ell,c/2+\ell\}$.
+
+Connect components by bridges if necessary. The matching stays perfect and $\alpha$ cannot increase. The $O(\mu)=o(c^2)$ extra edges leave $e(A)\le e(B)$, so $D\le c+\alpha$. Since $\log d\sim(\log\mu)/3$, we have $2k/L\to8(2+\varepsilon)/(3(1-2\varepsilon)u^2)$. Letting $\varepsilon\downarrow0$ after $\mu\to\infty$ gives $\limsup D_3/L\le u+\max\{16/(3u^2),u/2\}$. Taking $u^3=32/3$ proves Theorem VIII.1. \hfill$\square$
+
+\newpage
+\topic{Larger forbidden cliques}
+\tagline{Theorem VIII.2}For fixed $r\ge4$ define a Ramsey--Tur\'an parameter over nonempty finite simple graphs,
+\[
+ C_r=\sup_{J\ \text{free of }K_r}\frac{|E(J)|}{(|V(J)|+\alpha(J))^2}.
+ \qquad \boxed{\displaystyle\lim_{\mu\to\infty}\frac{D_r(\mu)}{\sqrt\mu}
+ =\sqrt{3/C_r}.}
+\]
+The limit is unchanged under connectivity. This identifies the constant variationally. Its numerical evaluation is a separate problem. With $t_r=(r-2)/(2(r-1))$, Tur\'an's theorem and $J=K_{r-1}$ give
+$t_r\ge C_r\ge t_r((r-1)/r)^2\ge3/16$.
+
+Fix an admissible $J$ with edges. Replace each vertex by $b=\ceil{\sqrt{3\mu/|E(J)|}}$ independent copies, joining two classes completely for each original edge. This graph $B_0$ has at least $3\mu$ edges and independence number $b\alpha(J)$. Take $\mu-1-\mu(B_0)>0$ disjoint triangles for $A$, for large $\mu$. Add a vertex $z$ joined to one vertex of each component, and put $B=V(B_0)\cup\{z\}$. This connected graph is $K_r$-free. Deleting $z$ leaves matching number $\mu-1$, and one spare triangle vertex can match $z$. As $e(A)\le e(B)$ and $\alpha$ is at most the number of triangles plus $b\alpha(J)+1$, we get $D\le 2+2\mu(B_0)+b\alpha(J)+1\le b(|V(J)|+\alpha(J))+3$. Taking the infimum of the resulting upper bounds proves the upper direction.
+
+\tagline{Lower bound}For any graph $H$, $2\tau(H)\le |E(H)|+\mu(H)$. Indeed delete a vertex of degree at least two, apply induction, and add it to a cover. If there is no such vertex all edges form a matching. Since $x\le\tau(G[A])$, for $D=O(\sqrt\mu)$ this gives
+\[
+ e(B)\ge e(A)\ge 2\tau(G[A])-\mu(G[A])\ge2x-\mu=3\mu-O(\sqrt\mu).
+\] Partition $B$ into $B\cap S$, the vertices $I$ in components of $G-S$ of order at most $\mu^{1/4}$, and the remainder $R$, with sizes $s,i,h$. By Ramsey's theorem the independence numbers of larger components tend uniformly to infinity. By (2) there are $o(\sqrt\mu)$ such components and $\alpha(G[R])\le\delta-|S|+o(\sqrt\mu)$.
+
+More explicitly, if $b$ components have order above the threshold and each has independence number at least $M$, then $(M-1)b\le\delta$ by (2). We may take $M\to\infty$, and the union of the large components has independence number at most $\delta-|S|+b$.
+
+Put $z=2s+h+\alpha(G[R])$, so $z+i\le D+o(\sqrt\mu)$. There are no $I,R$ edges and $e(I)\le i\mu^{1/4}/2=o(\mu)$. Since $\alpha(G[B\setminus I])\le s+\alpha(G[R])$,
+\[
+ e(B)\le\min\{C_r z^2,t_r(s+h)^2\}+si+o(\mu).
+\]
+If $s\le3z/8$, this is at most $C_r(z+i)^2+o(\mu)$. Otherwise $s+h\le5z/8$, $s\le z/2$ and $t_r/C_r\le16/9$. Use $(25/36)z^2+(8/3)zi\le(z+i)^2$, whose slack is $(i-z/3)^2+7z^2/36$. Hence $3\mu\le C_r D^2+o(\mu)$ in both cases. \hfill$\square$
+
+\newpage
+\topic{An exact finite reduction at fixed matching number}
+The asymptotic results leave open how to compute a particular value when the number of vertices is unbounded. The following reduction concerns the class without a connectivity requirement.
+
+\tagline{Theorem VIII.3}Fix integers $\mu\ge1$, $r\ge3$ and $0\le k\le2\mu$. Then $f_r(\mu)\ge k$ if and only if there is a witness of order
+\[
+ 2\mu\le n\le
+ \begin{cases}
+  4\mu-k & r=3,\\
+  5\mu-k & r\ge4.
+ \end{cases}
+\]
+Choose a smallest witness and use $A,B,S$ as above. Let $I$ be the singletons of $G-S$ lying in $A$. We claim $|I|\le |S|$. Otherwise choose an inclusion-minimal $J\subseteq I$ with $|N(J)|<|J|$, possible since $N(I)\subseteq S$. For every nonempty $Y\subseteq N(J)$,
+\[
+ |J\setminus N(Y)|\le |N(J\setminus N(Y))|
+ \le |N(J)|-|Y|<|J|-|Y|.
+\]
+Thus any independent set meeting $N(J)$ in $Y\ne\varnothing$ can be enlarged by replacing $Y$ with $J\cap N(Y)$. Every maximum independent set therefore contains $J$. Every maximum matching misses a vertex $v\in J$ since $|N(J)|<|J|$. Delete such a vertex. The matching number stays fixed, $\alpha$ drops by one, and $A\setminus\{v\}$ stays annihilating by the edge inequality. This contradicts minimality.
+
+There are at most $|S|+c$ singleton components. The number of other odd components is at most $\mu$ by (1), or at most $\delta$ by (2) in the triangle-free case. Substituting in $n-2\mu=\sum_Q\eta_Q-|S|$ proves the bounds since $c+\delta=2\mu-x\le2\mu-k$. The reverse implication is immediate.
+
+\tagline{Finite optimization}Take the largest $k$ passing the following test. Over the indicated orders use labelled graphs on $[n]$ containing a prescribed matching of size $\mu$, excluding $K_r$ and every matching of size $\mu+1$. Try all $B$ with $c\le 2\mu-k$. Accept if $e([n]\setminus B)\le e(B)$ and every set of $n-c-k+1$ vertices spans an edge. These tests give $a\ge n-c$ and $\alpha\le n-c-k$. Conversely relabel a witness and take an actual annihilating set of size $a$ as the complement of $B$. This search is finite but can be very large.
+
+\tagline{A small exact value}For $\mu=3$ we have $f_3(3)=1$. Take the disjoint union of three edges and add an edge between two endpoints from different edges, giving $P_4\cup K_2$. Here $\alpha=3$ and the four degree-one vertices sum to the four edges, so $a=4$. For the upper bound (2) implies $\delta\ge1$ since $\mu>0$. If $x\ge2$ then $c\le3$. We have $e(A)\ge\tau(G[A])\ge x\ge2$ and $e(B)\le\floor{c^2/4}\le2$. Thus $c=3$, $\delta=1$. By (1)--(2), either $|S|=1$ with only singleton components, impossible for $\mu=3$, or $S$ is empty with just one nonsingleton component. That component has order six or seven and independence number at most two. This contradicts $R(3,3)=6$.
+
+\refs{O. Kadrawi and V. E. Levit, \href{https://arxiv.org/pdf/2308.01685v1\#page=15}{Problem 5.4} and \href{https://arxiv.org/abs/2607.01438v1}{their general bound and discussion of $K_4$-free graphs}. J. B. Shearer, \href{https://doi.org/10.1016/0012-365X(83)90273-X}{Discrete Math. 46 (1983), 83--87}. See also the \href{https://extremalcombinatorics.com/optimization/notes/sec_matchingGeneral.html}{Tutte--Berge formula} and \href{https://fanchung.ucsd.edu/teach/261/2012/NotesMATH261.pdf}{asymmetric Lov\'asz local lemma}.}

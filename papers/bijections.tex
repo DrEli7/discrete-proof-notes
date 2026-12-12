@@ -1,0 +1,154 @@
+\note{VI}{Two combinatorial proofs}{Words, cycles and two questions of Kim and Stanton}
+Problems 8.5 and 8.6 of Kim and Stanton ask for combinatorial proofs of two identities they established analytically. We give a reversible transformation of weighted words for the first identity and a sign-reversing involution on walks with marked cycles for the second.
+
+\topic{Problem 8.5. Two continued fractions}
+Write $d_i=1-cq^i$. Theorem 5.12 of the published paper asserts $T_0=S_0$ for the two families of continued-fraction tails
+\[
+ T_i=\frac{1}{1-b_i z-a_{i+1}zT_{i+1}},\qquad
+ S_i=\frac{1}{1-\lambda_{i+1}z S_{i+1}}\qquad(i\ge0),
+\]
+where
+\[
+\begin{aligned}
+ b_i&=\frac{a q^i}{d_i},&
+ a_{i+1}&=\frac{c q^i(aq^{i+1}-1)}{d_i d_{i+1}},\\
+ \lambda_{2i+1}&=\frac{q^i(a-cq^i)}{d_{2i}d_{2i+1}},&
+ \lambda_{2i+2}&=\frac{c q^{2i+1}(aq^{i+1}-1)}{d_{2i+1}d_{2i+2}} .
+\end{aligned}
+\]
+Each coefficient of $z^n$ requires only finitely many levels. To separate the two choices in each numerator, first give them independent weights and specialize at the end to
+\[
+ B=az,\qquad D=c,\qquad X=-z .
+\]
+Write $\mathcal W(A)$ for all finite words of letters from $A$, including the empty word. Sums denote disjoint choices, products are ordered tuples with multiplicative weights, and $1$ is a single empty object. A monomial denotes a single letter of that weight.
+
+\tagline{The two word classes}Suppress the unchanged variable $X$. Define
+\[
+\begin{aligned}
+ F(B,D)&=\mathcal W\bigl(D+B+D(qB+X)F(qB,qD)\bigr),\\
+ J(B,D)&=\mathcal W\bigl(D+(B+DX)K(qB,qD)\bigr),\\
+ K(B,D)&=\mathcal W\bigl(D+D(B+X)J(B,qD)\bigr).
+\end{aligned}
+\]
+Each nested word carries a positive outer degree in $B,D,X$, so every total degree contains finitely many objects. The weight series of a word class is the geometric series in its letter weights. Dividing each tail by $d_i$ changes the constant in its denominator to $d_i$ and clears the adjacent factors in its nested term. Thus after specialization the weight series of $F(q^i B,q^i D)$ is $T_i/d_i$. Those of $J(q^iB,q^{2i}D)$ and $K(q^{i+1}B,q^{2i+1}D)$ are $S_{2i}/d_{2i}$ and $S_{2i+1}/d_{2i+1}$ respectively.
+
+\newpage
+\topic{A reversible change of words}
+We first work entirely with $F$-objects. Introduce an auxiliary class
+\[
+ E(B,D)=\mathcal W\bigl(D+D(B+X)F(B,qD)\bigr).
+\]
+We construct two weight-preserving bijections, writing $\simeq$ for such a correspondence.
+\[
+\begin{aligned}
+ F(B,D)&\simeq (1+BF(B,qD))E(B,D), &&\text{(I)}\\
+ B+D(qB+X)F(qB,qD)&\simeq (B+DX)E(qB,qD). &&\text{(II)}
+\end{aligned}
+\]
+For each total degree, construct (II) first using (I) in smaller degrees, then (I) using (II) up to the current degree. At degree zero (II) is empty on both sides and (I) pairs the empty objects.
+
+\tagline{Transform one letter}Put $U=E(qB,qD)$ and $V=F(qB,q^2D)$. Apply (I) to the enclosed word in (II). Splitting the summands gives
+\[
+ B\;+\;qDBU\;+\;DXU\;+\;D(qB+X)qB VU .
+\]
+Keep $DXU$ intact. Each remaining choice carries a $B$. After setting it aside we have an empty word, a $qD$ followed by $U$, or a $qD(qB+X)V$ followed by $U$. These are precisely the cases obtained by reading the first letter of $U$. This produces $BU$, with a unique inverse in each case.
+
+\tagline{Transform a whole word}Apply (II) to every letter other than the lone $D$ in $F(B,D)$. The new letters are $D$, $BU$ and $DXU$. Write $G=F(B,qD)$. Its alphabet consists of $B$ and the letters allowed in $U$. Cutting at the $B$'s gives
+\[
+ G\simeq U\mathcal W(BU),\qquad \mathcal W(BU)\simeq 1+BG .
+\]
+Read the initial run of $BU$'s as $1+BG$. Each remaining block begins with $D$ or $DXU$ and includes the entire following run of $BU$'s. The two cases yield $D(1+BG)$ and $DXG$, precisely the choices for a letter of $E(B,D)$. Splitting at the same distinguished $B$'s reverses every cut. This proves (I).
+
+\tagline{Finish}By (II), $F(B,D)\simeq\mathcal W(D+(B+DX)E(qB,qD))$. Repeating this transformation inside each $E$ replaces the pair $F,E$ by $J,K$ recursively. Enclosed degrees decrease strictly, so both directions terminate. Specializing and multiplying both series by $1-c$ proves $T_0=S_0$. Equality after expansion at $c=0$ suffices since each $z$-coefficient is rational in $c$ and regular there.
+
+\newpage
+\topic{Problem 8.6. Polyominoes with bounded diagonals}
+A parallelogram polyomino consists of the cells enclosed by two lattice paths from $(0,0)$ to $(u,v)$, where $u,v>0$. The paths use north and east steps and meet only at their endpoints. A diagonal consists of cells whose centers have a common coordinate sum. For $m\ge0$ let $P_m(X,Y)$ sum $X^uY^v q^{\mathrm{area}}$ over these polyominoes with at most $m+1$ cells on each diagonal.
+
+\tagline{The target}Write $r_j(t;c)=r_j^{(3)}(t;c,q)$ for the rescaled polynomials of Kim and Stanton, equation (3.2). Their initial values and recurrence are
+\[
+\begin{aligned}
+ r_0&=1,\qquad r_1=t-\frac{c}{1-c},\\
+ r_{j+1}&=\left(t-\frac{cq^j}{1-cq^j}\right)r_j
+ -\frac{tc^2 q^{2j-1}}{(1-cq^{j-1})(1-cq^j)}r_{j-1}\qquad(j\ge1).
+\end{aligned}
+\]
+Treat $q^\nu$ as a formal variable. With $c=q^{\nu+1}$, Theorem 6.9 asserts
+\[
+ \boxed{\displaystyle P_m(q^\nu x,q^\nu)=
+ \frac{q^{2\nu+1}}{1-c}\,
+ \frac{r_m(x^{-1};cq)}{r_{m+1}(x^{-1};c)}.}
+\]
+
+\tagline{Encode the boundary}Use the boundary encoding of Kim and Stanton, Section 6. Read the upper and lower paths together. Their first pair of steps is $(N,E)$ and their last pair is $(E,N)$. Between these pairs the difference of their vertical coordinates is positive. Subtract one from this gap to get a walk from $0$ to $0$ on the heights $0,\ldots,m$. Give its edges the following weights at departure height $h$.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Boundary pair & $(N,N)$ & $(E,E)$ & $(N,E)$ & $(E,N)$\\
+Change of height & $0$ & $0$ & $+1$ & $-1$\\
+Weight & $Yq^{h+1}$ & $Xq^{h+1}$ & $XYq^{h+1}$ & $q^{h+1}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two loops are distinguished. Restoring the deleted pairs gives the inverse. At each interior time the line of constant coordinate sum joins the two boundary vertices across one cell diagonal per unit of gap. Thus the departure gaps count the area except for the final gap of one. Each rise and its matching fall together add one column and one row. The deleted pairs add one of each, so the polyomino weight is $qXY$ times the walk weight. The empty walk gives the single cell.
+
+\begin{center}
+\begin{tikzpicture}[x=.82cm,y=.82cm,font=\small\sffamily]
+\foreach \x/\y in {0/0,0/1,1/0,1/1,1/2,2/1,2/2}{
+ \filldraw[draw=muted!35,fill=paper] (\x,\y) rectangle ++(1,1);}
+\draw[line width=1.4pt,sea] (0,0)--(0,2)--(1,2)--(1,3)--(3,3);
+\draw[line width=1.4pt,ink] (0,0)--(2,0)--(2,1)--(3,1)--(3,3);
+\draw[dashed,muted] (0,2)--(2,0) (1,3)--(3,1);
+\draw[->,muted,thick] (3.8,1.5)--(5,1.5);
+\draw[muted!35] (6,.8)--(12,.8) (6,2.2)--(12,2.2);
+\node[left,muted] at (6,.8){$0$};
+\node[left,muted] at (6,2.2){$1$};
+\draw[sea,very thick] (6,.8)--(7.5,2.2)--(9,.8)--(10.5,2.2)--(12,.8);
+\foreach \x/\y in {6/.8,7.5/2.2,9/.8,10.5/2.2,12/.8}{\fill[ink] (\x,\y) circle(2.4pt);}
+\node[below,muted] at (1.5,-.18){$X^3Y^3q^7$};
+\node[below,muted] at (9,-.18){$qXY\cdot(XYq)(q^2)(XYq)(q^2)$};
+\end{tikzpicture}
+
+{\small\color{muted}The boundary gaps $1,2,1,2,1$ sum to seven. Subtracting one gives the walk heights.}
+\end{center}
+
+\newpage
+\topic{Cancel the first collision}
+For an interval $I$ of heights let $C[I]$ sum the weights of sets of vertex-disjoint simple directed cycles in the induced graph. Each cycle contributes a minus sign and its edge weights. Cycles are taken up to rotation and loops are allowed. The empty set contributes one, so $C[\varnothing]=1$. Write $W_m$ for the walk series of the preceding page. At fixed bidegree the walk length is fixed since rises and falls pair up. Every cycle has positive total degree.
+
+\tagline{Involution}Pair a walk with a cycle set on $[0,m]$. Scan the vertices of the walk from the start, including both endpoints. Stop at the first vertex lying on a selected cycle or repeating a previous vertex. The two events cannot coincide at the first stop. Otherwise the previous visit would already have hit the selected cycle.
+
+If the vertex belongs to a selected cycle, remove that cycle from the set and insert its traversal into the walk at the vertex. If the vertex repeats, remove the closed segment from its first occurrence to its repeat and add that segment to the set. This segment is simple and avoids every selected cycle by the stopping rule.
+
+After insertion, the first repeat occurs on returning from the inserted cycle, since the preceding vertices avoided the whole cycle. After removal, the first contact occurs at the retained vertex of the newly selected cycle. Thus the moves are inverse, with edge weights unchanged and sign reversed. Every nonempty walk repeats its starting vertex at least at the end. The survivors are the empty walk with cycles avoiding zero, giving
+\[
+ W_m C[0,m]=C[1,m],\qquad P_m(X,Y)=qXY\,\frac{C[1,m]}{C[0,m]} .
+\]
+
+\begin{center}
+\begin{tikzpicture}[x=.95cm,y=1cm,font=\footnotesize\sffamily]
+\foreach \x/\y in {0/0,1/1,2/2,3/1,4/0,8/0,9/1,10/0}{
+ \fill[ink] (\x,.25) circle(2pt);
+ \node[below,muted] at (\x,.16){$\y$};}
+\draw[ink,thick] (0,.25)--(1,.25) (3,.25)--(4,.25) (8,.25)--(10,.25);
+\draw[sea,line width=1.5pt] (1,.25)--(3,.25);
+\draw[<->,muted,thick] (4.7,.25)--(7.3,.25);
+\draw[sea,thick,->] (11,.25) to[bend left=50] (12,.25);
+\draw[sea,thick,->] (12,.25) to[bend left=50] (11,.25);
+\node at (10.5,.25) {$+$};
+\node[below,muted] at (11,-.02){$1$};
+\node[below,muted] at (12,-.02){$2$};
+\node[above,sea] at (2,.42){first repeat};
+\node[above,sea] at (11.5,.59){selected cycle};
+\end{tikzpicture}
+
+{\small\color{muted}Removing $1\to2\to1$ changes the sign and preserves the product of all weights.}
+\end{center}
+
+\tagline{Identify the cycle polynomials}Put $Y=q^\nu$, $X=xY$, $c=qY$ and $C_j=C[0,j-1]$. At vertex $j$ one can leave it unused, choose either loop, or choose the two-cycle with $j-1$. No longer simple cycle exists on a line. Hence $C_0=1$, $C_1=1-(1+x)c$, and for $j\ge1$
+\[
+ C_{j+1}=(1-(1+x)cq^j)C_j-xc^2q^{2j-1}C_{j-1}.
+\]
+The recurrence above gives $C_j=(c;q)_j x^j r_j(x^{-1};c)$, where $(c;q)_j=\prod_{i=0}^{j-1}(1-cq^i)$. Shifting the interval by one replaces $c$ by $cq$, so $C[1,m]=(cq;q)_m x^m r_m(x^{-1};cq)$. Cancellation gives the boxed identity, including $m=0$.
+
+\refs{J. S. Kim and D. Stanton, \href{https://www.mat.univie.ac.at/~slc/wpapers/lattpath/KimStanton/KimStanton.pdf}{Three families of $q$-Lommel polynomials}, S\'em. Lothar. Combin. 87B.8 (2023), pp.~4, 15--19, 24. Problems 8.5 and 8.6 refer to Theorems 5.12 and 6.9 respectively.}
