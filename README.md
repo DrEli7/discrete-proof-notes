@@ -26,6 +26,19 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXII · 围长至少七时的完整分类](papers/three-graphs.md) | [Büyükçolak 与 Kuenzel，表 1 和第 5 节](https://arxiv.org/pdf/2612.08962v1#page=18) | 最小度至少为二、围长至少为七的连通 well-ve-covered 图恰有三种。三者均为 well-ve-dominated，故 proper 子类的围长上界可降到六 |
 | [XXIII · B 型 Narayana 奇数卷积幂](papers/odd-narayana.md) | [Zeng，第 4.1 节末](https://arxiv.org/pdf/2610.19548v3#page=11) | 对所有奇数幂 $m\ge3$ 和非负移位给出 Hankel 行列式的有界阶求值公式，求出归一化后在每个复参数下的最小递推多项式 |
 | [XXIV · 群中的互异幂](papers/distinct-powers.md) | [孙智伟，Kourovka 问题 20.100](https://arxiv.org/pdf/1401.0300#page=173) 与 [Ma，第 9 节](https://arxiv.org/pdf/2611.13582v1#page=16) | 对任意群证明猜想在所有充分大的 $n$ 成立。对每个非平凡有限循环子群至多有九个生成元被选入的情形，证明覆盖所有 $n$ |
+| [XXV · 广义蜘蛛图的 Schur 正性](papers/line-graphs.md) | [Shelburne 与 van Willigenburg，第 5 节末](https://arxiv.org/pdf/2409.00943v2#page=23) 及 [Sokal，猜想 5.1](https://arxiv.org/pdf/2511.08969v1#page=27) | 证明任意腿长的广义蜘蛛图均 Schur 正，求出原文余下三个系数的闭式。给出带阶乘行列式在任意阶下的三类非负系数 |
+
+### XXV　从三项待定系数到任意腿长
+
+[定理与证明](papers/line-graphs.md)　·　[原文中的三项系数](https://arxiv.org/pdf/2409.00943v2#page=23)　·　[带阶乘的行列式问题](https://arxiv.org/pdf/2511.08969v1#page=27)
+
+在完全图的若干不同顶点上各接一条路径，就得到一个广义蜘蛛图。对它的顶点作合法染色，让相邻顶点颜色不同，再按每种颜色用了多少次来计数，得到色对称函数。
+
+Shelburne 和 van Willigenburg 证明了每条腿都长一时的 Schur 正性，并列出了其中一条腿长二时还需要处理的三项系数。第 XXV 稿给出这三项的闭式，还证明了每条腿可以独立取任意正整数长度，所有 Schur 系数仍然非负。
+
+证明把完全图的顶点看作一棵星形树的边，把腿变成树枝的延长。对更一般的森林，式 (1) 把每个 Schur 系数写成一个矩阵范数的平方乘上正数。原树的每条边也可以换成任意多条平行边。
+
+第 5 节刻画了二分图的匹配生成函数何时具有式 (5) 的行列式表示。第 6 节由此证明 Sokal 带阶乘猜想中三类单项式系数的非负性，矩阵阶数不限。该猜想的一般情形仍未解决。
 
 ### XXIV　能否把群元素排好，让取幂后的结果互不相同？
 

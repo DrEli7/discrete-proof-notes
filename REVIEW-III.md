@@ -1,8 +1,18 @@
-# Working notes IX–XXIV · Evidence and scope
+# Working notes IX–XXV · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXV · Generalized spiders and line graphs
+
+[Manuscript](papers/line-graphs.md) · [Shelburne and van Willigenburg, §5](https://arxiv.org/pdf/2409.00943v2#page=23) · [Pawlowski, Theorem 2.31](https://www.numdam.org/item/ALCO_2022__5_1_1_0.pdf#page=10) · [Siegl, Theorem 5.1](https://arxiv.org/pdf/2610.25036#page=24)
+
+Theorem 1 gives Schur positivity for all generalized spiders via the line graphs of trees. The three coefficients in Proposition 2 refer to the shapes in the last paragraph of the cited preprint. Independent readings checked the local permutation signs, the common words on the two sides of (2), the division by parallel-edge factorials and the changes between $n$ and $n+1$ variables in (3). The set-coloring corollary uses ordinary Schur coefficients, with the expansion in [Marberg, Remark 1.7](https://arxiv.org/pdf/2312.16474#page=2).
+
+The cycle replacement uses ordered first and last colors and divides by the factorial of the number of new pendant edges. In Theorem 3 both directions of the characterization were checked, including the case of three paths with one direct edge. This characterization is for representation (5). The positive sum in (6) includes every feasible multiplicity vector on the prescribed support. The [known negative line graph](https://arxiv.org/pdf/2607.26364v2#page=2) in Section 5 explains why this sum cannot be replaced in general by an individual graph.
+
+Theorem 4 applies to [Angarone, Kim, Oh and Soskin, Conjecture 5.1](https://arxiv.org/pdf/2511.08969v1#page=27) for $k=2,r=1$ under the stated restrictions on individual target exponents. The orders of the minors and the skew shapes are unrestricted. Only the second case needs grouping over all multiplicities compatible with the fixed leaf assignments.
 
 ## XXIV · Distinct powers in arbitrary groups
 
