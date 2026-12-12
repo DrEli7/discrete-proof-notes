@@ -32,6 +32,21 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXVIII · 带通配符的子序列计数](papers/weak-decks.md) | [Dudík 与 Schulman，2003 年第 5.3 节问题 1](https://users.cms.caltech.edu/~schulman/Papers/reconstruction_subsequences.pdf#page=11) | 证明二元串的一致恢复界恰为 $\min(h,r+1)$，给出计数恰差一的构造和长度上界。对允许字符集合重叠的模式族给出多项式时间判据 |
 | [XXIX · 有界系数与高重零点](papers/multiplicity.md) | [Foster 与 Krasikov，定理 1.1–1.5](https://intlpress.com/site/pub/files/_fulltext/journals/maa/2000/0007/0004/MAA-2000-0007-0004-a001.pdf#page=2) 及 [Erdélyi 的消失阶问题](https://arxiv.org/pdf/1406.2560#page=2) | 求出实、复系数最大重数的精确首项常数 $\pi/2$，证明近极值系数按平方数变号，改进子序列恢复上界 |
 | [XXX · 可消半群的增长与覆盖](papers/directed-growth.md) | [Grigorchuk，2026 年问题 4](https://arxiv.org/pdf/2611.16279#page=7)、[早期问题 2](https://arxiv.org/pdf/1111.0512#page=20) 和 [Biswas，第 9 节](https://arxiv.org/pdf/2605.10691#page=15) | 证明多项式增长的有限生成可消半群有正的归一化极限和幂次误差界。刻画有限集的有界平移覆盖，并求出子序列计数及其最大纤维的渐近式 |
+| [XXXI · 循环胜率](papers/cyclic-probabilities.md) | [Vuksanovic 与 Hildebrand，第 6 节](https://arxiv.org/pdf/2012.05198#page=20) | 确定不可实现概率的指数衰减率为 $\log 2$，求出首项与正误差的准确量级，给出线性时间判据和四维精确体积 |
+
+### XXXI　随机指定一圈胜率，能做出这样的骰子吗？
+
+[完整证明](papers/cyclic-probabilities.md)　·　[原问题](https://arxiv.org/pdf/2012.05198#page=20)　·　[早期递推方法](https://www.mathnet.ru/eng/mp346)
+
+把 $n$ 颗骰子排成一圈。为每一对相邻骰子独立地从 $[0,1]$ 均匀抽取一个数，要求下一颗打败上一颗的概率恰好等于这个数。骰子之间独立，可以自选面值和权重，且不能平局。所有目标能同时实现的概率记为 $p_n$。第 1 节的主要结论是
+
+$$
+1-p_n=2^{1-n}\left(1+\Theta\!\left(\frac{(\pi/4)^n}{\sqrt n}\right)\right).
+$$
+
+这给出原文询问的极限 $-\log(1-p_n)/n\to\log 2$。第 5 节用一个保持均匀分布的分式变换求出首项，第 6 节把下一项化为对称随机游走的越界问题，证明误差为正并给出同阶上下界。
+
+给定具体的目标，第 3 节能在线性次实数运算内作出判断。只要可行，就能让一颗骰子固定取值，其余每颗最多用三个不同面值。第 4 节算出 $p_4=1/6+10\pi/(27\sqrt3)$。最后两节分别处理所有胜率都超过一半的区域，以及允许骰子相关的情形。
 
 ### XXX　只能向前走，能到达多少地方？
 

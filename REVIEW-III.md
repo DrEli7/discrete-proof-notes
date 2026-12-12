@@ -1,8 +1,18 @@
-# Working notes IX–XXX · Evidence and scope
+# Working notes IX–XXXI · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXI · Cyclic comparisons
+
+[Manuscript](papers/cyclic-probabilities.md) · [Vuksanovic and Hildebrand, Theorem 2](https://arxiv.org/pdf/2012.05198#page=4) · [Their question on the decay rate](https://arxiv.org/pdf/2012.05198#page=20)
+
+The sampled objects are uniform target lists. Theorem 1 determines the exponential rate and the leading coefficient of the failure probability. The two-sided estimate of the positive correction uses a tilted symmetric walk. The rate and first term require only Section 5 following the feasibility argument. The nontransitive volume in (2) is unconditional.
+
+Separate internal checks covered the endpoint optimization, common cut and three-atom construction, singular matrices for targets on the boundary, the four-variable integral, and the Jacobian for conditioning on one failed cut. For (19) the two pieces on opposite sides of the jump must survive and their endpoint difference is bounded in magnitude by the jump size. Only the suffix pays the exponential factor. At the last cut the length-one jump test controls the penultimate position. In Section 7 each regular image point has exactly one preimage with $R>S$. This gives a single Jacobian integral on that side.
+
+[Csikvári and Nagy](https://arxiv.org/pdf/1407.7873#page=16) and [He et al.](https://arxiv.org/pdf/1709.05143#page=20) give related one-sided results. [Bogdanov, pp. 248–253](https://www.mathnet.ru/eng/mp346) treats a common threshold and refers to a more general construction in [Trybuła 1965](https://doi.org/10.4064/am-8-2-143-156). The full texts of that earlier article and [Suck 2002](https://doi.org/10.1016/S0165-4896(02)00020-3) have not been audited here. We give the feasibility criterion as a self-contained route to the volume results. The dependence calculation in Section 8 is an elementary comparison for the cycle.
 
 ## XXX · Directed products and cancellative growth
 
