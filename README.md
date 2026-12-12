@@ -43,6 +43,24 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXXIX · Pierce 猜想的充分大阶数](papers/pierce-large.md) | [Frenzen 与 Fischer 所述极小值问题](https://doi.org/10.1137/0614006) | 证明所有充分大的阶数都满足猜想及唯一性条件。对任意阶求出仅依赖最小特征值的最优统一下界，并证明维数无关的局部稳定性 |
 | [XL · Pierce 猜想的全阶证明稿](papers/pierce.md) | [Frenzen 与 Fischer，1993](https://doi.org/10.1137/0614006) | 对所有 $n\ge2$ 给出奇异复相关矩阵积和式的精确最小值和全部取等矩阵。另证相邻两阶极值的定量间隔 |
 | [XLI · Lieb 与 Marcus 不等式的定量稳定性](papers/lieb-marcus.md) | [AIRR 研究预印本，猜想 7.1–7.4](https://airr.science/papers/ARR-2026-2QFNHA1BMR8MTBCX/versions/v1/ARR-2026-2QFNHA1BMR8MTBCX-v1.pdf#page=13) | 给出猜想 7.2、7.3、7.4 的证明及一般复块最优指数。对 7.1 证明维数无关的 $1/9$ 界和指数下界，$1/3$ 仍待解决 |
+| [XLII · 给定最小特征值的全局稳定性](papers/least-eigenvalue-stability.md) | [Pierce 极值问题](https://doi.org/10.1137/0614006) 与 [Tabata 的极限问题](https://www.sciencedirect.com/science/article/pii/S0024379516303640) | 奇异时证明全阶统一的谱偏差下界。充分大阶数时同时解出所有指定最小特征值的极小化问题，刻画渐近取等序列及全部极限斜率 |
+
+### XLII　接近最小值的矩阵需要满足什么条件
+
+[完整证明稿](papers/least-eigenvalue-stability.md)　·　[全阶奇异极小值](papers/pierce.md)　·　[复核记录](REVIEW-III.md)
+
+令 $t=1-\lambda_{\min}(A)$，允许阶数和 $t$ 同时变化。本稿证明，复相关矩阵的积和式与 $e^t/(1+t)$ 的差趋于零，当且仅当 $\|A-I\|_F^2-t^2$ 趋于零。第 5–7 节还求出差值与谱偏差的渐近比值，给出实现整个极限区间的例子。
+
+对于所有充分大的 $n$，同时对每个 $0\le t\le1$，指定最小特征值为 $1-t$ 时的唯一极小矩阵是 $I+t(Y_n-I)$ 及其对角酉共轭。这里 $Y_n$ 是正单形的 Gram 矩阵。尚未给出具体的阶数阈值。
+
+在奇异情形下，本稿将极小值结论加强到一个不需要假设矩阵已接近极小点的估计。存在与维数无关的常数 $c>0$，使每个 $n\ge2$ 都有
+
+$$
+\operatorname{per} A-\operatorname{per}Y_n
+\ge c\left(\operatorname{tr}(A^2)-\frac{n^2}{n-1}\right).
+$$
+
+本稿没有求出这个全局常数的最佳值。
 
 ### XLI　实数与复数分块的最优消失指数
 

@@ -1,8 +1,16 @@
-# Working notes IX–XLI · Evidence and scope
+# Working notes IX–XLII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XLII · Stability at prescribed least eigenvalue
+
+[Manuscript](papers/least-eigenvalue-stability.md) · [Frenzen and Fischer](https://doi.org/10.1137/0614006) · [Tabata](https://www.sciencedirect.com/science/article/pii/S0024379516303640)
+
+The prescribed-eigenvalue problem extends the singular minimum question. The global stability estimate uses the strict envelope and local theorem from [XXXIX](papers/pierce-large.md), the singular equality characterization in [XL](papers/pierce.md), and the all-order exponential lower bound from [XLI](papers/lieb-marcus.md).
+
+Independent checks covered the one-sided derivative at $t=1$, the projection of the Gram gradient, the summable diagonal errors in (9), and the concentration argument in (12). For the expansion, the checks included path endpoints, exclusion of returning paths, the absolute majorant at $1/8$, the symmetrized product derivative in (18), and both sharpness examples. For the simplex with one isolated coordinate the ratio $b/\epsilon$ is $n(n-2)/(n-1)^2$. The proof gives no explicit order or small-parameter threshold, and no optimal global stability constant.
 
 ## XLI · Quantitative Lieb and Marcus inequalities
 
