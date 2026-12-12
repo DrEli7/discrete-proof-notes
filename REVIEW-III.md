@@ -1,8 +1,18 @@
-# Working notes IX–XIV · Evidence and scope
+# Working notes IX–XV · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XV · Stanley and Sokal in width three
+
+[Manuscript](papers/elementary.md) · [Stanley's question](https://mathoverflow.net/questions/475478/an-m-positivity-conjecture-related-to-bivariate-jacobi-trudi-matrices) · [Angarone, Kim, Oh and Soskin, pp. 2 and 27](https://arxiv.org/pdf/2511.08969v1#page=2) · [Conjectures 5.1–5.3](https://arxiv.org/pdf/2511.08969v1#page=27)
+
+The positive theorem covers unbounded degree with largest part at most three and any number of alphabets. The consequence for common-shape minors applies up to size three. We found no proof of this entire range in the targeted search. The [earlier Kim–Oh paper](https://arxiv.org/abs/2504.12583v2) was withdrawn. The later theorem for restricted indexing shapes gives stronger Schur positivity in its domain.
+
+Two independent readings checked the dual Cauchy coefficient extraction, the two-by-two trace formula including its equal-index term, shifts and factorials in the constant term, the normalization of [Laguerre polynomials](https://dlmf.nist.gov/18.5#E12), the Laurent limit and the transposition of tableau shapes. The proof does not deduce coefficientwise positivity just from numerical specialization.
+
+The different-shape question has a separate answer. Section 7 uses the usual Jacobi–Trudi shift for its positive immanant statements. The negative result concerns independently selected shapes in Conjectures 1.2 and 5.3 as printed. For the squarefree example, the original factorial matrix was checked with exact integers and the four normalized fractions verified independently. Both computations give a negative sign. The argument also produces infinitely many equal-size examples. None of these examples concerns the common-shape determinant of Conjecture 1.1. These proofs have not been formalized.
 
 ## XIV · Forbidden induced graphs after a hexagon condition
 

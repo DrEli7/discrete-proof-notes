@@ -16,6 +16,17 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XII · 元素平均阶](papers/hereditary.md) | [Tărnăuceanu，第 3 节条件 (2)](https://arxiv.org/pdf/2608.10036v1#page=4) | 给出有限群的局部检验、最小障碍群分类及取等构造。已查到 Chen 同题工作题录，重合范围待核实 |
 | [XIII · 无限图的局部结构](papers/vega.md) | [Łuczak、Polcyn、Reiher，猜想 5.6、5.7](https://arxiv.org/pdf/2406.10745v1#page=39) | 补全含 Vega 图的情形，给出两个猜想的证明，求出每个指定点数对应的最优上界 |
 | [XIV · 有限禁图刻画](papers/hexagon.md) | [Łuczak、Polcyn、Reiher，猜想 5.2](https://arxiv.org/pdf/2406.10745v1#page=37) 的修正版 | 证明使有限禁图刻画成立的最小邻接条件是 $\mathcal D_2$。此时至多检查 13 个顶点，在 $\mathcal D_3$ 下至多 12 个 |
+| [XV · Stanley 与 Sokal 的正性问题](papers/elementary.md) | [Stanley 的问题](https://mathoverflow.net/questions/475478/an-m-positivity-conjecture-related-to-bivariate-jacobi-trudi-matrices) 与 [Angarone 等，猜想 1.1、1.2、5.2、5.3](https://arxiv.org/pdf/2511.08969v1#page=2) | 证明 Stanley 猜想中最大部件不超过 3 的全部情形，推出 Sokal 猜想的所有三阶子式。给出三阶 immanant 的正性结论，并指出允许不同形状时的失效范围 |
+
+### XV　哪些逐项乘积仍有非负系数？
+
+[完整证明](papers/elementary.md)　·　[Stanley 原题](https://mathoverflow.net/questions/475478/an-m-positivity-conjecture-related-to-bivariate-jacobi-trudi-matrices)　·　[相关猜想原文](https://arxiv.org/pdf/2511.08969v1#page=27)
+
+把初等对称函数 $e_j$ 替换为任意多组独立变量上 $e_j$ 的乘积。若分拆 $\lambda$ 的每个部件都不超过 3，替换后 $m_\lambda$ 的所有单项式系数都非负。分拆的长度和总大小可以任意大。由此得到 Sokal 猜想的全部一至三阶子式，行列下标可以任意选。更高阶的完整问题仍待解决。
+
+证明的关键是一个三变量封闭性定理。两个对称多项式若都能写成 $e_1,e_2,e_3$ 的非负多项式，把相同单项式的系数逐项相乘，结果仍能这样表示。证明将常数项提取化为一系列二次因子，再用一个二阶矩阵的幂迹证明每个因子的正性。
+
+第 7 节还研究了不同形状的矩阵。三阶时，除行列式之外的四种 Temperley–Lieb immanant 都具有更强的 Schur 正性。行列式在两个形状不同时可以出现负系数，文中给出无穷族和精确算例。这个例子不涉及 Sokal 要求各因子使用相同行列下标的原猜想。
 
 ### XIV　加什么条件，才能用有限个禁图判定 $\mathcal D_4$？
 
