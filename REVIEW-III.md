@@ -1,8 +1,18 @@
-# Working notes IX–XXVIII · Evidence and scope
+# Working notes IX–XXIX · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXIX · A sharp constant for bounded coefficients
+
+[Manuscript](papers/multiplicity.md) · [Borwein, Erdélyi and Kós](https://kosgeza.web.elte.hu/publications/387-396.pdf#page=2) · [Foster and Krasikov, Theorems 1.1–1.5](https://intlpress.com/site/pub/files/_fulltext/journals/maa/2000/0007/0004/MAA-2000-0007-0004-a001.pdf#page=2) · [Erdélyi, Sections 1–2](https://arxiv.org/pdf/1406.2560#page=2)
+
+The extremal order at one divided by the square root of the degree tends to $\pi/2$ for the full real or complex coefficient box with constant term one. The previous $2\sqrt{\log 2}$ benchmark is sharp within the interval-nonnegative auxiliary class of Foster and Krasikov. The shifted Chebyshev test here pays the absolute value at each grid point and can change sign. The estimate in (9) is one-sided. We do not claim a sharp lower-order expansion or an explicit threshold for sufficiently large degrees.
+
+Independent readings checked the grouping of residues before passing to the limit, the coefficient in the low-frequency excess, the cotangent identity and folding of the integral, the sign of the midpoint correction at a cusp, and the regular second derivative estimate at both ends. The positive jump sum needs a lower bound only on compact windows of the scaled index. The finite contour proof was checked separately, including the grid interpolation estimate and the incomplete residue blocks. Further checks covered the ranges in (18), reality and factorization of all critical limits, and the Laurent truncation and diagonal construction for fixed exponents and thresholds. The proof uses no numerical optimization.
+
+The applications to distinct sets, one-letter subsequence statistics and signed shuffles use the upper bound. The matching lower bound permits arbitrary real coefficients in the box. No matching lower bound for ternary coefficients or word reconstruction is claimed.
 
 ## XXVIII · Weak subsequence data
 

@@ -30,6 +30,21 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXVI · 无爪图的倒根](papers/compatible.md) | [Siegl，问题 6.1、6.2](https://arxiv.org/pdf/2610.25036v1#page=26) | 肯定回答问题 6.1。在任意团上证明斜 Schur 函数逐系数非负，给出问题 6.2 的一类充分条件。另证双向无限序列的 Toeplitz 子式判据 |
 | [XXVII · 保持排列乘积的双射](papers/factor-swaps.md) | [Siegl，问题 6.12、6.13](https://arxiv.org/pdf/2610.25036v1#page=29) | 构造交换指定下降数或左峰数的双射，保持乘积不变。若要求对所有下降集合都能交换，乘积只能是恒等排列或逆序排列 |
 | [XXVIII · 带通配符的子序列计数](papers/weak-decks.md) | [Dudík 与 Schulman，2003 年第 5.3 节问题 1](https://users.cms.caltech.edu/~schulman/Papers/reconstruction_subsequences.pdf#page=11) | 证明二元串的一致恢复界恰为 $\min(h,r+1)$，给出计数恰差一的构造和长度上界。对允许字符集合重叠的模式族给出多项式时间判据 |
+| [XXIX · 有界系数与高重零点](papers/multiplicity.md) | [Foster 与 Krasikov，定理 1.1–1.5](https://intlpress.com/site/pub/files/_fulltext/journals/maa/2000/0007/0004/MAA-2000-0007-0004-a001.pdf#page=2) 及 [Erdélyi 的消失阶问题](https://arxiv.org/pdf/1406.2560#page=2) | 求出实、复系数最大重数的精确首项常数 $\pi/2$，证明近极值系数按平方数变号，改进子序列恢复上界 |
+
+### XXIX　多项式能在同一个点消失多少阶？
+
+[定理与证明](papers/multiplicity.md)　·　[已有的平方根量级估计](https://kosgeza.web.elte.hu/publications/387-396.pdf#page=2)　·　[此前的上界与应用](https://intlpress.com/site/pub/files/_fulltext/journals/maa/2000/0007/0004/MAA-2000-0007-0004-a001.pdf#page=2)
+
+设一个次数至多为 $N$ 的多项式常数项为 1，其他系数的绝对值都不超过 1。在 $z=1$ 处，从函数值开始，最多能让多少个连续的导数同时为零？记这个最大重数为 $M_N$。本稿证明
+
+$$
+\lim_{N\to\infty}\frac{M_N}{\sqrt N}=\frac{\pi}{2}.
+$$
+
+这个常数对实系数和复系数都成立。证明用一个按平方数变号的求和恒等式给出上下界，还解释了逼近极值时最前面的系数为什么只能趋向同一串数。第 0 项是 $+1$，接下来 3 项是 $-1$，再接下来 5 项是 $+1$，每到一个正平方数就换号。第 6 节对用于证明上界的辅助多项式给出了全部极限形态。
+
+对充分长的 $n$ 字符串，只需知道长度为 $\lceil\pi\sqrt{n-1}/2\rceil-1$ 的子序列中，指定某个位置为某个字符的选法数，遍历位置和字符，就能恢复原串。这里得到的是**足够恢复的上界**。多项式的匹配下界允许系数在整个单位圆盘中取值，尚未证明限制到 $0,1,-1$ 之后也能达到同样的常数。
 
 ### XXVIII　允许更多通配符，能多知道多少？
 
