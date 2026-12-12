@@ -1,8 +1,16 @@
-# Working notes IX–XL · Evidence and scope
+# Working notes IX–XLI · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XLI · Quantitative Lieb and Marcus inequalities
+
+[Manuscript](papers/lieb-marcus.md) · [AIRR v1, §7, pp. 13–14](https://airr.science/papers/ARR-2026-2QFNHA1BMR8MTBCX/versions/v1/ARR-2026-2QFNHA1BMR8MTBCX-v1.pdf#page=13) · [Grone and Pierce, 1988](https://doi.org/10.1137/0609016)
+
+The manuscript uses the problem numbers printed in the source PDF. The source supplies the motivating questions and extremal examples. The real general-block proof uses a mixed logarithmic derivative. For complex blocks the new direction of the exponent comparison is an inequality uniform at fixed block sizes. It complements the roots-of-unity obstruction in the source. The source's Theorem 1.5 has a packing bound for the Marcus deficit. For the base cases in §7 we use the earlier $1+S/n$ bound of Grone and Pierce.
+
+Checks included the opposite conjugation conventions in (2), the factorials of the two evaluation maps, phase normalization before the two-by-two calculation, the contraction estimate on the real interval $0<S\le1/10$, and the root substitution and singular-value norm in (10). Separate internal readings also verified the one-sided variation in (11), both components in (12), the exponential constant, and the two substitutions leading to the quartic polynomial in (14). Conjectures 7.2–7.4 are addressed in full. Conjecture 7.1 remains open in this draft beyond the indicated bounds.
 
 ## XL · Pierce in every order
 

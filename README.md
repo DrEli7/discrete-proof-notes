@@ -42,6 +42,19 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXXVIII · Pierce 猜想的五阶情形](papers/pierce-five.md) | [Frenzen 与 Fischer，1993](https://doi.org/10.1137/0614006) | 证明奇异五阶复相关矩阵的积和式最小值是 $185/128$，刻画全部取等矩阵并给出定量稳定性估计 |
 | [XXXIX · Pierce 猜想的充分大阶数](papers/pierce-large.md) | [Frenzen 与 Fischer 所述极小值问题](https://doi.org/10.1137/0614006) | 证明所有充分大的阶数都满足猜想及唯一性条件。对任意阶求出仅依赖最小特征值的最优统一下界，并证明维数无关的局部稳定性 |
 | [XL · Pierce 猜想的全阶证明稿](papers/pierce.md) | [Frenzen 与 Fischer，1993](https://doi.org/10.1137/0614006) | 对所有 $n\ge2$ 给出奇异复相关矩阵积和式的精确最小值和全部取等矩阵。另证相邻两阶极值的定量间隔 |
+| [XLI · Lieb 与 Marcus 不等式的定量稳定性](papers/lieb-marcus.md) | [AIRR 研究预印本，猜想 7.1–7.4](https://airr.science/papers/ARR-2026-2QFNHA1BMR8MTBCX/versions/v1/ARR-2026-2QFNHA1BMR8MTBCX-v1.pdf#page=13) | 给出猜想 7.2、7.3、7.4 的证明及一般复块最优指数。对 7.1 证明维数无关的 $1/9$ 界和指数下界，$1/3$ 仍待解决 |
+
+### XLI　实数与复数分块的最优消失指数
+
+[完整证明稿](papers/lieb-marcus.md)　·　[原题第 13–14 页](https://airr.science/papers/ARR-2026-2QFNHA1BMR8MTBCX/versions/v1/ARR-2026-2QFNHA1BMR8MTBCX-v1.pdf#page=13)　·　[复核记录](REVIEW-III.md)
+
+将一个相关矩阵分成两个对角块 $A,C$ 和交叉块 $B,B^*$。Lieb 不等式说，全矩阵的积和式至少是两个对角块积和式的乘积。交叉块很小时，两边的差可以有多小？
+
+* 对实矩阵，只要两块中至少一块的阶数不小于 2，最佳幂次就是 4。对复矩阵，两块阶数为 $p,q$ 时，最佳幂次是 $2\max(p,q)$。
+* 实数 $(1,3)$ 情形的最佳系数为 1。$(2,2)$ 情形的全局最佳系数在实数、复数上都是 $1/2$。若限制 $0<\|B\|_F^2\le1/10$，实数情形的最佳系数升为 $3/4$。
+* 另设 $S=\|H-I\|_F^2$，其中 $H$ 是任意阶复相关矩阵。第 5–7 节证明 $\operatorname{per}H\ge1+S/9$，并给出指数下界。原题要求的统一系数是 $1/3$，本稿只解决了这道题的一部分。
+
+编号以原预印本 PDF 为准。该预印本发布于 2026 年 12 月 8 日，尚未经过同行评审。
 
 ### XL　所有阶数下的 Pierce 猜想
 
