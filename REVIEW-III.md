@@ -1,8 +1,18 @@
-# Working notes IX–XXXV · Evidence and scope
+# Working notes IX–XXXVI · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXVI · Kirchhoff symmetric functions
+
+[Manuscript](papers/kirchhoff.md) · [Siegl, Definition 5.6](https://arxiv.org/pdf/2610.25036v1#page=26) · [Problem 6.5](https://arxiv.org/pdf/2610.25036v1#page=27)
+
+The question asks for a combinatorial interpretation. The two cancellations and the bipartite coloring give a finite membership rule over all loopless multigraphs, independent of the answer. The complexity requirement in [Pak and Robichaux](https://www.math.ucla.edu/~pak/papers/ConGap18.pdf#page=2) is stronger. We establish it for the class in §10. A targeted search for the function name, author and arXiv identifier found no later general interpretation in the results examined.
+
+We checked the normalization against v1 equations (2.28), (2.30), (2.31) and (5.6). The squarefree Frobenius extraction avoids dependence on the discrepant factor. The unrefined numerical lower bound follows already from [Pate, Corollary 1](https://doi.org/10.1112/jlms/s2-46.1.65). Its proof here yields the graph equality test. The support and the upper equality case use [Gamas](https://arxiv.org/pdf/0906.4769#page=1) and [Dias da Silva's rank partition theorem](https://ems.press/content/serial-article-files/44686?nt=1#page=5).
+
+Independent internal readings checked the half matching on cyclic columns and repeated vertices, transport of the row bijections, the hook multiplicity, alternating paths of length zero, and recoloring with parallel edges. We also checked the Jacobi–Trudi correction, the cycle trace and the Vandermonde sign. Auxiliary shapes in (9) can be larger than the input shape. For $d=(2,2)$, $\tau=(1^4)$, $i=3$ the shape is $(2,2,1)$. The enumeration bound in §10 includes all such shapes. The elementary-positivity characterization in §7 concerns the vertex-refined function on simple graphs only.
 
 ## XXXV · Binary subsequence triples
 
