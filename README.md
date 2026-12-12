@@ -17,6 +17,15 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XIII · 无限图的局部结构](papers/vega.md) | [Łuczak、Polcyn、Reiher，猜想 5.6、5.7](https://arxiv.org/pdf/2406.10745v1#page=39) | 补全含 Vega 图的情形，给出两个猜想的证明，求出每个指定点数对应的最优上界 |
 | [XIV · 有限禁图刻画](papers/hexagon.md) | [Łuczak、Polcyn、Reiher，猜想 5.2](https://arxiv.org/pdf/2406.10745v1#page=37) 的修正版 | 证明使有限禁图刻画成立的最小邻接条件是 $\mathcal D_2$。此时至多检查 13 个顶点，在 $\mathcal D_3$ 下至多 12 个 |
 | [XV · Stanley 与 Sokal 的正性问题](papers/elementary.md) | [Stanley 的问题](https://mathoverflow.net/questions/475478/an-m-positivity-conjecture-related-to-bivariate-jacobi-trudi-matrices) 与 [Angarone 等，猜想 1.1、1.2、5.2、5.3](https://arxiv.org/pdf/2511.08969v1#page=2) | 证明 Stanley 猜想中最大部件不超过 3 的全部情形，推出 Sokal 猜想的所有三阶子式。给出三阶 immanant 的正性结论，并指出允许不同形状时的失效范围 |
+| [XVI · 素数阶子群的计数与分类](papers/prime-subgroups.md) | [Asboei，第 4 节问题 (1)、(3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) | 对奇素数 $p$ 和 $2\le k\le p$，分类恰有 $1+kp$ 个 $p$ 阶子群的有限群。给出中心扩张、环境群的构造和同构判据 |
+
+### XVI　恰有 $2p+1$ 个 $p$ 阶子群的有限群有哪些？
+
+[完整证明](papers/prime-subgroups.md)　·　[原问题](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5)　·　[已知的存在性定理](https://arxiv.org/pdf/2610.35643v1#page=2)　·　[约化群分类](https://doi.org/10.1515/jgth-2025-0052)
+
+设 $p$ 是奇素数。Chinyere 与 Bainson 已证明，这样的群存在当且仅当 $n=2p+1$ 是素数幂。第 XVI 稿进一步写出所有这类群的结构。由全部 $p$ 阶元素生成的特征子群恰为 $\mathbb F_n^+\rtimes C_p$，其余部分是任意阶数与 $p$ 互素的群，通过符号变换和域自同构作用。第 5 节给出判断两个构造何时同构的条件。
+
+把 $2p+1$ 换成 $1+kp$，同一分类覆盖 $2\le k\le p$。例如恰有 16 个五阶子群时，上述特征子群有三种可能，阶依次为 80、160、320。这三种群除去中心后完全相同。第 3、4 节用有限域上的迹和范数写出乘法，区分这些中心扩张。第 6 节还给出了几乎单群的分类。
 
 ### XV　哪些逐项乘积仍有非负系数？
 

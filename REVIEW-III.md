@@ -1,8 +1,18 @@
-# Working notes IX–XV · Evidence and scope
+# Working notes IX–XVI · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XVI · Counting subgroups of prime order
+
+[Manuscript](papers/prime-subgroups.md) · [Asboei, §4(1) and (3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) · [Chinyere and Bainson, Theorems A and B](https://arxiv.org/pdf/2610.35643v1#page=2) · [Knapp and Schmid, Theorem A](https://doi.org/10.1515/jgth-2025-0052)
+
+The question concerns **order-$p$** subgroups. The main input classifies reduced groups by **Sylow** counts. For odd $p$ and $2\le k<p$, the [Hall–Kulakoff congruence](https://arxiv.org/pdf/2611.12790v1#page=2) gives the equality of counts immediately. At $k=p$ the proof first passes to the faithful action, then uses the regular action on the remaining $p^2$ points and Burnside's normal complement theorem. The cyclic group of order $p^2$ is excluded only after this step.
+
+At $k=2$, existence and the simple-group exclusion are known. The note gives the ambient groups, including an isomorphism test for arbitrary actions. For larger $k$ the proof includes the central extensions of the reduced groups. The affine branch overlaps the [classical Schmidt group classification](https://doi.org/10.1090/S0002-9939-05-07996-7). We give an explicit trace multiplication, a norm criterion for identifying the central quotients and a single extension construction for the whole list.
+
+Separate internal checks covered the reduction, the invariant alternating forms and squares in characteristic two, the correction term in (6), the complements to the inner automorphisms and both directions of (8)–(9). The tests at $p=5,k=3$ give three distinct orders with the same reduced group. The theorem does not require an assumption of solvability. Its scope ends at $k=p$, with $p$ odd throughout.
 
 ## XV · Stanley and Sokal in width three
 
