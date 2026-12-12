@@ -1,8 +1,16 @@
-# Working notes IX–XIII · Evidence and scope
+# Working notes IX–XIV · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XIV · Forbidden induced graphs after a hexagon condition
+
+[Manuscript](papers/hexagon.md) · [Original Conjecture 5.2](https://arxiv.org/pdf/2406.10745v1#page=37) · [Earlier refutation and its scope](https://the-omega-institute.github.io/trureturing-mdbook/Problems/luczak-polcyn-reiher-conjecture-5-2.html)
+
+The original conjecture fails even for unrestricted forbidden families. We checked the earlier example against the graph description and the alternating triples in the six-cycle. We did not run the external Lean development. The new question asks where a finite characterization becomes possible. The minimum level in the sequence of neighborhood conditions is two. The bounds of 13 vertices under the hexagon condition and 12 under level three are sufficient. We have no matching lower bounds on the obstruction sizes.
+
+The internal reviews covered the embedding of the eleven-vertex graph, the table of traces in both orientations, retaining an arbitrarily chosen cap, exclusion of the cube, the change of center when three restrictions conflict and reconstruction of the outer edges by maximality. The second theorem was checked separately against LPR Figures 4.6, 4.14 and 4.16, including the distinction between five independent positions and five positions with a common neighbor. Its use of [XIII](papers/vega.md) avoids Lemma 4.14 by shortening a word and Lemma 4.9 by reading the two-top traces directly. The arguments are mathematical and have not been formalized.
 
 ## XIII · The local Brandt–Thomassé theorem
 

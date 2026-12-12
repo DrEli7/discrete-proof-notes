@@ -15,6 +15,15 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XI · 无限无三角形图](papers/andrasfai.md) | [Łuczak、Polcyn、Reiher，猜想 5.6、5.7](https://arxiv.org/pdf/2406.10745v1#page=39) | 证明不含 Mycielski–Grötzsch 子图的分支，求出给定顶点数下的最优上界 |
 | [XII · 元素平均阶](papers/hereditary.md) | [Tărnăuceanu，第 3 节条件 (2)](https://arxiv.org/pdf/2608.10036v1#page=4) | 给出有限群的局部检验、最小障碍群分类及取等构造。已查到 Chen 同题工作题录，重合范围待核实 |
 | [XIII · 无限图的局部结构](papers/vega.md) | [Łuczak、Polcyn、Reiher，猜想 5.6、5.7](https://arxiv.org/pdf/2406.10745v1#page=39) | 补全含 Vega 图的情形，给出两个猜想的证明，求出每个指定点数对应的最优上界 |
+| [XIV · 有限禁图刻画](papers/hexagon.md) | [Łuczak、Polcyn、Reiher，猜想 5.2](https://arxiv.org/pdf/2406.10745v1#page=37) 的修正版 | 证明使有限禁图刻画成立的最小邻接条件是 $\mathcal D_2$。此时至多检查 13 个顶点，在 $\mathcal D_3$ 下至多 12 个 |
+
+### XIV　加什么条件，才能用有限个禁图判定 $\mathcal D_4$？
+
+[原猜想已有公开反例](https://the-omega-institute.github.io/trureturing-mdbook/Problems/luczak-polcyn-reiher-conjecture-5-2.html)。在所有极大无三角形图中，即使用无限多个禁诱导子图，也无法刻画 $\mathcal D_4$。
+
+[第 XIV 篇](papers/hexagon.md)给出一个正面结果。只须先要求每个诱导六圈中，有一组交替的三个顶点拥有公共邻点。满足这个条件后，固定任一 11 点 Mycielski–Grötzsch 子图，查看其他顶点在它上面的邻居。正文的表格把每种邻居集合对应到五个候选位置中的若干个。要求每个顶点至少有一个候选位置，每两个顶点至少有一个共同候选位置，并对每份这样的 11 点子图进行检查。这恰好刻画了 $\mathcal D_4$。
+
+记 $\mathcal D_j$ 为下文的邻接条件，将其中的 $m$ 限定为 $1$ 到 $j$。若只用这类条件作前提，最小可取 $j=2$。此时所需禁图至多有 13 个顶点。若已知 $\mathcal D_3$，可把上界降到 12。这两个顶点数上界的最优性仍待确定。
 
 ### XIII　指定 12 个顶点，为什么有时必须补到 29 个？
 
