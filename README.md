@@ -31,6 +31,23 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXVII · 保持排列乘积的双射](papers/factor-swaps.md) | [Siegl，问题 6.12、6.13](https://arxiv.org/pdf/2610.25036v1#page=29) | 构造交换指定下降数或左峰数的双射，保持乘积不变。若要求对所有下降集合都能交换，乘积只能是恒等排列或逆序排列 |
 | [XXVIII · 带通配符的子序列计数](papers/weak-decks.md) | [Dudík 与 Schulman，2003 年第 5.3 节问题 1](https://users.cms.caltech.edu/~schulman/Papers/reconstruction_subsequences.pdf#page=11) | 证明二元串的一致恢复界恰为 $\min(h,r+1)$，给出计数恰差一的构造和长度上界。对允许字符集合重叠的模式族给出多项式时间判据 |
 | [XXIX · 有界系数与高重零点](papers/multiplicity.md) | [Foster 与 Krasikov，定理 1.1–1.5](https://intlpress.com/site/pub/files/_fulltext/journals/maa/2000/0007/0004/MAA-2000-0007-0004-a001.pdf#page=2) 及 [Erdélyi 的消失阶问题](https://arxiv.org/pdf/1406.2560#page=2) | 求出实、复系数最大重数的精确首项常数 $\pi/2$，证明近极值系数按平方数变号，改进子序列恢复上界 |
+| [XXX · 可消半群的增长与覆盖](papers/directed-growth.md) | [Grigorchuk，2026 年问题 4](https://arxiv.org/pdf/2611.16279#page=7)、[早期问题 2](https://arxiv.org/pdf/1111.0512#page=20) 和 [Biswas，第 9 节](https://arxiv.org/pdf/2605.10691#page=15) | 证明多项式增长的有限生成可消半群有正的归一化极限和幂次误差界。刻画有限集的有界平移覆盖，并求出子序列计数及其最大纤维的渐近式 |
+
+### XXX　只能向前走，能到达多少地方？
+
+[完整证明](papers/directed-growth.md)　·　[Grigorchuk 的新问题](https://arxiv.org/pdf/2611.16279#page=7)　·　[Biswas 提出的方向](https://arxiv.org/pdf/2605.10691#page=15)　·　[子序列计数的已有确阶证明记录](https://the-omega-institute.github.io/trureturing-mdbook/Problems/nilforoushan-parvaresh-conjecture-8-1.html)
+
+给定有限个允许的操作，每次只能从中选一个，操作顺序会影响结果，也未必能撤销。假设在乘积等式两边可以消去相同的左因子或右因子。令 $\gamma(n)$ 表示至多操作 $n$ 次能得到的不同结果数。如果 $\log\gamma(n)/\log n$ 趋于有限的 $d$，本稿证明存在常数 $v>0$ 和 $\alpha>0$，使得
+
+$$
+\gamma(n)=v n^d+O(n^{d-\alpha}).
+$$
+
+这同时给出了 Grigorchuk 在 2026 年重提的同次幂下界，以及他早年询问的归一化极限。常数 $v$ 取决于允许的操作。只想看下界的读者可直接看第 8 节的短证。
+
+对恰好走 $n$ 步的问题，证明把长度也当作一个坐标。在虚幂零群里，预留一段可以替换的操作，就能把接近目标的路径精确修正到指定格点，步数保持不变。由此还能刻画哪些有限集满足 Biswas 讨论的覆盖性质，并给出覆盖所需平移次数的量级。
+
+第 9 节把结果用于字符串。不同 $k$ 阶子序列计数向量的增长次数已有公开证明记录。本稿给出正的首项系数、误差界，以及在所有较短子序列计数相同的条件下，最多还能出现多少种不同的高阶计数向量。
 
 ### XXIX　多项式能在同一个点消失多少阶？
 
