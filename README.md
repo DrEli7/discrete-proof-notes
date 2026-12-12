@@ -28,6 +28,17 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXIV · 群中的互异幂](papers/distinct-powers.md) | [孙智伟，Kourovka 问题 20.100](https://arxiv.org/pdf/1401.0300#page=173) 与 [Ma，第 9 节](https://arxiv.org/pdf/2611.13582v1#page=16) | 对任意群证明猜想在所有充分大的 $n$ 成立。对每个非平凡有限循环子群至多有九个生成元被选入的情形，证明覆盖所有 $n$ |
 | [XXV · 广义蜘蛛图的 Schur 正性](papers/line-graphs.md) | [Shelburne 与 van Willigenburg，第 5 节末](https://arxiv.org/pdf/2409.00943v2#page=23) 及 [Sokal，猜想 5.1](https://arxiv.org/pdf/2511.08969v1#page=27) | 证明任意腿长的广义蜘蛛图均 Schur 正，求出原文余下三个系数的闭式。给出带阶乘行列式在任意阶下的三类非负系数 |
 | [XXVI · 无爪图的倒根](papers/compatible.md) | [Siegl，问题 6.1、6.2](https://arxiv.org/pdf/2610.25036v1#page=26) | 肯定回答问题 6.1。在任意团上证明斜 Schur 函数逐系数非负，给出问题 6.2 的一类充分条件。另证双向无限序列的 Toeplitz 子式判据 |
+| [XXVII · 保持排列乘积的双射](papers/factor-swaps.md) | [Siegl，问题 6.12、6.13](https://arxiv.org/pdf/2610.25036v1#page=29) | 构造交换指定下降数或左峰数的双射，保持乘积不变。若要求对所有下降集合都能交换，乘积只能是恒等排列或逆序排列 |
+
+### XXVII　交换两个排列的统计量，保留它们的乘积
+
+[双射与证明](papers/factor-swaps.md)　·　[原题](https://arxiv.org/pdf/2610.25036v1#page=29)　·　[相关的洗牌与偏序分拆研究](https://arxiv.org/pdf/2004.01659#page=14)
+
+排列中相邻两项从大到小，就有一次下降。一段连续下降的起点叫作左峰。例如 $2314$ 有一次下降，$4213$ 有两次。直接交换两个排列通常会改变乘积。稿中的算法将这一对改成 $3214$ 和 $4123$，下降次数变为二和一，乘积仍是 $4321$。
+
+对任意指定的乘积，这个过程都可逆。证明先给排列加上有序标记，利用排序重组因子，再通过交替路径去掉多余选择。左峰问题还需要一步，在偶圈上选出一组匹配边，逐位去掉剩下的二元标记。两种构造都不需要预先知道两边的排列对数量相等。
+
+第 5 节给出多因子计数相同的充要条件，并列出四种峰统计量与下降数可以互换的范围。第 6 节把问题加强到保留每次下降的具体位置，证明只有恒等排列和逆序排列允许所有下降集合这样交换。对这两个乘积，任意多个因子都可以重排。
 
 ### XXVI　增大顶点权重后，哪些根的乘积会增大？
 

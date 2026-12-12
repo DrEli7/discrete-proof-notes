@@ -1,8 +1,18 @@
-# Working notes IX–XXVI · Evidence and scope
+# Working notes IX–XXVII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXVII · Exchanging exact permutation statistics
+
+[Manuscript](papers/factor-swaps.md) · [Siegl, Problems 6.12 and 6.13](https://arxiv.org/pdf/2610.25036v1#page=29) · [Fulman and Petersen, Proposition 3.4](https://arxiv.org/pdf/2004.01659#page=14) · [Petersen, §§3–5](https://arxiv.org/pdf/math/0508041#page=12)
+
+Theorem 1 constructs the two requested maps. The decorated product and the commutation identities are classical. The proof passes from decorated factorizations to exact statistics using reversible codes, finite subtraction and division by two. Independent checks covered the inverse sort, the two endpoint conditions in (4), the base level for even alphabets, the reverse traversal of a two-edge cycle and the nonexact step in the worked example. No complexity bound or Schur positivity claim for Conjectures 6.9 and 6.11 is made.
+
+Theorem 3 keeps alphabet parity matched and uses the first sign rule (3). Right peaks and interior peaks cannot in general be exchanged unchanged. A witness for opposite even first signs at every $n\ge3$ has its only descent at $n-1$. The separate mixed descent and left-peak calculation was checked in both orders, including the division by four.
+
+Theorem 4 handles any nonidentity reordering at a fixed product. The two possible equal-bit counts in (7) were checked separately. The derivation of (8) was checked by contracting and reinserting two consecutive equal-letter values. The fixed-entry support argument includes the exceptional case of size three. Sufficiency uses the nonnegative integer and binary arrays with fixed margins and the same subtraction procedure as before. The supplementary two-factor construction uses [Robinson–Schensted and evacuation](https://arxiv.org/pdf/1806.07429#page=4).
 
 ## XXVI · Inverted roots and Toeplitz minors
 
