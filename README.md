@@ -23,6 +23,23 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XIX · 排列中的大下降](papers/big-descents.md) | [Elizalde、Rivera Jr. 与 Zhuang，猜想 4.6](https://arxiv.org/pdf/2408.15111v2#page=28) | 证明剩余三个模式集的大下降数分布在支撑内部严格对数凹，结合已有结果覆盖整个猜想。另给加权推广的最佳常数 |
 | [XX · 线性 RSK 的整数谱](papers/rsk-prefixes.md) | [Stelzer 与 Yong，猜想 5.8、5.5](https://arxiv.org/pdf/2410.23009#page=25) | 给出所有二行权空间的整数谱判据，证明猜想 5.8 的二行情形。对两侧均至少三项的权，证明前两项和相等时必有非实特征值 |
 | [XXI · 最小度至少三时的围长上界](papers/girth-seven.md) | [Büyükçolak 与 Kuenzel，猜想 5.6](https://arxiv.org/pdf/2612.08962v1#page=20) | 证明最小度至少为三的非空 well-ve-covered 图必有长度至多六的圈，并给出围长至少七时关于有效支配集的结构定理 |
+| [XXII · 围长至少七时的完整分类](papers/three-graphs.md) | [Büyükçolak 与 Kuenzel，表 1 和第 5 节](https://arxiv.org/pdf/2612.08962v1#page=18) | 最小度至少为二、围长至少为七的连通 well-ve-covered 图恰有三种。三者均为 well-ve-dominated，故 proper 子类的围长上界可降到六 |
+
+### XXII　七边形、九边形之外，还有哪一种图？
+
+[完整分类与证明](papers/three-graphs.md)　·　[原论文的围长上界](https://arxiv.org/pdf/2612.08962v1#page=3)　·　[所用的结构定理](papers/girth-seven.md)
+
+在连通图中选取两两不相邻的顶点，要求每条边至少有一个端点被选中或邻接某个选中点。如果所有不能再删点的选法都选了同样多的点，图就称为 well-ve-covered 图。第 XXII 稿证明，在每个顶点至少有两个邻点、每个圈至少有七条边的条件下，这样的图恰好有三种。
+
+| 图 | 顶点数 | 最短圈长度 | 每个极小选法的大小 |
+| --- | --- | --- | --- |
+| 七边形 $C_7$ | 7 | 7 | 2 |
+| 九边形 $C_9$ | 9 | 9 | 3 |
+| 完全图 $K_4$ 的特殊细分 $J$ | 14 | 7 | 4 |
+
+要构造 $J$，在四个顶点的完全图中取两条没有公共端点的边，把它们分别换成长五和长三的路径，其余四条边都换成长二的路径。各路径的内部顶点互不重合。证明先从二度顶点的相邻关系推出这个结构，再逐类排除外部连接。
+
+即使允许选中相邻的点，三种图的所有极小选法仍有表中相同的大小。因此，只有加上独立性限制才满足等大条件的图，也就是原论文中的 proper 子类，在最小度至少为二时必有长度不超过六的圈。这里没有断言六一定能达到。
 
 ### XXI　为什么最小度至少为三时一定有六条边以内的圈？
 

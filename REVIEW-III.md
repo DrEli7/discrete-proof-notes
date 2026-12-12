@@ -1,8 +1,16 @@
-# Working notes IX–XXI · Evidence and scope
+# Working notes IX–XXII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXII · Three graphs at girth at least seven
+
+[Manuscript](papers/three-graphs.md) · [Büyükçolak and Kuenzel, Table 1](https://arxiv.org/pdf/2612.08962v1#page=3) · [Note XXI, structural input](papers/girth-seven.md)
+
+This is a further classification motivated by the girth bounds. The hypotheses are connectedness, minimum degree at least two and girth at least seven. With these hypotheses the classes well-ve-covered and well-ve-dominated coincide. Besides the two cycles, there is one subdivision of the complete graph on four vertices. The resulting upper bound of six for proper well-ve-covered graphs is not asserted to be sharp.
+
+The necessity proof depends on Theorem 2 and Corollary 8 of Note XXI. Independent readings checked the five-center replacement, the two incompatible injections in Section 3, the coloring and matching counts, and the four tests for outside edges. The latter rely only on relabeling the induced subdivision. For sufficiency, the sixteen edge neighborhoods were checked against the six defining paths, and each reduction of a candidate set uses vertices of that same set. This step permits adjacent selections.
 
 ## XXI · Minimum degree three and girth seven
 
