@@ -24,6 +24,17 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XX · 线性 RSK 的整数谱](papers/rsk-prefixes.md) | [Stelzer 与 Yong，猜想 5.8、5.5](https://arxiv.org/pdf/2410.23009#page=25) | 给出所有二行权空间的整数谱判据，证明猜想 5.8 的二行情形。对两侧均至少三项的权，证明前两项和相等时必有非实特征值 |
 | [XXI · 最小度至少三时的围长上界](papers/girth-seven.md) | [Büyükçolak 与 Kuenzel，猜想 5.6](https://arxiv.org/pdf/2612.08962v1#page=20) | 证明最小度至少为三的非空 well-ve-covered 图必有长度至多六的圈，并给出围长至少七时关于有效支配集的结构定理 |
 | [XXII · 围长至少七时的完整分类](papers/three-graphs.md) | [Büyükçolak 与 Kuenzel，表 1 和第 5 节](https://arxiv.org/pdf/2612.08962v1#page=18) | 最小度至少为二、围长至少为七的连通 well-ve-covered 图恰有三种。三者均为 well-ve-dominated，故 proper 子类的围长上界可降到六 |
+| [XXIII · B 型 Narayana 奇数卷积幂](papers/odd-narayana.md) | [Zeng，第 4.1 节末](https://arxiv.org/pdf/2610.19548v3#page=11) | 对所有奇数幂 $m\ge3$ 和非负移位给出 Hankel 行列式的有界阶求值公式，求出归一化后在每个复参数下的最小递推多项式 |
+
+### XXIII　一个任意大的行列式，能缩到多小？
+
+[完整公式与证明](papers/odd-narayana.md)　·　[原问题](https://arxiv.org/pdf/2610.19548v3#page=11)　·　[相关的正交多项式方法](https://arxiv.org/abs/2101.04225)
+
+把各行二项式系数的平方写成多项式，再把这列多项式的生成函数升到 $m$ 次幂。将所得系数依次填入各条反对角线，就得到 Zeng 在第 4.1 节研究的 B 型 Hankel 矩阵。偶数幂时，原论文已经证明超过 $m$ 阶的行列式都为零。奇数幂时，每一阶行列式都是非零多项式。
+
+对于奇数 $m\ge3$，无论原行列式多大，定理 1 都把求值化成显式乘积和一个至多 $m-1$ 阶的行列式。比如三次幂只需算二阶，五次幂只需算四阶。若从第 $\ell$ 个系数开始填表（从零计），阶数上界相应变成 $m-1+\ell$。
+
+定理 4 还求出了归一化后的最短常系数线性递推。以无移位的三次幂为例，一般情形需要十阶，参数取 $-1$ 时只需七阶，取 $1$ 时只需二阶。证明覆盖所有复参数，包括单位根处的抵消。文中处理的是 B 型端点，连续插值族的其余参数仍待研究。
 
 ### XXII　七边形、九边形之外，还有哪一种图？
 

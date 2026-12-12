@@ -1,8 +1,16 @@
-# Working notes IX–XXII · Evidence and scope
+# Working notes IX–XXIII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXIII · Odd convolution powers at the type B endpoint
+
+[Manuscript](papers/odd-narayana.md) · [Zeng, §4.1, pp. 10–11](https://arxiv.org/pdf/2610.19548v3#page=11) · [Krattenthaler, Theorem 1 and applications](https://arxiv.org/abs/2101.04225)
+
+The question after Proposition 4.3 concerns explicit evaluations for odd powers $m\ge3$. Theorem 1 gives a bounded-size formula for every positive determinant size, including arbitrary nonnegative shifts. Theorem 4 specifies the minimal constant-coefficient recurrence for the normalized sequence from size one, with a separate rule for every specialization where exponential bases coincide. At zero we use polynomial continuation. The paper does not address general continuous interpolation parameters.
+
+Independent checks covered the Laurent functional, both row reversal signs, the empty minor, and the monic limit in Lemma 3. For the recurrence, the divisibility in two independent variables and the divided rows at small sizes were checked before specialization. In the confluent Vandermonde calculation the signs of the cross differences and the negative group combine to give the argument $-t$ in (6). The leading coefficient, the relative next coefficient, the tie rule and the even and odd shifts at $t=1$ were rederived separately. The cubic example recovers the two by two value in Proposition 4.3. At zero the polynomial $W$ was checked by its consecutive ratio and its first $2r$ zeros.
 
 ## XXII · Three graphs at girth at least seven
 
