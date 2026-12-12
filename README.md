@@ -27,6 +27,17 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXIII · B 型 Narayana 奇数卷积幂](papers/odd-narayana.md) | [Zeng，第 4.1 节末](https://arxiv.org/pdf/2610.19548v3#page=11) | 对所有奇数幂 $m\ge3$ 和非负移位给出 Hankel 行列式的有界阶求值公式，求出归一化后在每个复参数下的最小递推多项式 |
 | [XXIV · 群中的互异幂](papers/distinct-powers.md) | [孙智伟，Kourovka 问题 20.100](https://arxiv.org/pdf/1401.0300#page=173) 与 [Ma，第 9 节](https://arxiv.org/pdf/2611.13582v1#page=16) | 对任意群证明猜想在所有充分大的 $n$ 成立。对每个非平凡有限循环子群至多有九个生成元被选入的情形，证明覆盖所有 $n$ |
 | [XXV · 广义蜘蛛图的 Schur 正性](papers/line-graphs.md) | [Shelburne 与 van Willigenburg，第 5 节末](https://arxiv.org/pdf/2409.00943v2#page=23) 及 [Sokal，猜想 5.1](https://arxiv.org/pdf/2511.08969v1#page=27) | 证明任意腿长的广义蜘蛛图均 Schur 正，求出原文余下三个系数的闭式。给出带阶乘行列式在任意阶下的三类非负系数 |
+| [XXVI · 无爪图的倒根](papers/compatible.md) | [Siegl，问题 6.1、6.2](https://arxiv.org/pdf/2610.25036v1#page=26) | 肯定回答问题 6.1。在任意团上证明斜 Schur 函数逐系数非负，给出问题 6.2 的一类充分条件。另证双向无限序列的 Toeplitz 子式判据 |
+
+### XXVI　增大顶点权重后，哪些根的乘积会增大？
+
+[定理与证明](papers/compatible.md)　·　[Siegl，问题 6.1](https://arxiv.org/pdf/2610.25036v1#page=26)　·　[带权独立多项式的实根定理](https://www.numdam.org/item/ALCO_2019__2_5_781_0.pdf#page=11)
+
+给图的每个顶点一个非负权重。挑出一些互不相邻的顶点，把它们的权重相乘，再乘上 $t$ 的相应次幂。对所有选法求和，就得到带权独立多项式。对无爪图，它能分解成若干个 $1+u_i t$，这里的 $u_i$ 就是倒根。
+
+三个顶点排成一条路径，两个端点权重都是 $1$，中点权重为 $x$。这时两个倒根之和是 $2+x$，积恒为 $1$。增大 $x$ 时，较小的根反而会下降。第 1 个定理证明，在任意无爪图中，只要各顶点的权重都不降低，把倒根从大到小排列，**前 $k$ 项的乘积就不会下降**，对每个 $k$ 都成立。
+
+证明把权重的变化集中在矩阵的最后一行。给这一行的元素随机换符号，平均后便能恢复权重较小时的矩阵。再看各阶子式组成的矩阵，便得到全部乘积不等式。第 4 节进一步给出同一个团上各权重的联合系数结论。第 5 节证明，对有限族双向无限序列，只需检查每两条序列的非负线性组合，就能判断整个线性组合的每个 Toeplitz 子式是否逐系数非负。
 
 ### XXV　从三项待定系数到任意腿长
 

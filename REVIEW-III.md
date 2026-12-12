@@ -1,8 +1,18 @@
-# Working notes IX–XXV · Evidence and scope
+# Working notes IX–XXVI · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXVI · Inverted roots and Toeplitz minors
+
+[Manuscript](papers/compatible.md) · [Siegl, Problems 6.1–6.3](https://arxiv.org/pdf/2610.25036v1#page=26) · [Leake and Ryder, Theorem 3.5](https://www.numdam.org/item/ALCO_2019__2_5_781_0.pdf#page=11) · [Ferudun, weighted root deletions](https://eulersolve.org/papers/aim-linear-algebra-0012/)
+
+Theorem 1 answers Problem 6.1 for all claw-free graphs, with the convention in Definition 2.14. The sign-averaging proof and the rectangular Schur limit both allow zero weights. The common interlacing argument was checked with unequal input degrees, repeated inverted roots and vanishing constant terms. A separate reading checked that every projected tensor entry has at most one monomial, that the skew determinant uses the conjugate shape, and that the degree bound in (8) permits clearing the common denominator.
+
+The normal form in (8) recovers Ferudun's earlier weighted deletion result by reversal. The passage from an arbitrary compatible family to that form uses Lemma 2. The clique conclusion supplies examples for Problem 6.2. We make no claim of a characterization in 6.2 or 6.3 or of joint coefficientwise Schur positivity in all vertex weights.
+
+For Theorem 5 we checked the geometric exception and common annulus against [Dyachenko, Theorem 1 and Lemma 13](https://arxiv.org/pdf/1608.04440#page=7) and the summable factorization against [Kwaśnicki and Wszoła, (2.14)](https://link.springer.com/article/10.1007/s00209-025-03829-0#Equ14). Independent readings checked the zero-free limit at every pole, both factorial operations in the symmetric truncation and the limiting Cauchy–Binet argument for the bilateral convolution.
 
 ## XXV · Generalized spiders and line graphs
 
