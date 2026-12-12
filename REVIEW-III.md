@@ -20,6 +20,8 @@ The manuscript uses the problem numbers printed in the source PDF. The source su
 
 Checks included the opposite conjugation conventions in (2), the factorials of the two evaluation maps, phase normalization before the two-by-two calculation, the contraction estimate on the real interval $0<S\le1/10$, and the root substitution and singular-value norm in (10). Separate internal readings also verified the one-sided variation in (11), both components in (12), the exponential constant, and the two substitutions leading to the quartic polynomial in (14). Conjectures 7.2–7.4 are addressed in full. Conjecture 7.1 remains open in this draft beyond the indicated bounds.
 
+The appendix raises the linear coefficient from $1/9$ to $1/8$. Independent readings checked the two deletion bounds, the row interpolation including the case $z\le r$, the expansion of $B(r)$, the affine reduction, and the sextic at its second endpoint. The exponential inequality and the sharp block exponents are unchanged.
+
 ## XL · Pierce in every order
 
 [Manuscript](papers/pierce.md) · [Frenzen and Fischer, SIAM J. Matrix Anal. Appl. 14 (1993), 74–81](https://doi.org/10.1137/0614006)

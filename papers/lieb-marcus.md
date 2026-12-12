@@ -22,11 +22,11 @@ We prove the following assertions.
 $$
 \boxed{\displaystyle
 \operatorname{per}H\ge
-\max\left\{1+\frac S9,\ \exp\left(\frac{\sqrt{1+S}-1}{4}\right)\right\}.}
+\max\left\{1+\frac S8,\ \exp\left(\frac{\sqrt{1+S}-1}{4}\right)\right\}.}
 \tag{1}
 $$
 
-The constants are independent of $n$. The conjectured linear coefficient $1/3$ remains open here. The two inequalities in this last result are proved separately in §§5–7.
+The constants are independent of $n$. The conjectured linear coefficient $1/3$ remains open here. Section 6 proves the exponential estimate. Section 7 gives a short route to $1/9$, and the appendix improves it to $1/8$.
 
 ## 1. Separating the permutations
 
@@ -417,4 +417,135 @@ $$
 
 Inequality (12) gives $|a_{ij}|^2<r r_j/(S-r)$ for every $j\ne i$. Summing along row $i$ gives $r<r$, a contradiction.
 
-This proves the claimed coefficient $1/9$. The order-three simplex $Y_3$ has $S=3/2$ and permanent $3/2$, so a common linear coefficient cannot exceed $1/3$. The exponential estimate also gives $P\ge1+S/3$ for all sufficiently large $S$.
+This proves the preliminary coefficient $1/9$. The order-three simplex $Y_3$ has $S=3/2$ and permanent $3/2$, so a common linear coefficient cannot exceed $1/3$. The exponential estimate also gives $P\ge1+S/3$ for all sufficiently large $S$.
+
+## Appendix. Improving the linear coefficient to one eighth
+
+The preceding proof of $1/9$ used a common upper bound on the entries along a row. We now keep the different two-index coefficients for that row and prove
+
+$$
+\boxed{\displaystyle \operatorname{per}H\ge1+\frac S8.}
+$$
+
+Use the notation of §5 and take $f(S)=\log(1+S/8)$, so $h=2/(8+S)$. If the inequality fails, take the least order of failure and minimize as in §7. The Grone–Pierce bound gives $n\ge9$. The minimum is negative, and all rows have $r_i>0$. For $m\ge1/2$ the coefficient $A(m,h)$ in (12) is nondecreasing in $m$ because $4m-1-4h\ge0$.
+
+### A.1. A row of minimum squared norm
+
+Fix $i$ attaining $r=\min_i r_i>0$ and put
+
+$$
+x=S-2r,\qquad z_j=r_j-|a_{ij}|^2\quad(j\ne i).
+$$
+
+Here $x$ is the squared off-diagonal norm after deleting $i$. We have $x\ge7r$, $\sum_{j\ne i}r_j=x+r$ and $z_j\le r_j\le S-8r=x-6r$ because the other $n-1$ rows each have squared off-diagonal norm at least $r$. For every $j$ with $z_j\ge1$,
+
+$$
+x\ge 2z_j+(z_j-1)^2=z_j^2+1 .
+\tag{A.1}
+$$
+
+Indeed after deleting $i$ put $j$ first and write the remaining correlation as $\left(\begin{smallmatrix}1&b^*\\ b&C\end{smallmatrix}\right)$, with $\|b\|^2=z_j$. Since $C\succeq bb^*$, the form of $C-I$ at $b/\|b\|$ is at least $z_j-1\ge0$. Thus $\|C-I\|_F^2\ge(z_j-1)^2$.
+
+Isolating $i$ and $j$ keeps the other entries unchanged and produces permanent $mP$ and squared off-diagonal norm $x-2z_j$. Minimality of the objective gives $m\ge(8+x-2z_j)/(8+S)$. Define
+
+$$
+B(t)=(8+x-2r-4t)(4+x-2t)+4.
+$$
+
+Whenever the first factor $8+x-2r-4z_j$ is positive, the bound on $m$ exceeds $1/2$. By monotonicity of the coefficient in (12), direct substitution gives
+
+$$
+(8+S)^2A(m,h)\ge B(z_j).
+$$
+
+In all cases below the two factors in $B(z_j)-4$ are positive. Therefore summing (12) over the fixed row and dividing by $r$ gives
+
+$$
+1\le4\sum_{j\ne i}\frac{r_j}{B(z_j)}.
+\tag{A.2}
+$$
+
+If every $z_j\le1$, then $r\le(S-z_j)/8$, so $r+z_j\le(S+7)/8$. The first and second factors in $B(z_j)-4$ are at least $4.5+S/2$ and $2.25+3S/4$, respectively. Their product exceeds $4S$, contradicting (A.2).
+
+### A.2. Interpolation along the row
+
+We may now assume $x\ge2$ by (A.1). Write
+
+$$
+y=\sqrt{x-1}\ge1,\qquad R=\frac{x-y}6,\qquad z=\min(y,x-6r).
+$$
+
+Thus $z_j\le z$ for every $j$ and $z>0$. For all $r\le x/7$ we have
+
+$$
+B(r)=(8+x-6r)(4+x-2r)+4\ge(8+x/7)(4+5x/7)+4>10x,
+$$
+
+the last difference being $36-26x/7+5x^2/49>0$. For fixed $x$, both factors of $B(z)-4$ are bounded below by their values at $r=R$. On the side $r\le R$ we have $z=y$, and the first factor decreases while the second is fixed. On the side $r\ge R$ we have $z=x-6r$, and the factors $8-3x+22r$ and $4-x+12r$ increase. Hence
+
+$$
+B(z)\ge \frac{2y^2-11y+26}{3}(y^2-2y+5)+4>\frac{20y}3.
+\tag{A.3}
+$$
+
+Indeed $2y^2-11y+26>10$ and $y^2-2y+5\ge2y+1$. In particular both factors are positive throughout $[0,z]$, justifying (A.2).
+
+If $z\le r$, both factors of $B$ remain positive through $r$ by $r\le x/7$, and $\sum r_j/B(z_j)\le(x+r)/B(r)<1/4$. Assume $z>r$ from now on. On $[0,z]$, the function $1/B$ is increasing and convex. In fact $B''=16$ and $(B')^2\ge32(B-4)$ by AM–GM on the two terms in $-B'$. Thus $2(B')^2-BB''\ge48 B-256>0$ by (A.3).
+
+Write $r_j=r+(r_j-r)$. In the part weighted by $r$, interpolate $1/B$ by its chord on $[r,z]$ when $z_j>r$, and use $1/B(r)$ otherwise. In the second part use $1/B(z)$. Since $(z_j-r)_+\le r_j-r$ and $\sum_{j\ne i}(r_j-r)=S-nr\le x-7r$, this gives
+
+$$
+\begin{aligned}
+\sum_{j\ne i}\frac{r_j}{B(z_j)}
+&\le \frac{x+r}{B(r)}+
+(x-7r)\frac{z}{z-r}\left(\frac1{B(z)}-\frac1{B(r)}\right).
+\end{aligned}
+\tag{A.4}
+$$
+
+If $r\ge R$, then $z=x-6r$ so $x-7r=z-r$. The right side of (A.4) becomes $7r/B(r)+z/B(z)<1/10+3/20=1/4$ by $7r\le x$ and $z\le y$. This contradicts (A.2).
+
+### A.3. The remaining scalar estimate
+
+Assume $0<r<R$ and $z=y>r$. For fixed $y$ put
+
+$$
+N=2y^4-15y^3+44y^2-105y+128 .
+$$
+
+Then $B(y)-4(x+r)$ decreases with $r$ and takes the value $N/3$ at $r=R$. If $y\ge6$, then $N=y^2(2y^2-15y+25)+19y^2-105y+128>0$, which contradicts (A.2) directly since $B(z_j)\ge B(y)$.
+
+It remains to treat $1\le y\le6$, so $7y-x>0$. Using $B(r)-B(y)=(y-r)(32+6x-12r-8y)$, rewrite the right side of (A.4) as
+
+$$
+\frac{x+r}{B(y)}
+-\frac{r(8y-x-r)(32+6x-12r-8y)}{B(y)B(r)}.
+$$
+
+Here $8y-x-r\ge7(7y-x)/6$. We also have
+
+$$
+\begin{aligned}
+B(r)&=(x+6)^2-(40+8x-12r)r\le(x+6)^2-4(x+6)r,\\
+32+6x-8y&\ge4(x+6),\\
+\frac{32+6x-12r-8y}{B(r)}&\ge\frac4{x+6}.
+\end{aligned}
+$$
+
+The first two bounds use $r\le x/7$ and $x=y^2+1$ respectively. Together they give the third after multiplication by $B(r)>0$. To make (A.4) strictly smaller than $1/4$, it now suffices that
+
+$$
+B(y)-4(x+r)+\frac{56}3\,r\frac{7y-x}{x+6}>0.
+\tag{A.5}
+$$
+
+This is affine in $r$ with $y$ fixed. At $r=0$ the expression is $v^4+2v^3+6v^2-6v+9$ for $v=y-2$, positive since it equals $v^2(v+1)^2+5v^2-6v+9$. At $r=R$, multiplying by $9(x+6)$ and putting $w=y-3$ gives
+
+$$
+\begin{aligned}
+&3(y^2+7)N+28(y^2-y+1)(7y-y^2-1)\\
+&=6w^6+63w^5+281w^4+536w^3+426w^2-316w+524 .
+\end{aligned}
+$$
+
+For $w\ge0$ this is positive by $426w^2-316w+524>0$. For $-2\le w\le0$, use $6w^2+63w+281\ge179$ and $179w^2+536w+426>0$. This proves (A.5), the last contradiction to (A.2), and the claim.
