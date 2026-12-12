@@ -20,6 +20,17 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XVI · 素数阶子群的计数与分类](papers/prime-subgroups.md) | [Asboei，第 4 节问题 (1)、(3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) | 对奇素数 $p$ 和 $2\le k\le p$，分类恰有 $1+kp$ 个 $p$ 阶子群的有限群。给出中心扩张、环境群的构造和同构判据 |
 | [XVII · 恰有 $p^3-1$ 个 $p$ 阶元素](papers/prime-cube.md) | [Asboei，第 4 节问题 (1)、(3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) 中的 $k=p+1$ | 分类恰有 $p^3-1$ 个 $p$ 阶元素的有限群。证明混合情形必分裂出一个中央直因子，给出指定商群和作用时的存在判据 |
 | [XVIII · 围长至少八的图](papers/girth-eight.md) | [Büyükçolak 与 Kuenzel，猜想 5.5](https://arxiv.org/pdf/2612.08962v1#page=19) | 证明最小度至少为二且围长至少为八的连通 well-ve-covered 图只能是九边形 |
+| [XIX · 排列中的大下降](papers/big-descents.md) | [Elizalde、Rivera Jr. 与 Zhuang，猜想 4.6](https://arxiv.org/pdf/2408.15111v2#page=28) | 证明剩余三个模式集的大下降数分布在支撑内部严格对数凹，结合已有结果覆盖整个猜想。另给加权推广的最佳常数 |
+
+### XIX　排列中的大下降在什么条件下对数凹？
+
+[完整证明](papers/big-descents.md)　·　[原猜想](https://link.springer.com/article/10.1007/s00026-026-00805-1)　·　[已知进展](https://www.symmetricfunctions.com/realRootedOpenProblems.htm)
+
+如果排列中后一个数比前一个数至少小 2，就记一次大下降。把避开指定模式的排列按大下降次数分组，令 $b_k$ 表示恰有 $k$ 次的排列数。原猜想要求对所有长度、任意一到两个长度为三的禁用模式，都有 $b_k^2\ge b_{k-1}b_{k+1}$。
+
+剩下的难点是同时避开 123 和 132 的排列及两个等分布的模式集。长度为 7 时，计数为 $(2,14,31,16,1)$，生成多项式已经有非实根。第 XIX 稿用铺砖和二项式恒等式直接比较相邻三项，证明了所有长度下非零支撑内部的严格不等式。第 6 节逐类列出覆盖其余情形所需的已有定理。
+
+把右向左极大值编码为二进制词后，还可以按连续片段 011 的出现次数及首位是否为 1 给排列加权。所有长度都保持对数凹的非负权重恰为 $0\le\lambda\le\alpha$，其中 $\alpha\approx4.86454$ 是 $x^3-4x^2-4x-1$ 的唯一正根。超过它时，长度充分大就会在第一条不等式失效。
 
 ### XVIII　为什么围长八不可能出现？
 

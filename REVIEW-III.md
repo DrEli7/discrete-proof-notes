@@ -1,8 +1,16 @@
-# Working notes IX–XVIII · Evidence and scope
+# Working notes IX–XIX · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XIX · Log-concavity of big descents
+
+[Manuscript](papers/big-descents.md) · [Elizalde, Rivera Jr. and Zhuang, Conjecture 4.6](https://arxiv.org/pdf/2408.15111v2#page=28) · [SymCat status](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) · [Lee's scope statement](https://github.com/kpcpark/big-descents-real-rooted)
+
+The new argument treats one distribution shared by three pattern pairs. At weight one, formula (1) follows both from ERZ Theorem 3.5 and from the run decomposition of the binary words in their Lemma 3.6. The application to the full conjecture also uses earlier results on ten other distributions. Section 6 identifies those inputs, including the exact recurrence used to pass from ERZ Theorem 2.8 to Alexandersson's result on the 321 case. The external Lean statements and recurrence definitions were consulted. We did not rebuild those projects or formalize this manuscript.
+
+Independent readings checked both derivations of the row, zero binomial entries at the boundaries, the two interval decompositions, the parity correction and all three cases of the sharp bound. The necessity argument takes a limit with $k=1$ fixed. The proof of the original unweighted inequality needs only Sections 2–4, followed by the distribution identifications in Section 6. Real-rootedness is not asserted for the exceptional distribution.
 
 ## XVIII · Girth eight in well-ve-covered graphs
 
