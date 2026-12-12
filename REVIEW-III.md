@@ -1,8 +1,16 @@
-# Working notes IX–XXXVII · Evidence and scope
+# Working notes IX–XXXVIII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXVIII · Pierce in order five
+
+[Manuscript](papers/pierce-five.md) · [Frenzen and Fischer](https://doi.org/10.1137/0614006) · [Grone and Pierce](https://doi.org/10.1137/0609016)
+
+Frenzen and Fischer state the problem and prove strict decrease of the simplex values. The general Frobenius inequality yields $5/4$ at order five. At order four one can use [Barrett, Hall and Loewy](https://doi.org/10.1112/S0024611599011909) and the [seven explicit vectors in Sra, Lemma C.5](https://hexagonmath.org/pdf/2610.00729v1#page=24). Searches for Pierce, singular correlation permanents, order five, the value $185/128$ and the simplex formulation did not locate an earlier order-five proof in the results examined. These searches cannot settle priority.
+
+Separate internal checks covered the odd cycle expansion, all spectral coefficients through degree four, the complementary-minor identity, and the projection onto the edge space with zero row sums. The row estimate used in (8) is $2\mathcal E/3$. It follows by minimizing on the other six edges. The estimate allows complex phases. The outer range includes all cases with extra kernel vectors. In the intermediate range the lower bounds in (4) at $x=.16$ and $x=1.1$ exceed $.725$ and $.765$ respectively. In the small range the last quadratic in §6 exceeds $.06$ throughout. The gain $x/50$ follows in all ranges. The arithmetic uses rational comparisons throughout and requires no floating-point optimization. The extension to a prescribed least eigenvalue uses cumulative coefficients. After bounding the cubic moment the factor is at least $1/2+t/3-t^2/96$ in the inner sum of §8. The general conjecture above order five is outside this result.
 
 ## XXXVII · Rank and immanants
 

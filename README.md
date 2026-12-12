@@ -39,6 +39,22 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXXV · 二元三阶子序列计数](papers/binary-triples.md) | [Nilforoushan 与 Parvaresh，定理 7.12](https://arxiv.org/pdf/2609.23106#page=19) | 在已知九次增长阶的基础上求出超越首项系数，证明误差为负八次量级。求出固定二阶计数时的局部渐近式与两处非对称最优比例 |
 | [XXXVI · 基尔霍夫对称函数](papers/kirchhoff.md) | [Siegl，问题 6.5](https://arxiv.org/pdf/2610.25036v1#page=27) | 对任意无环边多重图给出 Schur 系数的无权计数算法。对圈互不相交且每圈接点数有界的图给出可多项式时间验证的对象。刻画有向圈因子的支持与顶点细化的初等正性 |
 | [XXXVII · 半正定矩阵的秩与广义矩阵函数](papers/rank-immanants.md) | [Pate，推论 1](https://doi.org/10.1112/jlms/s2-46.1.65) 与 [Grone、Pierce](https://doi.org/10.1137/0609016) | 给出任意分拆的秩修正，判定哪些维数可取等，量化其余情形的差距。另证相关矩阵积和式的无维数下界 |
+| [XXXVIII · Pierce 猜想的五阶情形](papers/pierce-five.md) | [Frenzen 与 Fischer，1993](https://doi.org/10.1137/0614006) | 证明奇异五阶复相关矩阵的积和式最小值是 $185/128$，刻画全部取等矩阵并给出定量稳定性估计 |
+
+### XXXVIII　五阶奇异相关矩阵的积和式最小值
+
+[完整证明](papers/pierce-five.md)　·　[原猜想](https://doi.org/10.1137/0614006)　·　[Grone 与 Pierce 的已知下界](https://doi.org/10.1137/0609016)
+
+行列式的展开式去掉排列的正负号，就得到积和式。Pierce 猜想，在所有奇异相关矩阵中，正单形的 Gram 矩阵让积和式最小。我们证明了五阶情形。对每个对角线全为 1 的奇异五阶复半正定 Hermitian 矩阵 $A$，有
+
+$$
+\operatorname{per}A\ge\frac{185}{128}+
+\frac1{50}\left(\operatorname{tr}(A^2)-\frac{25}{4}\right).
+$$
+
+括号内的量总是非负。最小值恰好是 $185/128$，即 $1.4453125$。所有取等矩阵都由对角线为 1、其余元素为 $-1/4$ 的矩阵经对角酉共轭得到。第 7 节还给出积和式接近最小值时，矩阵离这个集合有多近。
+
+证明把十条边上的权分成常数项、由端点决定的项和每行总和为零的剩余项。最难控制的是一条边与其余三个顶点组成的三角形之间的相互作用。第 5 节利用特征向量矩阵的互补子式，将它转化为一个可用特征值估计的二次型。第 8 节还解决了五阶相关矩阵的最小特征值固定为 $s$ 时的极值问题。此时只需把取等矩阵中的 $-1/4$ 换成 $-(1-s)/4$。六阶及以上的一般情形仍待解决。
 
 ### XXXVII　矩阵的秩会把下界提高多少
 
