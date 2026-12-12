@@ -1,8 +1,16 @@
-# Working notes IX–XVII · Evidence and scope
+# Working notes IX–XVIII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XVIII · Girth eight in well-ve-covered graphs
+
+[Manuscript](papers/girth-eight.md) · [Büyükçolak and Kuenzel, Conjecture 5.5](https://arxiv.org/pdf/2612.08962v1#page=19)
+
+The source supplies [the distance-layer obstruction](https://arxiv.org/pdf/2612.08962v1#page=5), [efficient domination](https://arxiv.org/pdf/2612.08962v1#page=9), the three-center exchange and the [girth-nine argument](https://arxiv.org/pdf/2612.08962v1#page=15). The note isolates the two points at which an eight-cycle could interrupt that argument. Simultaneous deletion counts the blocked centers without excluding eight-cycles. The extra blocking pair creates another triangle of blocks and is handled first when two centers have degree two.
+
+Two independent readings checked the graph hypotheses, the four private edges, why simultaneous deletion preserves coverage and minimality, the two possible pairs, the degree equality in the simultaneous replacement, and both relabelings of the cycle. The argument permits extra neighbors away from the displayed cycle. The separate girth-seven question with minimum degree three is outside this proof.
 
 ## XVII · Exactly $p^3-1$ elements of order $p$
 

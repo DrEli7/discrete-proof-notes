@@ -19,6 +19,15 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XV · Stanley 与 Sokal 的正性问题](papers/elementary.md) | [Stanley 的问题](https://mathoverflow.net/questions/475478/an-m-positivity-conjecture-related-to-bivariate-jacobi-trudi-matrices) 与 [Angarone 等，猜想 1.1、1.2、5.2、5.3](https://arxiv.org/pdf/2511.08969v1#page=2) | 证明 Stanley 猜想中最大部件不超过 3 的全部情形，推出 Sokal 猜想的所有三阶子式。给出三阶 immanant 的正性结论，并指出允许不同形状时的失效范围 |
 | [XVI · 素数阶子群的计数与分类](papers/prime-subgroups.md) | [Asboei，第 4 节问题 (1)、(3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) | 对奇素数 $p$ 和 $2\le k\le p$，分类恰有 $1+kp$ 个 $p$ 阶子群的有限群。给出中心扩张、环境群的构造和同构判据 |
 | [XVII · 恰有 $p^3-1$ 个 $p$ 阶元素](papers/prime-cube.md) | [Asboei，第 4 节问题 (1)、(3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) 中的 $k=p+1$ | 分类恰有 $p^3-1$ 个 $p$ 阶元素的有限群。证明混合情形必分裂出一个中央直因子，给出指定商群和作用时的存在判据 |
+| [XVIII · 围长至少八的图](papers/girth-eight.md) | [Büyükçolak 与 Kuenzel，猜想 5.5](https://arxiv.org/pdf/2612.08962v1#page=19) | 证明最小度至少为二且围长至少为八的连通 well-ve-covered 图只能是九边形 |
+
+### XVIII　为什么围长八不可能出现？
+
+[完整证明](papers/girth-eight.md)　·　[原猜想](https://arxiv.org/pdf/2612.08962v1#page=19)
+
+选出一个独立点集，要求每条边至少有一个端点在所选点的闭邻域内。如果所有满足条件且不能再删点的独立集大小都相同，这个图就称为 well-ve-covered 图。Büyükçolak 和 Kuenzel 已证明，最小度至少为二时，连通图的围长不超过九，且围长九时只有九边形。第 XVIII 稿排除了剩下的围长八，回答了两位作者的猜想 5.5。
+
+关键是替换三个中心后，同时删去所有失去私有边的中心。每个被删中心的全部邻点仍受新选顶点支配。用极小集的大小反推，恰有一个中心会被删去。它只能以两种方式出现，先分析含两个二度中心的构型，就能处理原证明中可能形成八圈的情形。
 
 ### XVII　恰有 $p^3-1$ 个 $p$ 阶元素，会出现哪些群？
 
