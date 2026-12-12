@@ -1,8 +1,18 @@
-# Working notes IX–XXIII · Evidence and scope
+# Working notes IX–XXIV · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXIV · Distinct powers in arbitrary groups
+
+[Manuscript](papers/distinct-powers.md) · [Sun, Conjecture 4.1](https://arxiv.org/pdf/1811.10503v6#page=14) · [Kourovka 20.100](https://arxiv.org/pdf/1401.0300#page=173) · [Ma, §9](https://arxiv.org/pdf/2611.13582v1#page=16)
+
+Theorem 1 treats all sufficiently large sizes and all sizes with at most nine chosen generators per nontrivial finite cyclic subgroup. Its threshold uses [Müyesser and Pokrovskiy, Theorem 1.4](https://doi.org/10.1007/s00222-025-01328-x), which quantifies over the size of prescribed subsets. The bound on a smallest failure is finite but does not supply a practical search. Theorem 2 on more general exponent sets has different size restrictions. The trureturing records for [seven elements](https://www.trureturing.org/research/ma-2026-distinct-powers-seven/) and [the class bound four](https://www.trureturing.org/research/ma-2026-distinct-powers-four/) were consulted for scope. Their Lean developments were not used as proof inputs or rerun.
+
+Small array arguments rely on the external computer-assisted classification by [Best et al., pp. 93–94](https://users.monash.edu.au/~davidwo/papers/LatinTransversals.pdf#page=10). The classifications and their hypotheses were checked against Table I, the identification of the unique six-row eight-symbol example and Theorem 5. Proposition 4 specifies the side for each translation in the nonabelian problem. Independent readings checked the four-row exchange, the boundary count, the common-coset obstruction and the reductions involving infinite-order elements.
+
+For Sections 6–9, the eight- and nine-row permanents and replacement residues were checked by exact arithmetic. The three strings modulo twelve were checked for distinct sums and coverage of all 220 omitted triples up to translation. The tail-interval calculations for sizes 17 through 31 were checked using both subset expansion and inclusion-exclusion. Separate readings checked the two-color path count, the probability bound, the local neighbor counts, the exceptional ratio modulo 121 and the induction for classes of size nine. No full solution of the all-size conjecture is claimed.
 
 ## XXIII · Odd convolution powers at the type B endpoint
 

@@ -25,6 +25,19 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXI · 最小度至少三时的围长上界](papers/girth-seven.md) | [Büyükçolak 与 Kuenzel，猜想 5.6](https://arxiv.org/pdf/2612.08962v1#page=20) | 证明最小度至少为三的非空 well-ve-covered 图必有长度至多六的圈，并给出围长至少七时关于有效支配集的结构定理 |
 | [XXII · 围长至少七时的完整分类](papers/three-graphs.md) | [Büyükçolak 与 Kuenzel，表 1 和第 5 节](https://arxiv.org/pdf/2612.08962v1#page=18) | 最小度至少为二、围长至少为七的连通 well-ve-covered 图恰有三种。三者均为 well-ve-dominated，故 proper 子类的围长上界可降到六 |
 | [XXIII · B 型 Narayana 奇数卷积幂](papers/odd-narayana.md) | [Zeng，第 4.1 节末](https://arxiv.org/pdf/2610.19548v3#page=11) | 对所有奇数幂 $m\ge3$ 和非负移位给出 Hankel 行列式的有界阶求值公式，求出归一化后在每个复参数下的最小递推多项式 |
+| [XXIV · 群中的互异幂](papers/distinct-powers.md) | [孙智伟，Kourovka 问题 20.100](https://arxiv.org/pdf/1401.0300#page=173) 与 [Ma，第 9 节](https://arxiv.org/pdf/2611.13582v1#page=16) | 对任意群证明猜想在所有充分大的 $n$ 成立。对每个非平凡有限循环子群至多有九个生成元被选入的情形，证明覆盖所有 $n$ |
+
+### XXIV　能否把群元素排好，让取幂后的结果互不相同？
+
+[定理与证明](papers/distinct-powers.md)　·　[孙智伟的猜想 4.1](https://arxiv.org/pdf/1811.10503v6#page=14)　·　[Ma 的近期进展](https://arxiv.org/pdf/2611.13582v1#page=1)
+
+从一个群里选出 $n$ 个不同元素。假设群中没有阶在 $2$ 到 $n+1$ 之间的元素，能否把选出的元素排成一列，让第一项的一次幂、第二项的二次幂，直到最后一项的 $n$ 次幂都不同？
+
+第 XXIV 稿证明，对于所有充分大的 $n$，答案是肯定的，群可以无限，也可以不交换。还有一个不依赖大数门槛的判据。把生成同一个非平凡有限循环子群的元素分在一类，只要每类至多九个，任何 $n$ 都成立。这特别包括所有 $n\le9$ 的情形。
+
+证明把不同类的冲突分开处理，再把同一类的幂排列转成乘法表里选取互不冲突的格子。九元素证明的关键是两次计数。假如每个排列都有碰撞，行对之间的碰撞总权重至少为 80，而大模数下的比值图给出上界 79。小模数通过整数递推和一张手验表处理。
+
+[七元素情形](https://www.trureturing.org/research/ma-2026-distinct-powers-seven/)和[每类至多四个的情形](https://www.trureturing.org/research/ma-2026-distinct-powers-four/)已有独立的 Lean 证明记录。本文还使用了已发表的小阶拉丁数组计算分类。大数门槛尚无实用数值，第 10 节把剩余问题归约到有限多个有限阿贝尔群，尚未解决所有中间规模。
 
 ### XXIII　一个任意大的行列式，能缩到多小？
 
