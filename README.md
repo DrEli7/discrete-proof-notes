@@ -34,6 +34,23 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXX · 可消半群的增长与覆盖](papers/directed-growth.md) | [Grigorchuk，2026 年问题 4](https://arxiv.org/pdf/2611.16279#page=7)、[早期问题 2](https://arxiv.org/pdf/1111.0512#page=20) 和 [Biswas，第 9 节](https://arxiv.org/pdf/2605.10691#page=15) | 证明多项式增长的有限生成可消半群有正的归一化极限和幂次误差界。刻画有限集的有界平移覆盖，并求出子序列计数及其最大纤维的渐近式 |
 | [XXXI · 循环胜率](papers/cyclic-probabilities.md) | [Vuksanovic 与 Hildebrand，第 6 节](https://arxiv.org/pdf/2012.05198#page=20) | 确定不可实现概率的指数衰减率为 $\log 2$，求出首项与正误差的准确量级，给出线性时间判据和四维精确体积 |
 | [XXXII · 全部两两胜率](papers/pairwise-probabilities.md) | [Vuksanovic 与 Hildebrand，式 (6.1)](https://arxiv.org/pdf/2012.05198#page=20) 和 [Alon，第 4 节](https://web.math.princeton.edu/~nalon/PDFS/voting.pdf#page=7) | 求出独立与相关两种模型的可实现体积对数渐近式，证明最坏和典型锦标赛的最佳最小优势均为 $1/n$ 量级 |
+| [XXXIII · 带权锦标赛的骰子面数](papers/weighted-dice.md) | [Schaefer，问题 4.4–4.5](https://arxiv.org/pdf/1706.08986#page=8) | 指定胜率排序、同档相等和最小档距后，求出公平骰子所需面数与任意权重下所需总支持点数的统一量级 |
+
+### XXXIII　胜率要分出多少档，每颗骰子才够用？
+
+[完整证明](papers/weighted-dice.md)　·　[权值与面数问题](https://arxiv.org/pdf/1706.08986#page=8)　·　[只要求分出胜负时的已有结果](https://web.math.princeton.edu/~nalon/PDFS/voting.pdf#page=7)
+
+给出 $n$ 名选手每场比赛的胜方，再标出 $k$ 档实力优势。要求同档胜率相等，高一档的胜率严格更高。从 $1/2$ 开始，每升一档至少增加 $\epsilon$。我们可以自行选取满足要求的各档胜率。
+
+在 $0\le\epsilon\le1/(32nk)$ 时，令 $L=\min\{\log n,\log(1/(n\epsilon))\}$，其中 $\epsilon=0$ 时取 $L=\log n$。最坏情形下，每颗公平骰子需要的共同面数为
+
+$$
+\Theta\!\left(\frac{n\log(2k)}{L}+\sqrt{nk}\right).
+$$
+
+这个量级也适用于几乎所有随机指定胜方与等级的赛表。若只要求所有胜方都有同一个超过一半的胜率，每颗骰子需要 $n/\log n$ 量级的面。若还要求优势至少达到 $1/(32n)$，所需面数就上升到线性量级。若每场都要有不同胜率，而且全部名次已经指定，即使不规定最小档距，所需面数也达到 $n^{3/2}$ 量级。
+
+证明给出了两种具体排法。第一种让一对骰子的胜负次数能逐个调整。第二种让一个面所在的位置同时编码对整组选手的胜率要求。允许自行设置每一面的概率时，定理还给出了所有骰子合计最少需要多少种面值。
 
 ### XXXII　给每一对骰子指定胜率
 

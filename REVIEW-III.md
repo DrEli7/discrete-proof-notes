@@ -1,8 +1,16 @@
-# Working notes IX–XXXII · Evidence and scope
+# Working notes IX–XXXIII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXXIII · Ranked tournaments with a prescribed gap
+
+[Manuscript](papers/weighted-dice.md) · [Schaefer, Questions 4.4–4.5](https://arxiv.org/pdf/1706.08986#page=8) · [Alon, Section 4](https://web.math.princeton.edu/~nalon/PDFS/voting.pdf#page=7) · [Companion covering argument](papers/pairwise-probabilities.md)
+
+The weighted question leaves the dependence on weights open. Here equal weights give equal winning probabilities, higher weights require strict increases, and the first gap is measured from one half. At zero required gap all inequalities remain strict. The upper bound covers simple oriented graphs with fair omitted pairs. We make no assertion that arbitrary numerical probabilities are feasible. Alon's order conversion already supplies a qualitative method for monotone weights. The bounds here quantify the joint dependence on the number of vertices, ranks and the gap.
+
+Independent internal checks of the construction covered the unchanged order of guests in the reflected blocks, cancellation of comparisons between hosts, padding to an even common face count and the smallest nonzero gap. For the fair lower bound we conditioned on the ranks before applying the fixed-subset argument of Note XXXII. The typical model is uniform over rank surjections with independent orientations. In the support bound the nearest-level classification may use unknown thresholds. Its possible weak segmentations are counted in Section 4.1. At small gaps we compare all directed probabilities and their complements, using two perturbations per difference so that the sign count includes exact ties between winning probabilities on different edges. The polynomial argument in Section 4.2 is self-contained.
 
 ## XXXII · Pairwise comparison volumes and tournament advantages
 
