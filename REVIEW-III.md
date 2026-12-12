@@ -1,8 +1,16 @@
-# Working notes IX–XXVII · Evidence and scope
+# Working notes IX–XXVIII · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XXVIII · Weak subsequence data
+
+[Manuscript](papers/weak-decks.md) · [Dudík and Schulman, §5.3, Question 1](https://users.cms.caltech.edu/~schulman/Papers/reconstruction_subsequences.pdf#page=11) · [Angal et al., §1 and Lemma 2.1](https://arxiv.org/pdf/2610.41110v1#page=3)
+
+Theorem 1 concerns the implication uniformly over lengths. The original tests use exactly $r$ specified positions and lengths from $r$ through $h$. We checked their conversion for common length at least $r$, including the distinction from a single exact-length deck. In Theorem 2 the commutator has a prescribed leading coefficient and avoids **all** the tested higher degrees. Theorem 1 retains the unit difference on an ordinary pattern after the smaller truncation in Section 4. Independent checks covered the right-fraction identity, the trailing wildcard recurrence, the polynomial growth bound and the intersection argument. The length bound concerns a prescribed separation and does not settle Question 2 on shortest collisions.
+
+Theorem 4 treats sources closed under contiguous factors. Independent readings checked the target closure by applying inclusion-exclusion to common contexts, the Lie algebra projections, removal of rational denominators along the lower central series and the bit lengths in the rank test. The polynomial decoder can be represented by a circuit. Theorem 5 concerns signed alphabets of equal length at a single permutation size, with a separate check for size one. The all-size identification result of [Gnedin and Olshanski, Corollary 35](https://arxiv.org/pdf/math/0508131v2#page=28) is earlier work.
 
 ## XXVII · Exchanging exact permutation statistics
 

@@ -29,6 +29,17 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XXV · 广义蜘蛛图的 Schur 正性](papers/line-graphs.md) | [Shelburne 与 van Willigenburg，第 5 节末](https://arxiv.org/pdf/2409.00943v2#page=23) 及 [Sokal，猜想 5.1](https://arxiv.org/pdf/2511.08969v1#page=27) | 证明任意腿长的广义蜘蛛图均 Schur 正，求出原文余下三个系数的闭式。给出带阶乘行列式在任意阶下的三类非负系数 |
 | [XXVI · 无爪图的倒根](papers/compatible.md) | [Siegl，问题 6.1、6.2](https://arxiv.org/pdf/2610.25036v1#page=26) | 肯定回答问题 6.1。在任意团上证明斜 Schur 函数逐系数非负，给出问题 6.2 的一类充分条件。另证双向无限序列的 Toeplitz 子式判据 |
 | [XXVII · 保持排列乘积的双射](papers/factor-swaps.md) | [Siegl，问题 6.12、6.13](https://arxiv.org/pdf/2610.25036v1#page=29) | 构造交换指定下降数或左峰数的双射，保持乘积不变。若要求对所有下降集合都能交换，乘积只能是恒等排列或逆序排列 |
+| [XXVIII · 带通配符的子序列计数](papers/weak-decks.md) | [Dudík 与 Schulman，2003 年第 5.3 节问题 1](https://users.cms.caltech.edu/~schulman/Papers/reconstruction_subsequences.pdf#page=11) | 证明二元串的一致恢复界恰为 $\min(h,r+1)$，给出计数恰差一的构造和长度上界。对允许字符集合重叠的模式族给出多项式时间判据 |
+
+### XXVIII　允许更多通配符，能多知道多少？
+
+[定理与证明](papers/weak-decks.md)　·　[2003 年的原问题](https://users.cms.caltech.edu/~schulman/Papers/reconstruction_subsequences.pdf#page=11)　·　[2026 年对同文问题 2 的进展](https://arxiv.org/pdf/2610.41110v1#page=3)
+
+在一串 0 和 1 里从左到右挑几个位置，可以跳着挑。比如模式 $1\ast0$ 要求首位是 1、末位是 0，中间一位任选。每一种选法都计一次。现在把模式总长限制在 $h$ 以内，只允许指定其中至多 $r$ 位，其余都用通配符。
+
+对任意等长二元串，已知这些计数，能保证恢复的普通子序列计数最多到长度 **$\min(h,r+1)$**，这里 $h\ge r\ge1$。即便把 $h$ 预先定得再大，也存在两个长串，所有这些测试结果都相同，而 $r+1$ 个 1 后跟一个 0 的出现次数恰差一次。证明给出了构造，固定 $r$ 时所需串长有关于 $h$ 的多项式上界。若允许按输入串长度选择 $h$，情况会变化。
+
+稿件还解决了更一般的判定问题。每个位置都可以指定一个允许的字符集合。如果已知的测试包含各自的所有连续片段，就能用有理矩阵的秩判断它们能否确定另一组计数。能确定时，证明给出了直接计算目标计数的多项式公式。
 
 ### XXVII　交换两个排列的统计量，保留它们的乘积
 
