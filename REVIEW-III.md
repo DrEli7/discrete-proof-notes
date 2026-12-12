@@ -1,8 +1,18 @@
-# Working notes IX–XIX · Evidence and scope
+# Working notes IX–XX · Evidence and scope
 
 **13 December 2026** · English research drafts with a [Chinese overview](README.md)
 
 The results below were developed and checked with AI assistance in Codex. Separate internal readings were used to look for gaps. They do not constitute external peer review. The literature checks are targeted and cannot establish priority.
+
+## XX · Spectra of linear RSK
+
+[Manuscript](papers/rsk-prefixes.md) · [Stelzer and Yong, Conjectures 5.5 and 5.8](https://link.springer.com/article/10.1007/s00029-026-01191-5) · [Zhang, 2026 report](https://zenodo.org/records/23655610)
+
+Theorem 1 proves the two-row part of Conjecture 5.8 and gives an integer-spectrum test even before reduction. Theorem 2 covers specified families of longer compositions. The case of unequal two-part sums with the longer sum on the side having a weakly smaller first part is outside the proof. Non-integer and nonreal eigenvalues are distinguished throughout.
+
+We checked the published margin convention and reduction theorem, the voting case and Zhang’s symmetric-square model, including his change of basis. The argument in Section 3 extends that construction to arbitrary symmetric powers with all column margins at least the exponent. The results already in Zhang’s report are not claimed as new.
+
+Independent internal readings checked the insertion formulas, both three-column quotients, the count of reciprocal pairs, the endpoint tables and the inverse-square trace. In particular $a=q>p$ belongs to the real-spectrum quotient in Section 4.2. At that boundary the polynomial space in Section 4.1 would have one basis element too many. The longer-margin proof uses only simultaneous transposition of the table and margins, truncation and valid single-variable reductions. It never rearranges parts within one margin.
 
 ## XIX · Log-concavity of big descents
 

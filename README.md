@@ -21,6 +21,17 @@ These are AI-assisted mathematical working notes. Proofs, limitations, primary s
 | [XVII · 恰有 $p^3-1$ 个 $p$ 阶元素](papers/prime-cube.md) | [Asboei，第 4 节问题 (1)、(3)](https://nyjm.albany.edu/j/2026/32-54v.pdf#page=5) 中的 $k=p+1$ | 分类恰有 $p^3-1$ 个 $p$ 阶元素的有限群。证明混合情形必分裂出一个中央直因子，给出指定商群和作用时的存在判据 |
 | [XVIII · 围长至少八的图](papers/girth-eight.md) | [Büyükçolak 与 Kuenzel，猜想 5.5](https://arxiv.org/pdf/2612.08962v1#page=19) | 证明最小度至少为二且围长至少为八的连通 well-ve-covered 图只能是九边形 |
 | [XIX · 排列中的大下降](papers/big-descents.md) | [Elizalde、Rivera Jr. 与 Zhuang，猜想 4.6](https://arxiv.org/pdf/2408.15111v2#page=28) | 证明剩余三个模式集的大下降数分布在支撑内部严格对数凹，结合已有结果覆盖整个猜想。另给加权推广的最佳常数 |
+| [XX · 线性 RSK 的整数谱](papers/rsk-prefixes.md) | [Stelzer 与 Yong，猜想 5.8、5.5](https://arxiv.org/pdf/2410.23009#page=25) | 给出所有二行权空间的整数谱判据，证明猜想 5.8 的二行情形。对两侧均至少三项的权，证明前两项和相等时必有非实特征值 |
+
+### XX　只看第一行和第一列，就能判断特征值是否全是整数吗？
+
+[完整证明](papers/rsk-prefixes.md)　·　[原论文](https://link.springer.com/article/10.1007/s00029-026-01191-5)　·　[Zhang 的对称平方结果](https://zenodo.org/records/23655610)
+
+给一个非负整数表，逐列读出行号，用 RSK 插入得到一对杨表，再把两张表对应的列变成行列式并相乘。固定各行、列的和，这就定义了一个线性算子。第 XX 稿证明，对恰有两行、至少三列且行列和均为正的表，算子的特征值全是整数，当且仅当**第一行和不超过第一列和**。这个判据也适用于未约化的权。
+
+这里需要区分非整数与非实数。行和为 $(2,2)$、列和为 $(1,2,1)$ 时，特征值全是实数，但其中有 $-(\sqrt5-1)/2$。第 4 节算出包含这个例子的无穷族。第 3 节则把另一族算子化为弱合成的循环轮换，给出特征多项式和正特征下的 Jordan 块。
+
+当行列均至少有三项，若前两行的和等于前两列的和，无论剩余部分怎样分配，必有非实特征值。关键一步是算出一个商算子逆平方的迹为负。两项和不等时，第 1 节列出已经证明的范围。两个猜想的一般情形仍待解决。
 
 ### XIX　排列中的大下降在什么条件下对数凹？
 
